@@ -3,15 +3,23 @@
   <title>The Documented Record — revisions</title>
   <subtitle>Every dated change to the record, in the words of the record itself. Figures move because the bodies that count them publish again; findings are added as courts and commissions make them.</subtitle>
   <id>tag:palestinerecord.github.io,2026:feed</id>
-  <updated>2026-10-14T00:00:00Z</updated>
+  <updated>2026-12-02T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://palestinerecord.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
   <author><name>Dr. Usman Kayani</name></author>
   <rights>The record cites its sources; each source carries its own terms.</rights>
   <generator uri="https://palestinerecord.github.io/">prerender.py</generator>
   <entry>
+    <title>The IHRA definition in English schools: the Bell review of 21 October 2026 and the government's acceptance of all 27 recommendations, includ</title>
+    <id>tag:palestinerecord.github.io,2026-12-02:revision-0</id>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <published>2026-12-02T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
+    <content type="text">The IHRA definition in English schools: the Bell review of 21 October 2026 and the government's acceptance of all 27 recommendations, including encouragement to schools and colleges to adopt the definition; the Good Law Project's pre-action protocol letter of 2 November 2026 and its sponsored advertisement, with the claims in each attributed and the points not corroborated stated (§21.13).</content>
+  </entry>
+  <entry>
     <title>Current edition.</title>
-    <id>tag:palestinerecord.github.io,2026-10-14:revision-0</id>
+    <id>tag:palestinerecord.github.io,2026-10-14:revision-1</id>
     <updated>2026-10-14T00:00:00Z</updated>
     <published>2026-10-14T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
