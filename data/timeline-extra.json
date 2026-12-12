@@ -2904,6 +2904,13 @@
    "note": "Attribution to settlers rests on residents and church officials; no arrests reported (§9.8)."
   },
   {
+   "date": "1 December 2026",
+   "year": 2026,
+   "sort": "2026-12-01c",
+   "event": "B’Tselem reports that Israel has destroyed or damaged 98% of Gaza’s schools and killed 19,200 school-age children",
+   "note": "IDF: it targets terrorist infrastructure, not the education system; relayed by The Guardian (§6.18)."
+  },
+  {
    "date": "7 December 2026",
    "year": 2026,
    "sort": "2026-12-07a",
@@ -2986,6 +2993,20 @@
    "sort": "2026-12-12a",
    "event": "Reports that up to 500 troops from Morocco, Kosovo and Albania will deploy to Gaza within 60 days as the International Stabilisation Force",
    "note": "Announced by the US force commander, Maj. Gen. Jasper Jeffers, per DW and The Intercept; base to be set up first in the Rafah area (§6.15)."
+  },
+  {
+   "date": "12 December 2026",
+   "year": 2026,
+   "sort": "2026-12-12b",
+   "event": "Army Radio reports that PM Eisenkot has ordered the “assassination policy” in Gaza to continue without per-operation political approval",
+   "note": "Reported by TRT World and Anadolu citing Army Radio; IDF says it killed eight Qassam members in 24 hours (§6.14)."
+  },
+  {
+   "date": "12 December 2026",
+   "year": 2026,
+   "sort": "2026-12-12c",
+   "event": "The Wall and Settlement Resistance Commission publishes a three-year dataset: 62,916 attacks by forces and settlers in the West Bank to 30 September 2026",
+   "note": "Palestinian Authority body, published by WAFA; counts a wider class of events than OCHA (§9.10)."
   }
  ]
 }
