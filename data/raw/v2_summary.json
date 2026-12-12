@@ -2,7 +2,7 @@
   "killedInGazaListCount": 72835,
   "massacres": 12000,
   "killed": {
-    "total": 74826,
+    "total": 74883,
     "children": 21976,
     "women": 12500,
     "civilDefence": 149,
@@ -10,8 +10,8 @@
     "medical": 1723
   },
   "injured": {
-    "total": 176485
+    "total": 176526
   },
-  "dailyReportCount": 1161,
-  "lastDailyUpdate": "2026-12-10"
+  "dailyReportCount": 1163,
+  "lastDailyUpdate": "2026-12-12"
 }
