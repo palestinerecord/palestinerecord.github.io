@@ -2,7 +2,7 @@
  "meta": {
   "title": "Contextual chronology",
   "description": "Events that fill the gaps between the entries in the report's own chronology (Appendix B). Appendix B records major crimes and massacres; these entries record the legal, political and institutional steps between them — the mandates, laws, plans, rulings and admissions that make the pattern legible. They are marked as context so the report's chronology remains distinguishable.",
-  "compiled": "2026-09-16"
+  "compiled": "2026-12-12"
  },
  "items": [
   {
@@ -2902,6 +2902,41 @@
    "sort": "2026-12-01b",
    "event": "Two churches and a monastery are attacked in the West Bank (Taybeh, Aboud, Saint Chariton); Italy’s Prime Minister calls them “acts of terrorism”",
    "note": "Attribution to settlers rests on residents and church officials; no arrests reported (§9.8)."
+  },
+  {
+   "date": "8 December 2026",
+   "year": 2026,
+   "sort": "2026-12-08a",
+   "event": "Campaign group alleges at least 67 UK-origin arms shipments breached Belgian restrictions on transfers to Israel; Belgian minister raises a possible criminal investigation",
+   "note": "Allegation from People’s Embargo for Palestine reported by The National and Anadolu; not verified by any authority in the sources seen (§13.3C)."
+  },
+  {
+   "date": "9 December 2026",
+   "year": 2026,
+   "sort": "2026-12-09a",
+   "event": "UN human rights chief Volker Türk says the Gaza ceasefire exists “in name only”, citing daily strikes, repeated displacement and constrained humanitarian access; 1.4 million people in flooded tents",
+   "note": "Reported by Middle East Monitor / Anadolu; UNRWA says more than 228,000 people were affected by flooding (§6.14)."
+  },
+  {
+   "date": "10 December 2026",
+   "year": 2026,
+   "sort": "2026-12-10a",
+   "event": "The Knesset approves Gadi Eisenkot’s government 58-50 with 11 abstentions, ending Netanyahu’s premiership",
+   "note": "Vote count carried by BBC, Al Jazeera, Guardian and Ynet; Netanyahu calls for protests against the “leftist” government (§4.5)."
+  },
+  {
+   "date": "10 December 2026",
+   "year": 2026,
+   "sort": "2026-12-10b",
+   "event": "Navi Pillay receives the Nobel Peace Prize and says she “stands by” the UN Commission of Inquiry’s finding of genocide in Gaza",
+   "note": "Israel’s Foreign Ministry calls the award “a shameful betrayal”; the ICC warrants for Netanyahu and Gallant (21 November 2024) remain active (§15.12I)."
+  },
+  {
+   "date": "11 December 2026",
+   "year": 2026,
+   "sort": "2026-12-11a",
+   "event": "Amnesty International urges states to pressure the new Israeli government to end state-driven settler violence, citing attacks on three churches on 1 December and a 94% non-indictment rate",
+   "note": "Eisenkot called the church attacks “acts of terrorism” on X; Amnesty says isolated arrests offer “little promise for real justice” (§9.9)."
   }
  ]
 }
