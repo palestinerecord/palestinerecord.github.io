@@ -32,8 +32,8 @@
      that has to run before first paint. Neither widens the set of origins
      script may be fetched from, which is the part that matters here. -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://cdn.jsdelivr.net https://data.techforpalestine.org https://api.postcodes.io; worker-src 'self' blob:; base-uri 'self'; form-action 'none'; object-src 'none'">
-<link rel="icon" href="../assets/favicon.svg?v=214" type="image/svg+xml">
-<link rel="apple-touch-icon" href="../assets/flag-palestine.svg?v=214">
+<link rel="icon" href="../assets/favicon.svg?v=215" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/flag-palestine.svg?v=215">
 <style>.snapshot-note { max-width: 1280px; margin: 0 auto 28px; padding: 16px 20px;
   border: 1px solid rgba(217,164,65,.35); border-left: 3px solid #d9a441;
   border-radius: 12px; background: rgba(217,164,65,.07); font-size: 14px; line-height: 1.6; }
@@ -66,8 +66,8 @@
 <meta name="twitter:title" content="Timeline — a dated chronology, 1917–2026 · The Documented Record">
 <meta name="twitter:description" content="Two chronologies in one: the record of major crimes and massacres, set against the mandates, laws, plans, rulings and admissions between them.">
 <meta name="twitter:image" content="https://palestinerecord.github.io/assets/og/timeline.png">
-<link rel="preload" href="../css/style.css?v=214" as="style">
-<link rel="stylesheet" href="../css/style.css?v=214">
+<link rel="preload" href="../css/style.css?v=215" as="style">
+<link rel="stylesheet" href="../css/style.css?v=215">
 <!-- Before the stylesheet paints anything: a reader who chose the light theme
      should not be shown the dark one first. Inline and synchronous by
      necessity; a deferred script runs too late to prevent the flash. -->
@@ -82,7 +82,7 @@
 <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
 <!-- The first screen is painted from this one file; the request should be in
      flight while the parser is still in the head. -->
-<link rel="preload" href="../data/headline.json?v=214" as="fetch" type="application/json" crossorigin="" fetchpriority="high">
+<link rel="preload" href="../data/headline.json?v=215" as="fetch" type="application/json" crossorigin="" fetchpriority="high">
 
 
 
@@ -105,7 +105,7 @@
   "url": "https://palestinerecord.github.io/",
   "mainEntityOfPage": "https://palestinerecord.github.io/#/evidence",
   "image": "https://palestinerecord.github.io/assets/share-card.png",
-  "wordCount": 287183,
+  "wordCount": 289858,
   "dateModified": "2026-12-12",
   "temporalCoverage": "1917/2026",
   "keywords": ["Palestine", "Israel", "international humanitarian law", "Genocide Convention", "International Court of Justice", "International Criminal Court", "occupation", "Gaza", "West Bank"],
@@ -261,7 +261,7 @@
 
 <header class="topbar">
   <a class="brand" href="../index.html#/overview">
-    <img class="brand-mark flag-ps" src="../assets/flag-palestine.svg?v=214" alt="Flag of Palestine">
+    <img class="brand-mark flag-ps" src="../assets/flag-palestine.svg?v=215" alt="Flag of Palestine">
     <span class="brand-text">
       <strong>The Documented Record</strong>
       <em>Israel &amp; the Occupied Territories · 1917–2026</em>
@@ -318,7 +318,7 @@
       <section class="section">
         <div class="section-head">
       <div class="eyebrow">Timeline</div>
-      <h2>572 dated events, 1899–2026</h2>
+      <h2>578 dated events, 1899–2026</h2>
       <p>Two chronologies in one. The <b>record</b> entries are the report's own chronology of major crimes and massacres (Appendix B). The <b>context</b> entries are the legal and political steps between them — the mandates, laws, plans, rulings and admissions that make the pattern legible. Filter by era or kind, or search the text of every entry.</p>
     </div>
         <div class="card chart-card" id="chart-era-density" data-chart-card="era-density" data-title="Documented events per decade" data-source="Appendix B + contextual chronology" data-note="The density of the record itself. Crimes and massacres against the legal and political record.">
@@ -338,7 +338,7 @@
       <div class="chart-table" hidden=""></div>
     </div>
         <div class="tl-controls" style="margin-top:26px">
-          <input type="search" id="tl-search" placeholder="Search 572 events — a place, a name, a year…" autocomplete="off">
+          <input type="search" id="tl-search" placeholder="Search 578 events — a place, a name, a year…" autocomplete="off">
           <select id="tl-era">
             <option value="all">All eras</option>
             <option value="pre">Pre-state and Mandate (to 1947)</option>
@@ -348,10 +348,10 @@
           </select>
           <select id="tl-kind">
             <option value="all">Both chronologies</option>
-            <option value="record">Crimes and massacres (150)</option>
-            <option value="context">Legal and political context (422)</option>
+            <option value="record">Crimes and massacres (152)</option>
+            <option value="context">Legal and political context (426)</option>
           </select>
-          <span class="small muted" id="tl-count">572 of 572 events</span>
+          <span class="small muted" id="tl-count">578 of 578 events</span>
         </div>
         <div class="tl" id="tl-list">
           <h3 class="tl-period" data-period="1890s">1890s</h3><div class="tl-item era-early tl-context" id="tl-0" data-year="1899" data-period="1890s" data-i="0">
@@ -2596,49 +2596,73 @@
             <div class="tl-note">Allegation from People’s Embargo for Palestine reported by The National and Anadolu; not verified by any authority in the sources seen (§13.3C).</div>
           </div><div class="tl-item era-now tl-record" id="tl-560" data-year="2026" data-period="December 2026" data-i="560">
             <div class="tl-date">9 Dec 2026</div>
-            <div class="tl-text">RSF: 35 journalists killed worldwide in 12 months, lowest in 20 years, a 49% fall it attributes largely to the drop in Gaza; Israeli military responsible for seven deaths in Palestine and Lebanon in 2026</div>
+            <div class="tl-text">UN General Assembly adopts resolution on safety of humanitarian personnel 168-3-3 (against: Argentina, Israel, US); coalition agreement of the Eisenkot government published (22 pages; no Palestinian state, settlement a "fundamental Zionist value"; "nationalistic crime" to be eradicated)</div>
             
           </div><div class="tl-item era-now tl-record" id="tl-561" data-year="2026" data-period="December 2026" data-i="561">
+            <div class="tl-date">9 Dec 2026</div>
+            <div class="tl-text">RSF: 35 journalists killed worldwide in 12 months, lowest in 20 years, a 49% fall it attributes largely to the drop in Gaza; Israeli military responsible for seven deaths in Palestine and Lebanon in 2026</div>
+            
+          </div><div class="tl-item era-now tl-record" id="tl-562" data-year="2026" data-period="December 2026" data-i="562">
             <div class="tl-date">9-11 Dec 2026</div>
             <div class="tl-text">UN rights chief Türk: Gaza ceasefire exists "in name only"; UNRWA: more than 228,000 affected by flooding, 1.4 million in tents (Anadolu/MEMO/TRT)</div>
             
-          </div><div class="tl-item era-now tl-context" id="tl-562" data-year="2026" data-period="December 2026" data-i="562">
+          </div><div class="tl-item era-now tl-context" id="tl-563" data-year="2026" data-period="December 2026" data-i="563">
             <div class="tl-date">9 December 2026</div>
             <div class="tl-text">UN human rights chief Volker Türk says the Gaza ceasefire exists “in name only”, citing daily strikes, repeated displacement and constrained humanitarian access; 1.4 million people in flooded tents</div>
             <div class="tl-note">Reported by Middle East Monitor / Anadolu; UNRWA says more than 228,000 people were affected by flooding (§6.14).</div>
-          </div><div class="tl-item era-now tl-record" id="tl-563" data-year="2026" data-period="December 2026" data-i="563">
+          </div><div class="tl-item era-now tl-context" id="tl-564" data-year="2026" data-period="December 2026" data-i="564">
+            <div class="tl-date">9 December 2026</div>
+            <div class="tl-text">The Eisenkot coalition agreement is published: no Palestinian state, settlement called a “fundamental Zionist value”, but civilian control of the West Bank returned to the military and the Settlements Administration abolished</div>
+            <div class="tl-note">22-page document summarised by Times of Israel and Le Monde; it is political, not legally binding (§4.5).</div>
+          </div><div class="tl-item era-now tl-context" id="tl-565" data-year="2026" data-period="December 2026" data-i="565">
+            <div class="tl-date">9 December 2026</div>
+            <div class="tl-text">The UN General Assembly adopts the resolution on the safety of humanitarian personnel 168-3-3; Argentina, Israel and the United States vote against</div>
+            <div class="tl-note">UN Meetings Coverage GA/12816, A/81/L.32; at least 602 aid workers killed in Gaza since October 2023 per The Cradle count (§15.12I).</div>
+          </div><div class="tl-item era-now tl-record" id="tl-566" data-year="2026" data-period="December 2026" data-i="566">
             <div class="tl-date">10 Dec 2026</div>
             <div class="tl-text">Knesset approves Eisenkot government 58-50 (11 abstentions), ending Netanyahu's premiership; Navi Pillay receives Nobel Peace Prize and defends UN Commission's Gaza genocide finding</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-564" data-year="2026" data-period="December 2026" data-i="564">
+          </div><div class="tl-item era-now tl-record" id="tl-567" data-year="2026" data-period="December 2026" data-i="567">
             <div class="tl-date">10 Dec 2026</div>
             <div class="tl-text">Ben-Gvir and Smotrich leave office; Yair Golan takes over National Security (§10.8)</div>
             
-          </div><div class="tl-item era-now tl-context" id="tl-565" data-year="2026" data-period="December 2026" data-i="565">
+          </div><div class="tl-item era-now tl-context" id="tl-568" data-year="2026" data-period="December 2026" data-i="568">
             <div class="tl-date">10 December 2026</div>
             <div class="tl-text">The Knesset approves Gadi Eisenkot’s government 58-50 with 11 abstentions, ending Netanyahu’s premiership</div>
             <div class="tl-note">Vote count carried by BBC, Al Jazeera, Guardian and Ynet; Netanyahu calls for protests against the “leftist” government (§4.5).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-566" data-year="2026" data-period="December 2026" data-i="566">
+          </div><div class="tl-item era-now tl-context" id="tl-569" data-year="2026" data-period="December 2026" data-i="569">
             <div class="tl-date">10 December 2026</div>
             <div class="tl-text">Navi Pillay receives the Nobel Peace Prize and says she “stands by” the UN Commission of Inquiry’s finding of genocide in Gaza</div>
             <div class="tl-note">Israel’s Foreign Ministry calls the award “a shameful betrayal”; the ICC warrants for Netanyahu and Gallant (21 November 2024) remain active (§15.12I).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-567" data-year="2026" data-period="December 2026" data-i="567">
+          </div><div class="tl-item era-now tl-context" id="tl-570" data-year="2026" data-period="December 2026" data-i="570">
             <div class="tl-date">10 December 2026</div>
             <div class="tl-text">Itamar Ben-Gvir and Bezalel Smotrich leave office as the Eisenkot government takes power; Yair Golan becomes National Security Minister</div>
             <div class="tl-note">Ben-Gvir leaves a note warning his successor against easing prison conditions; Anadolu factbox sets out the detention record (§10.8).</div>
-          </div><div class="tl-item era-now tl-record" id="tl-568" data-year="2026" data-period="December 2026" data-i="568">
+          </div><div class="tl-item era-now tl-record" id="tl-571" data-year="2026" data-period="December 2026" data-i="571">
+            <div class="tl-date">11 Dec 2026</div>
+            <div class="tl-text">Defence Minister Lieberman reinstates administrative detention for Jewish settler suspects (ended Nov 2024); Israeli data: ~1,200 settler attacks Jan-Nov 2026, highest in 5 years; BBC removes 110 names from its list of journalists killed in Gaza (179 to 69)</div>
+            
+          </div><div class="tl-item era-now tl-record" id="tl-572" data-year="2026" data-period="December 2026" data-i="572">
             <div class="tl-date">11 Dec 2026</div>
             <div class="tl-text">Amnesty International: states must pressure new Israeli government to end state-driven settler violence; records attacks on three churches on 1 Dec and 94% non-indictment rate (Yesh Din)</div>
             
-          </div><div class="tl-item era-now tl-context" id="tl-569" data-year="2026" data-period="December 2026" data-i="569">
+          </div><div class="tl-item era-now tl-context" id="tl-573" data-year="2026" data-period="December 2026" data-i="573">
             <div class="tl-date">11 December 2026</div>
             <div class="tl-text">Amnesty International urges states to pressure the new Israeli government to end state-driven settler violence, citing attacks on three churches on 1 December and a 94% non-indictment rate</div>
             <div class="tl-note">Eisenkot called the church attacks “acts of terrorism” on X; Amnesty says isolated arrests offer “little promise for real justice” (§9.9).</div>
-          </div><div class="tl-item era-now tl-record" id="tl-570" data-year="2026" data-period="December 2026" data-i="570">
+          </div><div class="tl-item era-now tl-context" id="tl-574" data-year="2026" data-period="December 2026" data-i="574">
+            <div class="tl-date">11 December 2026</div>
+            <div class="tl-text">Defence Minister Lieberman reinstates administrative detention for Jewish settler suspects in the West Bank</div>
+            <div class="tl-note">Israel Katz had ended its use against Jewish Israelis in November 2024; Israeli security data record about 1,200 settler attacks January-November 2026, the highest in five years (§4.5).</div>
+          </div><div class="tl-item era-now tl-context" id="tl-575" data-year="2026" data-period="December 2026" data-i="575">
+            <div class="tl-date">11 December 2026</div>
+            <div class="tl-text">The BBC removes 110 names from its list of journalists killed in Gaza, cutting it from 179 to 69, after a Telegraph investigation</div>
+            <div class="tl-note">BBC editor’s note dated 26 November: individuals “engaged in activities unrelated to journalistic work”; the Telegraph’s characterisation of those removed as terrorists is its own (§6.16).</div>
+          </div><div class="tl-item era-now tl-record" id="tl-576" data-year="2026" data-period="December 2026" data-i="576">
             <div class="tl-date">12 Dec 2026</div>
             <div class="tl-text">Gaza death toll reaches 74,883 killed, 176,526 injured; post-ceasefire toll 1,763 killed, 6,385 injured (Gaza MoH via Middle East Eye)</div>
             
-          </div><div class="tl-item era-now tl-context" id="tl-571" data-year="2026" data-period="December 2026" data-i="571">
+          </div><div class="tl-item era-now tl-context" id="tl-577" data-year="2026" data-period="December 2026" data-i="577">
             <div class="tl-date">12 December 2026</div>
             <div class="tl-text">Reports that up to 500 troops from Morocco, Kosovo and Albania will deploy to Gaza within 60 days as the International Stabilisation Force</div>
             <div class="tl-note">Announced by the US force commander, Maj. Gen. Jasper Jeffers, per DW and The Intercept; base to be set up first in the Rafah area (§6.15).</div>
@@ -2651,13 +2675,13 @@
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-flag">
-      <img class="flag-ps" src="../assets/flag-palestine.svg?v=214" alt="Flag of Palestine" loading="lazy" decoding="async">
+      <img class="flag-ps" src="../assets/flag-palestine.svg?v=215" alt="Flag of Palestine" loading="lazy" decoding="async">
       <span class="flag-rule"></span>
     </div>
     <p><strong>Source document:</strong> the report in full — a forensic academic survey applying identical
             evidentiary standards to all actors. Every heading, paragraph, list and table it contains is
             reproduced in the <a href="../index.html#/evidence">Evidence</a> section without omission.</p>
-    <p class="muted" id="footer-stats">287,183 words · 36 parts · 238 sections · 15 tables · 572 chronology entries · 159 documented statements · 807 linked sources · 101 bibliography entries. Casualty time-series: <a href="https://data.techforpalestine.org/" target="_blank" rel="noopener">Tech For Palestine</a> (public domain), 2023-10 – 2026-12.</p>
+    <p class="muted" id="footer-stats">289,858 words · 36 parts · 239 sections · 15 tables · 578 chronology entries · 159 documented statements · 811 linked sources · 101 bibliography entries. Casualty time-series: <a href="https://data.techforpalestine.org/" target="_blank" rel="noopener">Tech For Palestine</a> (public domain), 2023-10 – 2026-12.</p>
     <!-- A record meant to be used in an argument has to be citable in one.
          Filled in by app.js with the route on screen and the date of the data
          it is showing, so a citation copied from here names the version the
