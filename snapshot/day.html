@@ -32,8 +32,8 @@
      that has to run before first paint. Neither widens the set of origins
      script may be fetched from, which is the part that matters here. -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://cdn.jsdelivr.net https://data.techforpalestine.org https://api.postcodes.io; worker-src 'self' blob:; base-uri 'self'; form-action 'none'; object-src 'none'">
-<link rel="icon" href="../assets/favicon.svg?v=225" type="image/svg+xml">
-<link rel="apple-touch-icon" href="../assets/flag-palestine.svg?v=225">
+<link rel="icon" href="../assets/favicon.svg?v=226" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/flag-palestine.svg?v=226">
 <style>.snapshot-note { max-width: 1280px; margin: 0 auto 28px; padding: 16px 20px;
   border: 1px solid rgba(217,164,65,.35); border-left: 3px solid #d9a441;
   border-radius: 12px; background: rgba(217,164,65,.07); font-size: 14px; line-height: 1.6; }
@@ -66,8 +66,8 @@
 <meta name="twitter:title" content="Said and done — the war, one day at a time · The Documented Record">
 <meta name="twitter:description" content="One scrubbable axis of days. Pick any day of the war and read the toll it added, what was said that day, what had been ordered, what was happening, and what was allowed across the crossings.">
 <meta name="twitter:image" content="https://palestinerecord.github.io/assets/og/day.png">
-<link rel="preload" href="../css/style.css?v=225" as="style">
-<link rel="stylesheet" href="../css/style.css?v=225">
+<link rel="preload" href="../css/style.css?v=226" as="style">
+<link rel="stylesheet" href="../css/style.css?v=226">
 <!-- Before the stylesheet paints anything: a reader who chose the light theme
      should not be shown the dark one first. Inline and synchronous by
      necessity; a deferred script runs too late to prevent the flash. -->
@@ -82,7 +82,7 @@
 <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
 <!-- The first screen is painted from this one file; the request should be in
      flight while the parser is still in the head. -->
-<link rel="preload" href="../data/headline.json?v=225" as="fetch" type="application/json" crossorigin="" fetchpriority="high">
+<link rel="preload" href="../data/headline.json?v=226" as="fetch" type="application/json" crossorigin="" fetchpriority="high">
 
 
 
@@ -105,7 +105,7 @@
   "url": "https://palestinerecord.github.io/",
   "mainEntityOfPage": "https://palestinerecord.github.io/#/evidence",
   "image": "https://palestinerecord.github.io/assets/share-card.png",
-  "wordCount": 299072,
+  "wordCount": 300394,
   "dateModified": "2026-12-13",
   "temporalCoverage": "1917/2026",
   "keywords": ["Palestine", "Israel", "international humanitarian law", "Genocide Convention", "International Court of Justice", "International Criminal Court", "occupation", "Gaza", "West Bank"],
@@ -261,7 +261,7 @@
 
 <header class="topbar">
   <a class="brand" href="../index.html#/overview">
-    <img class="brand-mark flag-ps" src="../assets/flag-palestine.svg?v=225" alt="Flag of Palestine">
+    <img class="brand-mark flag-ps" src="../assets/flag-palestine.svg?v=226" alt="Flag of Palestine">
     <span class="brand-text">
       <strong>The Documented Record</strong>
       <em>Israel &amp; the Occupied Territories · 1917–2026</em>
@@ -385,10 +385,20 @@
     </div>
         <div class="card day-panel">
       <h3>What was happening</h3>
-      <div class="day-item day-event tone-muted">
+      <div class="day-item day-event tone-red">
+      <div class="day-when">13 Dec 2026</div>
+      <p class="day-title">New Foreign Minister Yair Lapid announces Israel will reopen its Dublin embassy (closed December 2024) and return its ambassador to Madrid: "You don't boycott problems; you solve them. All boycott policies end today" and Israel will "fight for Israel's international standing"; he calls the Netanyahu government's record "catastrophic", Irish and Spanish criticism "outright lies", and says Israel will keep fighting Hamas and no Palestinian state is coming in the near term; Ireland welcomes it cautiously and says it must be matched on the ground (Irish Times, BBC, Fakti.bg; The Telegraph) - assessed in §4.5B as reputational repair, not a change of conduct</p>
+      
+      <p class="src">Appendix B</p>
+    </div><div class="day-item day-event tone-muted">
       <div class="day-when">13 December 2026</div>
       <p class="day-title">A Telegraph column presents the new Israeli government as showing its “fanatics the door”, calling violent settlers “a rounding error”</p>
       <p class="small muted">Set against Israeli security data (about 1,200 incidents Jan-Nov 2026), Amnesty’s findings and the omission of Gaza (§22.3).</p>
+      <p class="src">Chronology</p>
+    </div><div class="day-item day-event tone-muted">
+      <div class="day-when">13 December 2026</div>
+      <p class="day-title">New Foreign Minister Yair Lapid announces Israel will reopen its Dublin embassy (closed December 2024) and return its ambassador to Madrid: “All boycott policies end today”; Ireland welcomes it cautiously</p>
+      <p class="small muted">Irish Times, BBC, Fakti.bg; The Telegraph. Framed as a fight against “outright lies”, with no change on Gaza, a Palestinian state or a date; assessed in §4.5B as reputational repair, not a change of conduct.</p>
       <p class="src">Chronology</p>
     </div>
     </div>
@@ -421,13 +431,13 @@
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-flag">
-      <img class="flag-ps" src="../assets/flag-palestine.svg?v=225" alt="Flag of Palestine" loading="lazy" decoding="async">
+      <img class="flag-ps" src="../assets/flag-palestine.svg?v=226" alt="Flag of Palestine" loading="lazy" decoding="async">
       <span class="flag-rule"></span>
     </div>
     <p><strong>Source document:</strong> the report in full — a forensic academic survey applying identical
             evidentiary standards to all actors. Every heading, paragraph, list and table it contains is
             reproduced in the <a href="../index.html#/evidence">Evidence</a> section without omission.</p>
-    <p class="muted" id="footer-stats">299,072 words · 36 parts · 244 sections · 16 tables · 589 chronology entries · 159 documented statements · 823 linked sources · 101 bibliography entries. Casualty time-series: <a href="https://data.techforpalestine.org/" target="_blank" rel="noopener">Tech For Palestine</a> (public domain), 2023-10 – 2026-12.</p>
+    <p class="muted" id="footer-stats">300,394 words · 36 parts · 245 sections · 16 tables · 591 chronology entries · 159 documented statements · 823 linked sources · 101 bibliography entries. Casualty time-series: <a href="https://data.techforpalestine.org/" target="_blank" rel="noopener">Tech For Palestine</a> (public domain), 2023-10 – 2026-12.</p>
     <!-- A record meant to be used in an argument has to be citable in one.
          Filled in by app.js with the route on screen and the date of the data
          it is showing, so a citation copied from here names the version the
