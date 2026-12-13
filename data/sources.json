@@ -1109,6 +1109,27 @@
      "date": "October 2026",
      "url": "https://globalaffairs.org/research/public-opinion-survey/american-favorability-israel-drops-record-low",
      "note": "56% say decrease or stop military aid (§15.11)."
+    },
+    {
+     "title": "State of Palestine: Acute Food Insecurity Country Data (IPC)",
+     "org": "Integrated Food Security Phase Classification, via the Humanitarian Data Exchange",
+     "date": "5 October 2026",
+     "url": "https://data.humdata.org/dataset/state-of-palestine-acute-food-insecurity-country-data",
+     "note": "The IPC's own series for Gaza: July 2025, November 2025 and May 2026 analyses (§6.17)."
+    },
+    {
+     "title": "State of Palestine: Prices of Basic Commodities in Gaza",
+     "org": "Palestinian Central Bureau of Statistics, via the Humanitarian Data Exchange",
+     "date": "7 December 2026",
+     "url": "https://data.humdata.org/dataset/state-of-palestine-price-of-basic-commodities-in-gaza",
+     "note": "Monthly retail prices September 2023 to November 2026 against the pre-7 October average (§6.17)."
+    },
+    {
+     "title": "State of Palestine - Malnutrition Prevalence (IPC acute malnutrition, May 2026-April 2027)",
+     "org": "IPC, via the Humanitarian Data Exchange",
+     "date": "8 September 2026",
+     "url": "https://data.humdata.org/dataset/state-of-palestine-malnutrition",
+     "note": "Projected acute malnutrition cases by governorate (§6.17)."
     }
    ]
   },
