@@ -38,7 +38,7 @@
     "id": "israeli-media",
     "label": "Israeli press",
     "sources": 9,
-    "claims": 90
+    "claims": 91
    },
    {
     "id": "un",
@@ -74,7 +74,7 @@
     "id": "media",
     "label": "International press",
     "sources": 22,
-    "claims": 93
+    "claims": 95
    },
    {
     "id": "data-project",
@@ -91,13 +91,13 @@
   ]
  },
  "summary": {
-  "claims": 582,
-  "attributed": 483,
+  "claims": 584,
+  "attributed": 485,
   "unattributed": 99,
   "sources": 127,
   "origins": 14,
-  "multi_source": 189,
-  "independent": 155
+  "multi_source": 190,
+  "independent": 156
  },
  "switches": [
   {
@@ -108,7 +108,7 @@
     "palestinian-ngo"
    ],
    "note": "The commonest objection to this record is that the casualty figures come from the Gaza Ministry of Health. This removes the ministry, the Palestinian Central Bureau of Statistics, WAFA and every Palestinian human rights organisation.",
-   "stands": 452,
+   "stands": 454,
    "falls": 31,
    "share": 93.6
   },
@@ -122,9 +122,9 @@
     "israeli-media"
    ],
    "note": "The mirror objection, that Israeli critics of the state are unrepresentative. This removes B'Tselem, Yesh Din, Breaking the Silence, Haaretz, the Israeli courts and the military’s own statements.",
-   "stands": 403,
+   "stands": 405,
    "falls": 80,
-   "share": 83.4
+   "share": 83.5
   },
   {
    "id": "no-un",
@@ -133,9 +133,9 @@
     "un"
    ],
    "note": "The objection that UN bodies are institutionally hostile. This removes OCHA, UNRWA, the WHO, the Commission of Inquiry, the Special Rapporteurs and the IPC.",
-   "stands": 415,
+   "stands": 417,
    "falls": 68,
-   "share": 85.9
+   "share": 86.0
   },
   {
    "id": "no-ngo",
@@ -146,9 +146,9 @@
     "israeli-ngo"
    ],
    "note": "The objection that the NGO sector campaigns rather than reports. This removes Amnesty, Human Rights Watch and every organisation of that kind on any side.",
-   "stands": 379,
+   "stands": 381,
    "falls": 104,
-   "share": 78.5
+   "share": 78.6
   },
   {
    "id": "israeli-western-only",
@@ -161,9 +161,9 @@
     "data-project"
    ],
    "note": "The hardest test the record can be put to: nothing Palestinian, nothing from the UN, nothing from an NGO. What is left is the Israeli state, the Israeli press, Israeli human rights organisations, Western states, Western courts, Western universities and the Western press.",
-   "stands": 282,
+   "stands": 284,
    "falls": 201,
-   "share": 58.4
+   "share": 58.6
   }
  ],
  "sources": [
@@ -229,7 +229,7 @@
    "kind": "press",
    "origin": "media",
    "origin_label": "International press",
-   "claims": 26
+   "claims": 27
   },
   {
    "id": "icj",
@@ -253,7 +253,7 @@
    "kind": "press",
    "origin": "media",
    "origin_label": "International press",
-   "claims": 17
+   "claims": 18
   },
   {
    "id": "remember-children",
@@ -288,6 +288,14 @@
    "claims": 13
   },
   {
+   "id": "jpost",
+   "name": "The Jerusalem Post",
+   "kind": "press",
+   "origin": "israeli-media",
+   "origin_label": "Israeli press",
+   "claims": 13
+  },
+  {
    "id": "cia-archive",
    "name": "Declassified state archives",
    "kind": "archive",
@@ -301,14 +309,6 @@
    "kind": "ngo",
    "origin": "international-ngo",
    "origin_label": "International human rights organisations",
-   "claims": 12
-  },
-  {
-   "id": "jpost",
-   "name": "The Jerusalem Post",
-   "kind": "press",
-   "origin": "israeli-media",
-   "origin_label": "Israeli press",
    "claims": 12
   },
   {
@@ -1191,7 +1191,7 @@
   },
   {
    "file": "statements.json",
-   "claims": 159
+   "claims": 161
   },
   {
    "file": "elements.json",
@@ -4426,6 +4426,35 @@
     "cnn"
    ],
    "id": "statements-israel-katz-5"
+  },
+  {
+   "file": "statements.json",
+   "path": "items[159]",
+   "label": "Avigdor Lieberman",
+   "value": "There are no innocent people in the Gaza Strip. Everyone's connected to Hamas, everyone gets a salary from Hamas, and all the activists trying to challenge us and breach the border are Hamas military wing activists.",
+   "numeric": false,
+   "ref": "",
+   "date": "8 April 2018",
+   "source_text": "Middle East Eye, 9 April 2018 and 15 November 2018; The Jerusalem Post, 9 April 2018 (headline only); Institute for Strategic Dialogue, 24 July 2025 (§6.2, §22.5).",
+   "sources": [
+    "jpost",
+    "mee"
+   ],
+   "id": "statements-avigdor-lieberman-2"
+  },
+  {
+   "file": "statements.json",
+   "path": "items[160]",
+   "label": "Avigdor Lieberman",
+   "value": "There are no innocents in Gaza. (Hebrew original: אין חפים מפשע בעזה.)",
+   "numeric": false,
+   "ref": "",
+   "date": "30 November 2023",
+   "source_text": "The post itself (retrieved 16 December 2026); Al Jazeera (Refaat Ibrahim), 16 December 2026; BattleLines with Owen Jones, 15 December 2026 (§6.2, §22.5).",
+   "sources": [
+    "aljazeera"
+   ],
+   "id": "statements-avigdor-lieberman-3"
   },
   {
    "file": "elements.json",
