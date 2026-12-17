@@ -32,8 +32,8 @@
      that has to run before first paint. Neither widens the set of origins
      script may be fetched from, which is the part that matters here. -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://cdn.jsdelivr.net https://data.techforpalestine.org https://api.postcodes.io; worker-src 'self' blob:; base-uri 'self'; form-action 'none'; object-src 'none'">
-<link rel="icon" href="../assets/favicon.svg?v=235" type="image/svg+xml">
-<link rel="apple-touch-icon" href="../assets/flag-palestine.svg?v=235">
+<link rel="icon" href="../assets/favicon.svg?v=236" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/flag-palestine.svg?v=236">
 <style>.snapshot-note { max-width: 1280px; margin: 0 auto 28px; padding: 16px 20px;
   border: 1px solid rgba(217,164,65,.35); border-left: 3px solid #d9a441;
   border-radius: 12px; background: rgba(217,164,65,.07); font-size: 14px; line-height: 1.6; }
@@ -66,8 +66,8 @@
 <meta name="twitter:title" content="Timeline — a dated chronology, 1917–2026 · The Documented Record">
 <meta name="twitter:description" content="Two chronologies in one: the record of major crimes and massacres, set against the mandates, laws, plans, rulings and admissions between them.">
 <meta name="twitter:image" content="https://palestinerecord.github.io/assets/og/timeline.png">
-<link rel="preload" href="../css/style.css?v=235" as="style">
-<link rel="stylesheet" href="../css/style.css?v=235">
+<link rel="preload" href="../css/style.css?v=236" as="style">
+<link rel="stylesheet" href="../css/style.css?v=236">
 <!-- Before the stylesheet paints anything: a reader who chose the light theme
      should not be shown the dark one first. Inline and synchronous by
      necessity; a deferred script runs too late to prevent the flash. -->
@@ -82,7 +82,7 @@
 <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
 <!-- The first screen is painted from this one file; the request should be in
      flight while the parser is still in the head. -->
-<link rel="preload" href="../data/headline.json?v=235" as="fetch" type="application/json" crossorigin="" fetchpriority="high">
+<link rel="preload" href="../data/headline.json?v=236" as="fetch" type="application/json" crossorigin="" fetchpriority="high">
 
 
 
@@ -105,7 +105,7 @@
   "url": "https://palestinerecord.github.io/",
   "mainEntityOfPage": "https://palestinerecord.github.io/#/evidence",
   "image": "https://palestinerecord.github.io/assets/share-card.png",
-  "wordCount": 324018,
+  "wordCount": 326026,
   "dateModified": "2026-12-17",
   "temporalCoverage": "1917/2026",
   "keywords": ["Palestine", "Israel", "international humanitarian law", "Genocide Convention", "International Court of Justice", "International Criminal Court", "occupation", "Gaza", "West Bank"],
@@ -261,7 +261,7 @@
 
 <header class="topbar">
   <a class="brand" href="../index.html#/overview">
-    <img class="brand-mark flag-ps" src="../assets/flag-palestine.svg?v=235" alt="Flag of Palestine">
+    <img class="brand-mark flag-ps" src="../assets/flag-palestine.svg?v=236" alt="Flag of Palestine">
     <span class="brand-text">
       <strong>The Documented Record</strong>
       <em>Israel &amp; the Occupied Territories · 1917–2026</em>
@@ -308,7 +308,7 @@
       </div>
     </div>
   </nav>
-  <div class="freshness" id="freshness" title="Casualty time-series last updated 16 December 2026 (1 days ago). Report and curated figures compiled 17 December 2026."><span class="dot"></span><span><span class="fresh-label">Casualty data </span><b>16 December 2026</b></span></div>
+  <div class="freshness" id="freshness" title="Casualty time-series last updated 17 December 2026 (0 days ago). Report and curated figures compiled 17 December 2026."><span class="dot"></span><span><span class="fresh-label">Casualty data </span><b>17 December 2026</b></span></div>
   
   
   
@@ -318,7 +318,7 @@
       <section class="section">
         <div class="section-head">
       <div class="eyebrow">Timeline</div>
-      <h2>604 dated events, 1899–2026</h2>
+      <h2>606 dated events, 1899–2026</h2>
       <p>Two chronologies in one. The <b>record</b> entries are the report's own chronology of major crimes and massacres (Appendix B). The <b>context</b> entries are the legal and political steps between them — the mandates, laws, plans, rulings and admissions that make the pattern legible. Filter by era or kind, or search the text of every entry.</p>
     </div>
         <div class="card chart-card" id="chart-era-density" data-chart-card="era-density" data-title="Documented events per decade" data-source="Appendix B + contextual chronology" data-note="The density of the record itself. Crimes and massacres against the legal and political record.">
@@ -338,7 +338,7 @@
       <div class="chart-table" hidden=""></div>
     </div>
         <div class="tl-controls" style="margin-top:26px">
-          <input type="search" id="tl-search" placeholder="Search 604 events — a place, a name, a year…" autocomplete="off">
+          <input type="search" id="tl-search" placeholder="Search 606 events — a place, a name, a year…" autocomplete="off">
           <select id="tl-era">
             <option value="all">All eras</option>
             <option value="pre">Pre-state and Mandate (to 1947)</option>
@@ -348,10 +348,10 @@
           </select>
           <select id="tl-kind">
             <option value="all">Both chronologies</option>
-            <option value="record">Crimes and massacres (167)</option>
+            <option value="record">Crimes and massacres (169)</option>
             <option value="context">Legal and political context (437)</option>
           </select>
-          <span class="small muted" id="tl-count">604 of 604 events</span>
+          <span class="small muted" id="tl-count">606 of 606 events</span>
         </div>
         <div class="tl" id="tl-list">
           <h3 class="tl-period" data-period="1890s">1890s</h3><div class="tl-item era-early tl-context" id="tl-0" data-year="1899" data-period="1890s" data-i="0">
@@ -2662,111 +2662,119 @@
             <div class="tl-date">11 Dec 2026</div>
             <div class="tl-text">Amnesty International: states must pressure new Israeli government to end state-driven settler violence; records attacks on three churches on 1 Dec and 94% non-indictment rate (Yesh Din)</div>
             
-          </div><div class="tl-item era-now tl-context" id="tl-577" data-year="2026" data-period="December 2026" data-i="577">
+          </div><div class="tl-item era-now tl-record" id="tl-577" data-year="2026" data-period="December 2026" data-i="577">
+            <div class="tl-date">11 Dec 2026</div>
+            <div class="tl-text">Mira Yahya Abdel Hadi, 6, dies of injuries from an Israeli drone strike on a tent sheltering displaced people in Khan Younis (Anadolu-sourced reports; §6.14C)</div>
+            
+          </div><div class="tl-item era-now tl-context" id="tl-578" data-year="2026" data-period="December 2026" data-i="578">
             <div class="tl-date">11 December 2026</div>
             <div class="tl-text">Amnesty International urges states to pressure the new Israeli government to end state-driven settler violence, citing attacks on three churches on 1 December and a 94% non-indictment rate</div>
             <div class="tl-note">Eisenkot called the church attacks “acts of terrorism” on X; Amnesty says isolated arrests offer “little promise for real justice” (§9.9).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-578" data-year="2026" data-period="December 2026" data-i="578">
+          </div><div class="tl-item era-now tl-context" id="tl-579" data-year="2026" data-period="December 2026" data-i="579">
             <div class="tl-date">11 December 2026</div>
             <div class="tl-text">Defence Minister Lieberman reinstates administrative detention for Jewish settler suspects in the West Bank</div>
             <div class="tl-note">Israel Katz had ended its use against Jewish Israelis in November 2024; Israeli security data record about 1,200 settler attacks January-November 2026, the highest in five years (§4.5).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-579" data-year="2026" data-period="December 2026" data-i="579">
+          </div><div class="tl-item era-now tl-context" id="tl-580" data-year="2026" data-period="December 2026" data-i="580">
             <div class="tl-date">11 December 2026</div>
             <div class="tl-text">The BBC removes 110 names from its list of journalists killed in Gaza, cutting it from 179 to 69, after a Telegraph investigation</div>
             <div class="tl-note">BBC editor’s note dated 26 November: individuals “engaged in activities unrelated to journalistic work”; the Telegraph’s characterisation of those removed as terrorists is its own (§6.16).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-580" data-year="2026" data-period="December 2026" data-i="580">
+          </div><div class="tl-item era-now tl-context" id="tl-581" data-year="2026" data-period="December 2026" data-i="581">
             <div class="tl-date">11 December 2026</div>
             <div class="tl-text">Former Prime Minister Ehud Olmert tells The Guardian that Israel is “perceived to be in charge of genocide”, and urges Eisenkot to stop settler terror, halt E1 and plan an Egypt-led Gaza force</div>
             <div class="tl-note">Guardian First Edition interview; ITV News separately reports his view that Gaza conditions are “unacceptable” (Part VI, §9).</div>
-          </div><div class="tl-item era-now tl-record" id="tl-581" data-year="2026" data-period="December 2026" data-i="581">
+          </div><div class="tl-item era-now tl-record" id="tl-582" data-year="2026" data-period="December 2026" data-i="582">
             <div class="tl-date">12 Dec 2026</div>
             <div class="tl-text">Gaza death toll reaches 74,883 killed, 176,526 injured; post-ceasefire toll 1,763 killed, 6,385 injured (Gaza MoH via Middle East Eye)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-582" data-year="2026" data-period="December 2026" data-i="582">
+          </div><div class="tl-item era-now tl-record" id="tl-583" data-year="2026" data-period="December 2026" data-i="583">
             <div class="tl-date">12 Dec 2026</div>
             <div class="tl-text">AfD co-leader Alice Weidel (German TV) calls the Allied bombing of German civilians "the crime against humanity" and the Holocaust "the greatest"; days after the AfD took the Saxony-Anhalt state government on 8 Dec (§13.4A; The Telegraph, London Loves Business)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-583" data-year="2026" data-period="December 2026" data-i="583">
+          </div><div class="tl-item era-now tl-record" id="tl-584" data-year="2026" data-period="December 2026" data-i="584">
             <div class="tl-date">12 Dec 2026</div>
             <div class="tl-text">Pro-Netanyahu rally on Kaplan Street blocks Tel Aviv's Ayalon Highway for about five hours; "Death to Arabs" chanted, Arab motorists attacked; 30-32 arrested; Interior Security Minister Golan: "a red line" (§4.5A; Ynet, AP/Reuters via ABC)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-584" data-year="2026" data-period="December 2026" data-i="584">
+          </div><div class="tl-item era-now tl-record" id="tl-585" data-year="2026" data-period="December 2026" data-i="585">
             <div class="tl-date">12-13 Dec 2026</div>
             <div class="tl-text">Israeli strike in al-Mawasi kills pregnant Rawya Abu Musa and husband; baby delivered alive at Nasser Hospital, critical (BBC, AP via The National); President Herzog tells BBC's Kuenssberg "They are all terrorists, in the last few days" (The National, Jewish News)</div>
             
-          </div><div class="tl-item era-now tl-context" id="tl-585" data-year="2026" data-period="December 2026" data-i="585">
+          </div><div class="tl-item era-now tl-context" id="tl-586" data-year="2026" data-period="December 2026" data-i="586">
             <div class="tl-date">12 December 2026</div>
             <div class="tl-text">Reports that up to 500 troops from Morocco, Kosovo and Albania will deploy to Gaza within 60 days as the International Stabilisation Force</div>
             <div class="tl-note">Announced by the US force commander, Maj. Gen. Jasper Jeffers, per DW and The Intercept; base to be set up first in the Rafah area (§6.15).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-586" data-year="2026" data-period="December 2026" data-i="586">
+          </div><div class="tl-item era-now tl-context" id="tl-587" data-year="2026" data-period="December 2026" data-i="587">
             <div class="tl-date">12 December 2026</div>
             <div class="tl-text">Army Radio reports that PM Eisenkot has ordered the “assassination policy” in Gaza to continue without per-operation political approval</div>
             <div class="tl-note">Reported by TRT World and Anadolu citing Army Radio; IDF says it killed eight Qassam members in 24 hours (§6.14).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-587" data-year="2026" data-period="December 2026" data-i="587">
+          </div><div class="tl-item era-now tl-context" id="tl-588" data-year="2026" data-period="December 2026" data-i="588">
             <div class="tl-date">12 December 2026</div>
             <div class="tl-text">The Wall and Settlement Resistance Commission publishes a three-year dataset: 62,916 attacks by forces and settlers in the West Bank to 30 September 2026</div>
             <div class="tl-note">Palestinian Authority body, published by WAFA; counts a wider class of events than OCHA (§9.10).</div>
-          </div><div class="tl-item era-now tl-record" id="tl-588" data-year="2026" data-period="December 2026" data-i="588">
+          </div><div class="tl-item era-now tl-record" id="tl-589" data-year="2026" data-period="December 2026" data-i="589">
             <div class="tl-date">13 Dec 2026</div>
             <div class="tl-text">New Foreign Minister Yair Lapid announces Israel will reopen its Dublin embassy (closed December 2024) and return its ambassador to Madrid: "You don't boycott problems; you solve them. All boycott policies end today" and Israel will "fight for Israel's international standing"; he calls the Netanyahu government's record "catastrophic", Irish and Spanish criticism "outright lies", and says Israel will keep fighting Hamas and no Palestinian state is coming in the near term; Ireland welcomes it cautiously and says it must be matched on the ground (Irish Times, BBC, Fakti.bg; The Telegraph) - assessed in §4.5B as reputational repair, not a change of conduct</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-589" data-year="2026" data-period="December 2026" data-i="589">
+          </div><div class="tl-item era-now tl-record" id="tl-590" data-year="2026" data-period="December 2026" data-i="590">
             <div class="tl-date">13 Dec 2026</div>
             <div class="tl-text">Herzog interviewed on BBC Sunday with Laura Kuenssberg; MP Adnan Hussain writes to BBC Director General Matt Brittin demanding an explanation, citing the UN Commission's finding that Herzog incited genocide (§6.14A)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-590" data-year="2026" data-period="December 2026" data-i="590">
+          </div><div class="tl-item era-now tl-record" id="tl-591" data-year="2026" data-period="December 2026" data-i="591">
+            <div class="tl-date">13 Dec 2026</div>
+            <div class="tl-text">Ghazal al-Louh, 6 or 7 (reports differ), shot dead east of Deir al-Balah, dies at al-Aqsa Martyrs Hospital (Arab News, Drop Site; §6.14C)</div>
+            
+          </div><div class="tl-item era-now tl-record" id="tl-592" data-year="2026" data-period="December 2026" data-i="592">
             <div class="tl-date">13 Dec 2026</div>
             <div class="tl-text">Foreign Minister Lapid at handover ceremony: "Children shouldn't die in adults' wars"; ministers who say starving civilians is permissible, or call for an atomic bomb on Gaza, "will be fired" (Ynet; §4.5B)</div>
             
-          </div><div class="tl-item era-now tl-context" id="tl-591" data-year="2026" data-period="December 2026" data-i="591">
+          </div><div class="tl-item era-now tl-context" id="tl-593" data-year="2026" data-period="December 2026" data-i="593">
             <div class="tl-date">13 December 2026</div>
             <div class="tl-text">A Telegraph column presents the new Israeli government as showing its “fanatics the door”, calling violent settlers “a rounding error”</div>
             <div class="tl-note">Set against Israeli security data (about 1,200 incidents Jan-Nov 2026), Amnesty’s findings and the omission of Gaza (§22.3).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-592" data-year="2026" data-period="December 2026" data-i="592">
+          </div><div class="tl-item era-now tl-context" id="tl-594" data-year="2026" data-period="December 2026" data-i="594">
             <div class="tl-date">13 December 2026</div>
             <div class="tl-text">New Foreign Minister Yair Lapid announces Israel will reopen its Dublin embassy (closed December 2024) and return its ambassador to Madrid: “All boycott policies end today”; Ireland welcomes it cautiously</div>
             <div class="tl-note">Irish Times, BBC, Fakti.bg; The Telegraph. Framed as a fight against “outright lies”, with no change on Gaza, a Palestinian state or a date; assessed in §4.5B as reputational repair, not a change of conduct.</div>
-          </div><div class="tl-item era-now tl-record" id="tl-593" data-year="2026" data-period="December 2026" data-i="593">
+          </div><div class="tl-item era-now tl-record" id="tl-595" data-year="2026" data-period="December 2026" data-i="595">
             <div class="tl-date">14 Dec 2026</div>
             <div class="tl-text">Opposition Leader Netanyahu tells Likud faction that Jerusalem could get a "Muslim mayor" as a result of the new government's reliance on Arab parties; "Moshe Lion will be the first victim" (Israel National News; §4.5C)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-594" data-year="2026" data-period="December 2026" data-i="594">
+          </div><div class="tl-item era-now tl-record" id="tl-596" data-year="2026" data-period="December 2026" data-i="596">
             <div class="tl-date">14 Dec 2026</div>
             <div class="tl-text">Eisenkot asks Commission President von der Leyen to shelve EU sanctions; Kallas: new government a "chance for a change"; settlement-trade ban expected to be "parked" (Irish Times; §15.12J)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-595" data-year="2026" data-period="December 2026" data-i="595">
+          </div><div class="tl-item era-now tl-record" id="tl-597" data-year="2026" data-period="December 2026" data-i="597">
             <div class="tl-date">14 Dec 2026</div>
             <div class="tl-text">Germany's 7 December submission to the ICJ (Nicaragua v. Germany) calls the Myanmar judgment's "duty to prevent" holding a "clearcut departure" from precedent (The Guardian; §6.13)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-596" data-year="2026" data-period="December 2026" data-i="596">
+          </div><div class="tl-item era-now tl-record" id="tl-598" data-year="2026" data-period="December 2026" data-i="598">
             <div class="tl-date">15 Dec 2026</div>
             <div class="tl-text">Lapid receives Kallas in Jerusalem, acknowledges conditions in Gaza "horrific and unbearable", rejects the apartheid charge (Anadolu/Ynet; §15.12J)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-597" data-year="2026" data-period="December 2026" data-i="597">
+          </div><div class="tl-item era-now tl-record" id="tl-599" data-year="2026" data-period="December 2026" data-i="599">
             <div class="tl-date">15 Dec 2026</div>
             <div class="tl-text">EHRC takes no further action "at this stage" against the Green Party over the "Zionism is racism" motion, citing the party's assurances on its practical effects and status, and asks it to clarify the motion publicly (Jewish News, BBC, The Guardian, Middle East Eye, Novara Media; §21.10)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-598" data-year="2026" data-period="December 2026" data-i="598">
+          </div><div class="tl-item era-now tl-record" id="tl-600" data-year="2026" data-period="December 2026" data-i="600">
             <div class="tl-date">15 Dec 2026</div>
             <div class="tl-text">Human Rights Watch: Israeli conduct along the "Yellow Line" forces all eight humanitarian organisations it interviewed to suspend or reduce operations; OCHA: restrictions cover 65 per cent of Gaza (HRW, 15 December; §6.14B)</div>
             
-          </div><div class="tl-item era-now tl-context" id="tl-599" data-year="2026" data-period="December 2026" data-i="599">
+          </div><div class="tl-item era-now tl-context" id="tl-601" data-year="2026" data-period="December 2026" data-i="601">
             <div class="tl-date">15 December 2026</div>
             <div class="tl-text">Right-wing protest at the Chords Bridge, Jerusalem: Arab bus driver, woman driver and delivery worker attacked to chants of “Death to Arabs”; water cannon; four arrests</div>
             <div class="tl-note">JNS, The Jerusalem Post, NBC, BBC, DW, Ynet; police say a riot, a special investigative team set up (§4.5D).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-600" data-year="2026" data-period="December 2026" data-i="600">
+          </div><div class="tl-item era-now tl-context" id="tl-602" data-year="2026" data-period="December 2026" data-i="602">
             <div class="tl-date">16 December 2026</div>
             <div class="tl-text">Prime Minister Eisenkot says the Jerusalem incidents “cross a red line” and pledges the government will protect “Jews and Arabs alike”; Ynet reports further attacks and 10 arrests in the north</div>
             <div class="tl-note">JNS, The Jerusalem Post, BBC, NBC, DW, Ynet; the Telegraph headline “‘Death to Arabs’ protests spread through Jerusalem” is qualified in §4.5D.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-601" data-year="2026" data-period="December 2026" data-i="601">
+          </div><div class="tl-item era-now tl-context" id="tl-603" data-year="2026" data-period="December 2026" data-i="603">
             <div class="tl-date">16 December 2026</div>
             <div class="tl-text">Israeli artillery shell strikes UNDOF Position 12A on Mount Hermon, Syria: four Nepalese UN peacekeepers killed, 12 to 15 wounded; Israel calls it an inadvertent strike and opens an inquiry</div>
             <div class="tl-note">BBC, Al Jazeera, Sky News, CNN, The Times of Israel; the shell's purpose and the toll's first reporting (two, then four) are set out in §8.3A.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-602" data-year="2026" data-period="December 2026" data-i="602">
+          </div><div class="tl-item era-now tl-context" id="tl-604" data-year="2026" data-period="December 2026" data-i="604">
             <div class="tl-date">16 December 2026</div>
             <div class="tl-text">Civil Administration Higher Planning Council advances plans for about 3,100 settlement housing units, the first such approval under the Eisenkot government (Peace Now: 3,104; Defence Ministry: 3,028); Defence Minister Lieberman welcomes it: "We are committed to strengthening the settlements"</div>
             <div class="tl-note">Peace Now's release and plan table; Middle East Monitor, The Guardian, Reuters, Times of Israel headlines; the count differs between sources (§9.11).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-603" data-year="2026" data-period="December 2026" data-i="603">
+          </div><div class="tl-item era-now tl-context" id="tl-605" data-year="2026" data-period="December 2026" data-i="605">
             <div class="tl-date">17 December 2026</div>
             <div class="tl-text">Human Rights Watch: Israeli forces are killing and wounding children near Gaza's "Yellow Line"; at least three children killed near it since the new government took office on 10 December; UNICEF: nearly half of the 340 children killed since the ceasefire died near the line</div>
             <div class="tl-note">HRW, 17 December 2026 (read in full); the UNICEF figure is as HRW cites it; HRW could not verify the source of the fire in one killing (§6.14B).</div>
@@ -2779,13 +2787,13 @@
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-flag">
-      <img class="flag-ps" src="../assets/flag-palestine.svg?v=235" alt="Flag of Palestine" loading="lazy" decoding="async">
+      <img class="flag-ps" src="../assets/flag-palestine.svg?v=236" alt="Flag of Palestine" loading="lazy" decoding="async">
       <span class="flag-rule"></span>
     </div>
     <p><strong>Source document:</strong> the report in full — a forensic academic survey applying identical
             evidentiary standards to all actors. Every heading, paragraph, list and table it contains is
             reproduced in the <a href="../index.html#/evidence">Evidence</a> section without omission.</p>
-    <p class="muted" id="footer-stats">324,018 words · 36 parts · 262 sections · 16 tables · 604 chronology entries · 163 documented statements · 856 linked sources · 101 bibliography entries. Casualty time-series: <a href="https://data.techforpalestine.org/" target="_blank" rel="noopener">Tech For Palestine</a> (public domain), 2023-10 – 2026-12.</p>
+    <p class="muted" id="footer-stats">326,026 words · 36 parts · 263 sections · 16 tables · 606 chronology entries · 163 documented statements · 856 linked sources · 101 bibliography entries. Casualty time-series: <a href="https://data.techforpalestine.org/" target="_blank" rel="noopener">Tech For Palestine</a> (public domain), 2023-10 – 2026-12.</p>
     <!-- A record meant to be used in an argument has to be citable in one.
          Filled in by app.js with the route on screen and the date of the data
          it is showing, so a citation copied from here names the version the
@@ -2793,7 +2801,7 @@
     <details class="cite" id="cite">
       <summary>Cite this record</summary>
       <div class="cite-body">
-        <p class="small muted" id="cite-note">This is a living document. The figures below were compiled on 17 December 2026; the casualty series runs to 16 December 2026. Cite the date you read it, not only the year.</p>
+        <p class="small muted" id="cite-note">This is a living document. The figures below were compiled on 17 December 2026; the casualty series runs to 17 December 2026. Cite the date you read it, not only the year.</p>
         <div class="cite-row" data-style="apa"><b>APA</b><code id="cite-apa">Kayani, U. (2026). The Documented Record — Israel and the Occupied Territories, 1917–2026 (Timeline section) [Data set and report]. Retrieved 17 December 2026, from https://palestinerecord.github.io/#/timeline</code></div>
         <div class="cite-row" data-style="harvard"><b>Harvard</b><code id="cite-harvard">Kayani, U. (2026) The Documented Record — Israel and the Occupied Territories, 1917–2026 (Timeline section). Available at: https://palestinerecord.github.io/#/timeline (Accessed: 17 December 2026).</code></div>
         <div class="cite-row" data-style="bibtex"><b>BibTeX</b><code id="cite-bibtex">@misc{palestinerecord2026,
