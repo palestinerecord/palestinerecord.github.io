@@ -5,15 +5,15 @@
   "source": "data/provenance.json; data/statements.json",
   "repo": "palestinerecord/palestinerecord.github.io",
   "label": "challenge",
-  "entries": 536,
+  "entries": 539,
   "kinds": {
-   "figure": 139,
+   "figure": 142,
    "statement": 163,
    "record": 234
   },
-  "single_origin": 382,
+  "single_origin": 385,
   "exposed": 234,
-  "claims": 595
+  "claims": 598
  },
  "conditions": [
   {
@@ -634,9 +634,9 @@
     "palestinian-ngo"
    ],
    "note": "The commonest objection to this record is that the casualty figures come from the Gaza Ministry of Health. This removes the ministry, the Palestinian Central Bureau of Statistics, WAFA and every Palestinian human rights organisation.",
-   "stands": 464,
+   "stands": 465,
    "falls": 31,
-   "share": 93.7
+   "share": 93.8
   },
   {
    "id": "no-israeli",
@@ -648,9 +648,9 @@
     "israeli-media"
    ],
    "note": "The mirror objection, that Israeli critics of the state are unrepresentative. This removes B'Tselem, Yesh Din, Breaking the Silence, Haaretz, the Israeli courts and the military’s own statements.",
-   "stands": 415,
+   "stands": 416,
    "falls": 80,
-   "share": 83.8
+   "share": 83.9
   },
   {
    "id": "no-un",
@@ -659,7 +659,7 @@
     "un"
    ],
    "note": "The objection that UN bodies are institutionally hostile. This removes OCHA, UNRWA, the WHO, the Commission of Inquiry, the Special Rapporteurs and the IPC.",
-   "stands": 427,
+   "stands": 428,
    "falls": 68,
    "share": 86.3
   },
@@ -672,7 +672,7 @@
     "israeli-ngo"
    ],
    "note": "The objection that the NGO sector campaigns rather than reports. This removes Amnesty, Human Rights Watch and every organisation of that kind on any side.",
-   "stands": 391,
+   "stands": 392,
    "falls": 104,
    "share": 79.0
   },
@@ -687,9 +687,9 @@
     "data-project"
    ],
    "note": "The hardest test the record can be put to: nothing Palestinian, nothing from the UN, nothing from an NGO. What is left is the Israeli state, the Israeli press, Israeli human rights organisations, Western states, Western courts, Western universities and the Western press.",
-   "stands": 293,
+   "stands": 294,
    "falls": 202,
-   "share": 59.2
+   "share": 59.3
   }
  ],
  "entries": [
@@ -5367,6 +5367,19 @@
    "context": "One vendor, two states"
   },
   {
+   "id": "figures-countries-backing-a-binding-autonomous-weapons-treaty",
+   "claim": "Countries backing a binding autonomous-weapons treaty",
+   "kind": "figure",
+   "file": "figures.json",
+   "sources": [],
+   "origins": [],
+   "independence": 0,
+   "falls": [],
+   "value": 98,
+   "attribution": "Stop Killer Robots, via WIRED Middle East, 7 December 2026",
+   "context": "Humanoid robots for Gaza: reported, not confirmed"
+  },
+  {
    "id": "figures-nhs-federated-data-platform-contract",
    "claim": "NHS Federated Data Platform contract",
    "kind": "figure",
@@ -5378,6 +5391,19 @@
    "value": 330,
    "attribution": "House of Commons Science, Innovation and Technology Committee, 3 June 2026",
    "context": "One vendor, two states"
+  },
+  {
+   "id": "figures-phantom-mk1-humanoid-robots-reported-under-discussion",
+   "claim": "Phantom MK1 humanoid robots reported under discussion",
+   "kind": "figure",
+   "file": "figures.json",
+   "sources": [],
+   "origins": [],
+   "independence": 0,
+   "falls": [],
+   "value": 1000,
+   "attribution": "Financial Times, 11 November 2026, via Tech Times (13 November 2026) and WIRED Middle East (7 December 2026)",
+   "context": "Humanoid robots for Gaza: reported, not confirmed"
   },
   {
    "id": "figures-single-issue-arms-licences-approved-october-to-december-2024",
@@ -6643,6 +6669,23 @@
    "value": 15,
    "attribution": "NewsCord, \"BBC: The Would Say Files\" (5 November 2026), via Middle East Monitor, 11 November 2026",
    "context": "The BBC's coverage of Gaza, as measured"
+  },
+  {
+   "id": "figures-borrowed-from-the-company-by-its-chief-executive",
+   "claim": "Borrowed from the company by its chief executive",
+   "kind": "figure",
+   "file": "figures.json",
+   "sources": [
+    "trade-press"
+   ],
+   "origins": [
+    "media"
+   ],
+   "independence": 1,
+   "falls": [],
+   "value": 4.6,
+   "attribution": "CNBC, 14 November 2026; WIRED Middle East, 7 December 2026",
+   "context": "Humanoid robots for Gaza: reported, not confirmed"
   },
   {
    "id": "figures-british-military-flights-to-israel-in-the-new-government-s-fir",

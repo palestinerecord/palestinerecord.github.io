@@ -74,7 +74,7 @@
     "id": "media",
     "label": "International press",
     "sources": 22,
-    "claims": 104
+    "claims": 105
    },
    {
     "id": "data-project",
@@ -91,9 +91,9 @@
   ]
  },
  "summary": {
-  "claims": 595,
-  "attributed": 495,
-  "unattributed": 100,
+  "claims": 598,
+  "attributed": 496,
+  "unattributed": 102,
   "sources": 127,
   "origins": 14,
   "multi_source": 193,
@@ -108,9 +108,9 @@
     "palestinian-ngo"
    ],
    "note": "The commonest objection to this record is that the casualty figures come from the Gaza Ministry of Health. This removes the ministry, the Palestinian Central Bureau of Statistics, WAFA and every Palestinian human rights organisation.",
-   "stands": 464,
+   "stands": 465,
    "falls": 31,
-   "share": 93.7
+   "share": 93.8
   },
   {
    "id": "no-israeli",
@@ -122,9 +122,9 @@
     "israeli-media"
    ],
    "note": "The mirror objection, that Israeli critics of the state are unrepresentative. This removes B'Tselem, Yesh Din, Breaking the Silence, Haaretz, the Israeli courts and the military’s own statements.",
-   "stands": 415,
+   "stands": 416,
    "falls": 80,
-   "share": 83.8
+   "share": 83.9
   },
   {
    "id": "no-un",
@@ -133,7 +133,7 @@
     "un"
    ],
    "note": "The objection that UN bodies are institutionally hostile. This removes OCHA, UNRWA, the WHO, the Commission of Inquiry, the Special Rapporteurs and the IPC.",
-   "stands": 427,
+   "stands": 428,
    "falls": 68,
    "share": 86.3
   },
@@ -146,7 +146,7 @@
     "israeli-ngo"
    ],
    "note": "The objection that the NGO sector campaigns rather than reports. This removes Amnesty, Human Rights Watch and every organisation of that kind on any side.",
-   "stands": 391,
+   "stands": 392,
    "falls": 104,
    "share": 79.0
   },
@@ -161,9 +161,9 @@
     "data-project"
    ],
    "note": "The hardest test the record can be put to: nothing Palestinian, nothing from the UN, nothing from an NGO. What is left is the Israeli state, the Israeli press, Israeli human rights organisations, Western states, Western courts, Western universities and the Western press.",
-   "stands": 293,
+   "stands": 294,
    "falls": 202,
-   "share": 59.2
+   "share": 59.3
   }
  ],
  "sources": [
@@ -197,7 +197,7 @@
    "kind": "press",
    "origin": "media",
    "origin_label": "International press",
-   "claims": 33
+   "claims": 34
   },
   {
    "id": "aljazeera",
@@ -1187,7 +1187,7 @@
  "files": [
   {
    "file": "figures.json",
-   "claims": 67
+   "claims": 70
   },
   {
    "file": "statements.json",
@@ -2184,6 +2184,44 @@
     "site-derived"
    ],
    "id": "figures-bbc-staff-who-signed-open-letters-against-its-gaza-coverage-20"
+  },
+  {
+   "file": "figures.json",
+   "path": "humanoid_robots.items[0]",
+   "label": "Phantom MK1 humanoid robots reported under discussion",
+   "value": 1000,
+   "numeric": true,
+   "ref": "",
+   "date": "",
+   "source_text": "Financial Times, 11 November 2026, via Tech Times (13 November 2026) and WIRED Middle East (7 December 2026)",
+   "sources": [],
+   "id": "figures-phantom-mk1-humanoid-robots-reported-under-discussion"
+  },
+  {
+   "file": "figures.json",
+   "path": "humanoid_robots.items[1]",
+   "label": "Borrowed from the company by its chief executive",
+   "value": 4.6,
+   "numeric": true,
+   "ref": "",
+   "date": "",
+   "source_text": "CNBC, 14 November 2026; WIRED Middle East, 7 December 2026",
+   "sources": [
+    "trade-press"
+   ],
+   "id": "figures-borrowed-from-the-company-by-its-chief-executive"
+  },
+  {
+   "file": "figures.json",
+   "path": "humanoid_robots.items[2]",
+   "label": "Countries backing a binding autonomous-weapons treaty",
+   "value": 98,
+   "numeric": true,
+   "ref": "",
+   "date": "",
+   "source_text": "Stop Killer Robots, via WIRED Middle East, 7 December 2026",
+   "sources": [],
+   "id": "figures-countries-backing-a-binding-autonomous-weapons-treaty"
   },
   {
    "file": "statements.json",
