@@ -2503,6 +2503,34 @@
       "context": "Post on X in Hebrew from the verified account @AvigdorLiberman at 18:45 UTC, during the temporary truce; about 5.8 million views at retrieval on 16 December 2026. Al Jazeera renders it \"There are no innocent people in Gaza\" and BattleLines \"There are no innocents in Gaza\"; the Hebrew is the controlling text. BattleLines says the post was cited by South Africa at the ICJ; that was not confirmed.",
       "source": "The post itself (retrieved 16 December 2026); Al Jazeera (Refaat Ibrahim), 16 December 2026; BattleLines with Owen Jones, 15 December 2026 (§6.2, §22.5).",
       "significance": "Made from the opposition, so it goes to the climate of incitement rather than to the chain of command; the speaker now holds the defence portfolio. Recorded for what it says about the civilian status of a population, not as an order or a policy."
+    },
+    {
+      "speaker": "Avigdor Lieberman",
+      "role": "Foreign Minister on this date; Defence Minister from 10 December 2026",
+      "date": "8 March 2015",
+      "sort": "2015-03-08",
+      "cat": [
+        "dehumanisation"
+      ],
+      "tier": "Cabinet",
+      "quote": "Those who are against us, there is no other option before us - we must raise the axe and chop off their heads.",
+      "context": "Election rally in Herzliya; the target, on the press reports, was Arab citizens of Israel judged disloyal. The Washington Post headlined it \"Israeli foreign minister says disloyal Arabs should be beheaded\". English wording as given by BattleLines with Owen Jones; only the Post's headline and report of the rally were read.",
+      "source": "The Washington Post (Ishaan Tharoor), 10 March 2015; BattleLines with Owen Jones, 15 December 2026 (§6.2, §22.6).",
+      "significance": "A serving Foreign Minister's public call, in a campaign speech, for violence against a part of Israel's own population. It predates the war by eight years and does not go to the conduct of 2023-2026; it is recorded for the climate of incitement and for the standing of the man who now holds the defence portfolio."
+    },
+    {
+      "speaker": "Avigdor Lieberman",
+      "role": "Leader of Yisrael Beiteinu; opposition member of the Knesset on this date; Defence Minister from 10 December 2026",
+      "date": "Late December 2023",
+      "sort": "2023-12-30",
+      "cat": [
+        "cleansing"
+      ],
+      "tier": "Legislature",
+      "quote": "We won't stand in the way of 1.5 million people from Gaza leaving to Sinai.",
+      "context": "Interview with Channel 11, in which he proposed destroying the Philadelphi Corridor on Gaza's border with Egypt. Headline wording from Middle East Monitor; BattleLines gives \"I estimate that one and a half million Gazans will leave for Sinai and we will not disturb anyone\". The exact date of the interview was not established; reported on 30 December 2023.",
+      "source": "Middle East Monitor, 30 December 2023; BattleLines with Owen Jones, 15 December 2026 (§6.2, §22.6).",
+      "significance": "A statement of willingness that Gaza's population depart for Egypt, made from the opposition, not an order or a policy. It goes to the climate on displacement and forcible transfer; it is not placed under dolus specialis."
     }
   ]
 }
