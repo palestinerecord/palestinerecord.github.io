@@ -1276,5 +1276,48 @@
     "source": "The Nerve, 27 January 2026"
    }
   ]
+ },
+ "bbc_coverage": {
+  "title": "The BBC's coverage of Gaza, as measured",
+  "subtitle": "Interviews, articles and headlines counted by monitors with a declared position; none of it is a finding by a court, a regulator or the BBC's own review, which was announced on 2 December 2026 and has not reported.",
+  "ref": "§15.9E",
+  "items": [
+   {
+    "label": "BBC interviews in which Israel's case was put to critics of Israel",
+    "value": 252,
+    "note": "of 267 interviews, October 2023 to October 2026, found by searching the subtitles of more than 51,000 BBC News channel programmes and checking each hit by hand",
+    "source": "NewsCord, \"BBC: The Would Say Files\" (5 November 2026), via Middle East Monitor, 11 November 2026"
+   },
+   {
+    "label": "BBC interviews in which the Palestinian case was put to defenders of Israel",
+    "value": 15,
+    "note": "ten of the 15 in the six weeks after 7 October 2023, five in the three years after",
+    "source": "NewsCord, \"BBC: The Would Say Files\" (5 November 2026), via Middle East Monitor, 11 November 2026"
+   },
+   {
+    "label": "Written BBC claims of criticism of Israel to which Israel's position was added (per cent)",
+    "value": 49,
+    "note": "1,771 of 3,648 claims in 1,618 articles",
+    "source": "NewsCord, \"BBC: The Would Say Files\" (5 November 2026), via Middle East Monitor, 11 November 2026"
+   },
+   {
+    "label": "Written BBC claims by Israel to which a Palestinian or UN position was added (per cent)",
+    "value": 38,
+    "note": "914 of 2,431 claims; 39 per cent (855 of 2,165) when the claim was by Israel's government or army",
+    "source": "NewsCord, \"BBC: The Would Say Files\" (5 November 2026), via Middle East Monitor, 11 November 2026"
+   },
+   {
+    "label": "Headlines on the UN peacekeepers killed at UNDOF position 12A that carried accident language",
+    "value": 43,
+    "note": "of 113 headline entries in NewsCord's collection; 14 carried Syria's criticism and one Nepal's; NewsCord scores the BBC article at 68 words before Israel's explanation is attributed (the BBC bulletin itself was not obtained)",
+    "source": "NewsCord, \"The Guardian put Israel's excuse before the word 'kills'\", 16 December 2026"
+   },
+   {
+    "label": "BBC staff who signed open letters against its Gaza coverage, 2024 and 2025",
+    "value": 341,
+    "note": "more than 230 in 2024 and 111 in 2025",
+    "source": "Open letters as reported (see §15.9)"
+   }
+  ]
  }
 }

@@ -74,13 +74,13 @@
     "id": "media",
     "label": "International press",
     "sources": 22,
-    "claims": 96
+    "claims": 101
    },
    {
     "id": "data-project",
     "label": "Open datasets and derived figures",
     "sources": 4,
-    "claims": 62
+    "claims": 63
    },
    {
     "id": "archive",
@@ -91,8 +91,8 @@
   ]
  },
  "summary": {
-  "claims": 586,
-  "attributed": 486,
+  "claims": 592,
+  "attributed": 492,
   "unattributed": 100,
   "sources": 127,
   "origins": 14,
@@ -108,9 +108,9 @@
     "palestinian-ngo"
    ],
    "note": "The commonest objection to this record is that the casualty figures come from the Gaza Ministry of Health. This removes the ministry, the Palestinian Central Bureau of Statistics, WAFA and every Palestinian human rights organisation.",
-   "stands": 455,
+   "stands": 461,
    "falls": 31,
-   "share": 93.6
+   "share": 93.7
   },
   {
    "id": "no-israeli",
@@ -122,9 +122,9 @@
     "israeli-media"
    ],
    "note": "The mirror objection, that Israeli critics of the state are unrepresentative. This removes B'Tselem, Yesh Din, Breaking the Silence, Haaretz, the Israeli courts and the military’s own statements.",
-   "stands": 406,
+   "stands": 412,
    "falls": 80,
-   "share": 83.5
+   "share": 83.7
   },
   {
    "id": "no-un",
@@ -133,9 +133,9 @@
     "un"
    ],
    "note": "The objection that UN bodies are institutionally hostile. This removes OCHA, UNRWA, the WHO, the Commission of Inquiry, the Special Rapporteurs and the IPC.",
-   "stands": 418,
+   "stands": 424,
    "falls": 68,
-   "share": 86.0
+   "share": 86.2
   },
   {
    "id": "no-ngo",
@@ -146,9 +146,9 @@
     "israeli-ngo"
    ],
    "note": "The objection that the NGO sector campaigns rather than reports. This removes Amnesty, Human Rights Watch and every organisation of that kind on any side.",
-   "stands": 382,
+   "stands": 388,
    "falls": 104,
-   "share": 78.6
+   "share": 78.9
   },
   {
    "id": "israeli-western-only",
@@ -161,9 +161,9 @@
     "data-project"
    ],
    "note": "The hardest test the record can be put to: nothing Palestinian, nothing from the UN, nothing from an NGO. What is left is the Israeli state, the Israeli press, Israeli human rights organisations, Western states, Western courts, Western universities and the Western press.",
-   "stands": 285,
-   "falls": 201,
-   "share": 58.6
+   "stands": 290,
+   "falls": 202,
+   "share": 58.9
   }
  ],
  "sources": [
@@ -205,7 +205,7 @@
    "kind": "derived",
    "origin": "data-project",
    "origin_label": "Open datasets and derived figures",
-   "claims": 28
+   "claims": 29
   },
   {
    "id": "gaza-moh",
@@ -344,6 +344,14 @@
    "claims": 9
   },
   {
+   "id": "guardian",
+   "name": "The Guardian",
+   "kind": "press",
+   "origin": "media",
+   "origin_label": "International press",
+   "claims": 9
+  },
+  {
    "id": "us-congress",
    "name": "US Congress and the Congressional Research Service",
    "kind": "state",
@@ -368,19 +376,19 @@
    "claims": 8
   },
   {
-   "id": "guardian",
-   "name": "The Guardian",
-   "kind": "press",
-   "origin": "media",
-   "origin_label": "International press",
-   "claims": 8
-  },
-  {
    "id": "amnesty",
    "name": "Amnesty International",
    "kind": "ngo",
    "origin": "international-ngo",
    "origin_label": "International human rights organisations",
+   "claims": 7
+  },
+  {
+   "id": "bbc",
+   "name": "BBC",
+   "kind": "press",
+   "origin": "media",
+   "origin_label": "International press",
    "claims": 7
   },
   {
@@ -677,14 +685,6 @@
    "kind": "ngo",
    "origin": "palestinian-ngo",
    "origin_label": "Palestinian human rights organisations",
-   "claims": 3
-  },
-  {
-   "id": "bbc",
-   "name": "BBC",
-   "kind": "press",
-   "origin": "media",
-   "origin_label": "International press",
    "claims": 3
   },
   {
@@ -1187,7 +1187,7 @@
  "files": [
   {
    "file": "figures.json",
-   "claims": 58
+   "claims": 64
   },
   {
    "file": "statements.json",
@@ -2050,6 +2050,90 @@
    "source_text": "The Nerve, 27 January 2026",
    "sources": [],
    "id": "figures-contracts-with-the-atomic-weapons-establishment"
+  },
+  {
+   "file": "figures.json",
+   "path": "bbc_coverage.items[0]",
+   "label": "BBC interviews in which Israel's case was put to critics of Israel",
+   "value": 252,
+   "numeric": true,
+   "ref": "",
+   "date": "",
+   "source_text": "NewsCord, \"BBC: The Would Say Files\" (5 November 2026), via Middle East Monitor, 11 November 2026",
+   "sources": [
+    "bbc"
+   ],
+   "id": "figures-bbc-interviews-in-which-israel-s-case-was-put-to-critics-of-is"
+  },
+  {
+   "file": "figures.json",
+   "path": "bbc_coverage.items[1]",
+   "label": "BBC interviews in which the Palestinian case was put to defenders of Israel",
+   "value": 15,
+   "numeric": true,
+   "ref": "",
+   "date": "",
+   "source_text": "NewsCord, \"BBC: The Would Say Files\" (5 November 2026), via Middle East Monitor, 11 November 2026",
+   "sources": [
+    "bbc"
+   ],
+   "id": "figures-bbc-interviews-in-which-the-palestinian-case-was-put-to-defend"
+  },
+  {
+   "file": "figures.json",
+   "path": "bbc_coverage.items[2]",
+   "label": "Written BBC claims of criticism of Israel to which Israel's position was added (per cent)",
+   "value": 49,
+   "numeric": true,
+   "ref": "",
+   "date": "",
+   "source_text": "NewsCord, \"BBC: The Would Say Files\" (5 November 2026), via Middle East Monitor, 11 November 2026",
+   "sources": [
+    "bbc"
+   ],
+   "id": "figures-written-bbc-claims-of-criticism-of-israel-to-which-israel-s-po"
+  },
+  {
+   "file": "figures.json",
+   "path": "bbc_coverage.items[3]",
+   "label": "Written BBC claims by Israel to which a Palestinian or UN position was added (per cent)",
+   "value": 38,
+   "numeric": true,
+   "ref": "",
+   "date": "",
+   "source_text": "NewsCord, \"BBC: The Would Say Files\" (5 November 2026), via Middle East Monitor, 11 November 2026",
+   "sources": [
+    "bbc"
+   ],
+   "id": "figures-written-bbc-claims-by-israel-to-which-a-palestinian-or-un-posi"
+  },
+  {
+   "file": "figures.json",
+   "path": "bbc_coverage.items[4]",
+   "label": "Headlines on the UN peacekeepers killed at UNDOF position 12A that carried accident language",
+   "value": 43,
+   "numeric": true,
+   "ref": "",
+   "date": "",
+   "source_text": "NewsCord, \"The Guardian put Israel's excuse before the word 'kills'\", 16 December 2026",
+   "sources": [
+    "guardian"
+   ],
+   "id": "figures-headlines-on-the-un-peacekeepers-killed-at-undof-position-12a-"
+  },
+  {
+   "file": "figures.json",
+   "path": "bbc_coverage.items[5]",
+   "label": "BBC staff who signed open letters against its Gaza coverage, 2024 and 2025",
+   "value": 341,
+   "numeric": true,
+   "ref": "",
+   "date": "",
+   "source_text": "Open letters as reported (see §15.9)",
+   "sources": [
+    "site-derived"
+   ],
+   "id": "figures-bbc-staff-who-signed-open-letters-against-its-gaza-coverage-20"
   },
   {
    "file": "statements.json",

@@ -2717,6 +2717,13 @@
     {
       "date": "5 November 2026",
       "year": 2026,
+      "sort": "2026-11-05",
+      "event": "NewsCord publishes \"BBC: The Would Say Files\": Israel's case put to critics in 252 of 267 BBC interviews, the Palestinian case to defenders in 15",
+      "note": "Reported by Middle East Monitor, 11 November 2026; a media-criticism platform's own count, not peer-reviewed (§15.9E)."
+    },
+    {
+      "date": "5 November 2026",
+      "year": 2026,
       "sort": "2026-11-05a",
       "event": "NatCen: 78% of Britons see Israel as a serious threat to world peace, up from 48% in 2005",
       "note": "British Social Attitudes 43, spring 2026 panel (§15.10)."
@@ -2911,6 +2918,13 @@
       "note": "IDF: it targets terrorist infrastructure, not the education system; relayed by The Guardian (§6.18)."
     },
     {
+      "date": "2 December 2026",
+      "year": 2026,
+      "sort": "2026-12-02",
+      "event": "The BBC board announces an independent review of its coverage of Israel, Gaza, the West Bank and southern Lebanon, the fourth of its thematic reviews, to cover the two years from just before 7 October 2023",
+      "note": "The Guardian, 2 December 2026; the government's antisemitism adviser Lord Mann had opened a separate inquiry into the BBC the week before; no findings published (§15.9E)."
+    },
+    {
       "date": "7 December 2026",
       "year": 2026,
       "sort": "2026-12-07a",
@@ -3049,6 +3063,13 @@
       "sort": "2026-12-16b",
       "event": "Israeli artillery shell strikes UNDOF Position 12A on Mount Hermon, Syria: four Nepalese UN peacekeepers killed, 12 to 15 wounded; Israel calls it an inadvertent strike and opens an inquiry",
       "note": "BBC, Al Jazeera, Sky News, CNN, The Times of Israel; the shell's purpose and the toll's first reporting (two, then four) are set out in §8.3A."
+    },
+    {
+      "date": "16 December 2026",
+      "year": 2026,
+      "sort": "2026-12-16b",
+      "event": "Israeli artillery kills four Nepalese UN peacekeepers at UNDOF position 12A; NewsCord's analysis finds accident language in 43 of 113 headlines and says the BBC News at Ten led with Israel's version (the bulletin was not obtained)",
+      "note": "BBC News, Al Jazeera, CNN, Sky News, Times of Israel (§8.3A, §15.9E)."
     },
     {
       "date": "16 December 2026",

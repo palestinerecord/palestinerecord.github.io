@@ -181,7 +181,7 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=236" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=237" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
@@ -305,7 +305,7 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=236" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=237" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
@@ -693,6 +693,13 @@ const Views = (function () {
           ${D.long.complicity.us_aid.cumulative.map((x, i) => statCard({ label: x.label, value: x.value, unit: 'bn', suffix: '$', source: esc(x.source) }, ['', '', 'red', 'amber'][i])).join('')}
         </div>
         <ul style="margin-top:18px">${D.long.complicity.us_aid.notes.map((n) => `<li class="lvl0">${esc(n)}</li>`).join('')}</ul>
+      </section>
+
+      <section class="section">
+        ${head('The broadcaster', f.bbc_coverage.title, f.bbc_coverage.subtitle)}
+        <div class="grid c3" style="margin-top:22px">
+          ${f.bbc_coverage.items.map((x, i) => statCard({ label: x.label, value: x.value, note: x.note, source: x.source, ref: f.bbc_coverage.ref }, ['', 'red', 'amber', 'amber', 'red', ''][i % 6])).join('')}
+        </div>
       </section>
 
       <section class="section">
