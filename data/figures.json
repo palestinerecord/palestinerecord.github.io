@@ -1229,6 +1229,27 @@
     "value": 13,
     "note": "six of them BAE strategic partners receiving up to £15m a year; at Sheffield an investigator spoke to BAE before disciplining four students, and Southampton passed news of a planned protest to the company",
     "source": "Liberty Investigates and Al Jazeera, 24 September 2026"
+   },
+   {
+    "label": "British-Israeli dual nationals serving in the IDF (March 2025)",
+    "value": 1686,
+    "ref": "§13.3D",
+    "note": "the IDF's own count, disclosed for the first time; with the 383 below, 2,069 people. A soldier with more than one other citizenship is counted more than once in the national table, so rows cannot be added to give a headcount",
+    "source": "Israel Defense Forces response to a Freedom of Information request by Hatzlacha (Elad Man), data as of March 2025; Declassified UK, 11 February 2026; Al Jazeera, 15 February 2026"
+   },
+   {
+    "label": "British-Israeli soldiers holding a third nationality as well (March 2025)",
+    "value": 383,
+    "ref": "§13.3D",
+    "note": "same disclosure; the table shows Britain sixth by dual nationals, behind the US (12,135), France (6,127), Russia (5,067), Germany (3,901) and Ukraine (3,210)",
+    "source": "Israel Defense Forces response to a Freedom of Information request by Hatzlacha (Elad Man), data as of March 2025; Declassified UK, 11 February 2026; Al Jazeera, 15 February 2026"
+   },
+   {
+    "label": "Britons among the IDF's \"lone soldiers\" (August 2024)",
+    "value": 54,
+    "ref": "§13.3D",
+    "note": "of about 3,000 lone soldiers (33 of the 54 through the Tzabar programme); the only British figure public before the 2026 disclosure, and a different category from dual nationals",
+    "source": "Knesset Research and Information Center report on lone soldiers, as cited by Declassified UK, 11 February 2026"
    }
   ]
  },

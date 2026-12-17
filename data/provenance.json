@@ -20,7 +20,7 @@
     "id": "israeli-official",
     "label": "Israeli state, military and ministries",
     "sources": 6,
-    "claims": 13
+    "claims": 16
    },
    {
     "id": "israeli-court",
@@ -74,7 +74,7 @@
     "id": "media",
     "label": "International press",
     "sources": 22,
-    "claims": 101
+    "claims": 104
    },
    {
     "id": "data-project",
@@ -86,18 +86,18 @@
     "id": "archive",
     "label": "Declassified archives",
     "sources": 2,
-    "claims": 16
+    "claims": 19
    }
   ]
  },
  "summary": {
-  "claims": 592,
-  "attributed": 492,
+  "claims": 595,
+  "attributed": 495,
   "unattributed": 100,
   "sources": 127,
   "origins": 14,
-  "multi_source": 190,
-  "independent": 156
+  "multi_source": 193,
+  "independent": 159
  },
  "switches": [
   {
@@ -108,7 +108,7 @@
     "palestinian-ngo"
    ],
    "note": "The commonest objection to this record is that the casualty figures come from the Gaza Ministry of Health. This removes the ministry, the Palestinian Central Bureau of Statistics, WAFA and every Palestinian human rights organisation.",
-   "stands": 461,
+   "stands": 464,
    "falls": 31,
    "share": 93.7
   },
@@ -122,9 +122,9 @@
     "israeli-media"
    ],
    "note": "The mirror objection, that Israeli critics of the state are unrepresentative. This removes B'Tselem, Yesh Din, Breaking the Silence, Haaretz, the Israeli courts and the military’s own statements.",
-   "stands": 412,
+   "stands": 415,
    "falls": 80,
-   "share": 83.7
+   "share": 83.8
   },
   {
    "id": "no-un",
@@ -133,9 +133,9 @@
     "un"
    ],
    "note": "The objection that UN bodies are institutionally hostile. This removes OCHA, UNRWA, the WHO, the Commission of Inquiry, the Special Rapporteurs and the IPC.",
-   "stands": 424,
+   "stands": 427,
    "falls": 68,
-   "share": 86.2
+   "share": 86.3
   },
   {
    "id": "no-ngo",
@@ -146,9 +146,9 @@
     "israeli-ngo"
    ],
    "note": "The objection that the NGO sector campaigns rather than reports. This removes Amnesty, Human Rights Watch and every organisation of that kind on any side.",
-   "stands": 388,
+   "stands": 391,
    "falls": 104,
-   "share": 78.9
+   "share": 79.0
   },
   {
    "id": "israeli-western-only",
@@ -161,9 +161,9 @@
     "data-project"
    ],
    "note": "The hardest test the record can be put to: nothing Palestinian, nothing from the UN, nothing from an NGO. What is left is the Israeli state, the Israeli press, Israeli human rights organisations, Western states, Western courts, Western universities and the Western press.",
-   "stands": 290,
+   "stands": 293,
    "falls": 202,
-   "share": 58.9
+   "share": 59.2
   }
  ],
  "sources": [
@@ -197,7 +197,15 @@
    "kind": "press",
    "origin": "media",
    "origin_label": "International press",
-   "claims": 30
+   "claims": 33
+  },
+  {
+   "id": "aljazeera",
+   "name": "Al Jazeera",
+   "kind": "press",
+   "origin": "media",
+   "origin_label": "International press",
+   "claims": 29
   },
   {
    "id": "site-derived",
@@ -222,14 +230,6 @@
    "origin": "israeli-media",
    "origin_label": "Israeli press",
    "claims": 28
-  },
-  {
-   "id": "aljazeera",
-   "name": "Al Jazeera",
-   "kind": "press",
-   "origin": "media",
-   "origin_label": "International press",
-   "claims": 27
   },
   {
    "id": "icj",
@@ -272,6 +272,14 @@
    "claims": 17
   },
   {
+   "id": "cia-archive",
+   "name": "Declassified state archives",
+   "kind": "archive",
+   "origin": "archive",
+   "origin_label": "Declassified archives",
+   "claims": 15
+  },
+  {
    "id": "tfp",
    "name": "Tech For Palestine open datasets",
    "kind": "dataset",
@@ -294,14 +302,6 @@
    "origin": "israeli-media",
    "origin_label": "Israeli press",
    "claims": 13
-  },
-  {
-   "id": "cia-archive",
-   "name": "Declassified state archives",
-   "kind": "archive",
-   "origin": "archive",
-   "origin_label": "Declassified archives",
-   "claims": 12
   },
   {
    "id": "euromed",
@@ -405,6 +405,14 @@
    "kind": "un",
    "origin": "un",
    "origin_label": "United Nations bodies",
+   "claims": 7
+  },
+  {
+   "id": "idf",
+   "name": "Israel Defense Forces",
+   "kind": "military",
+   "origin": "israeli-official",
+   "origin_label": "Israeli state, military and ministries",
    "claims": 7
   },
   {
@@ -525,14 +533,6 @@
    "kind": "academic",
    "origin": "international-ngo",
    "origin_label": "International human rights organisations",
-   "claims": 5
-  },
-  {
-   "id": "idf",
-   "name": "Israel Defense Forces",
-   "kind": "military",
-   "origin": "israeli-official",
-   "origin_label": "Israeli state, military and ministries",
    "claims": 5
   },
   {
@@ -720,6 +720,14 @@
    "claims": 3
   },
   {
+   "id": "knesset",
+   "name": "Knesset",
+   "kind": "legislature",
+   "origin": "israeli-official",
+   "origin_label": "Israeli state, military and ministries",
+   "claims": 3
+  },
+  {
    "id": "lemkin",
    "name": "Lemkin Institute for Genocide Prevention",
    "kind": "ngo",
@@ -837,14 +845,6 @@
    "kind": "ngo",
    "origin": "international-ngo",
    "origin_label": "International human rights organisations",
-   "claims": 2
-  },
-  {
-   "id": "knesset",
-   "name": "Knesset",
-   "kind": "legislature",
-   "origin": "israeli-official",
-   "origin_label": "Israeli state, military and ministries",
    "claims": 2
   },
   {
@@ -1187,7 +1187,7 @@
  "files": [
   {
    "file": "figures.json",
-   "claims": 64
+   "claims": 67
   },
   {
    "file": "statements.json",
@@ -1988,6 +1988,56 @@
     "aljazeera"
    ],
    "id": "figures-uk-universities-that-discussed-pro-palestine-protest-with-bae-"
+  },
+  {
+   "file": "figures.json",
+   "path": "uk_complicity.items[9]",
+   "label": "British-Israeli dual nationals serving in the IDF (March 2025)",
+   "value": 1686,
+   "numeric": true,
+   "ref": "§13.3D",
+   "date": "",
+   "source_text": "Israel Defense Forces response to a Freedom of Information request by Hatzlacha (Elad Man), data as of March 2025; Declassified UK, 11 February 2026; Al Jazeera, 15 February 2026",
+   "sources": [
+    "idf",
+    "cia-archive",
+    "aljazeera",
+    "trade-press"
+   ],
+   "id": "figures-british-israeli-dual-nationals-serving-in-the-idf-march-2025"
+  },
+  {
+   "file": "figures.json",
+   "path": "uk_complicity.items[10]",
+   "label": "British-Israeli soldiers holding a third nationality as well (March 2025)",
+   "value": 383,
+   "numeric": true,
+   "ref": "§13.3D",
+   "date": "",
+   "source_text": "Israel Defense Forces response to a Freedom of Information request by Hatzlacha (Elad Man), data as of March 2025; Declassified UK, 11 February 2026; Al Jazeera, 15 February 2026",
+   "sources": [
+    "idf",
+    "cia-archive",
+    "aljazeera",
+    "trade-press"
+   ],
+   "id": "figures-british-israeli-soldiers-holding-a-third-nationality-as-well-m"
+  },
+  {
+   "file": "figures.json",
+   "path": "uk_complicity.items[11]",
+   "label": "Britons among the IDF's \"lone soldiers\" (August 2024)",
+   "value": 54,
+   "numeric": true,
+   "ref": "§13.3D",
+   "date": "",
+   "source_text": "Knesset Research and Information Center report on lone soldiers, as cited by Declassified UK, 11 February 2026",
+   "sources": [
+    "knesset",
+    "cia-archive",
+    "trade-press"
+   ],
+   "id": "figures-britons-among-the-idf-s-lone-soldiers-august-2024"
   },
   {
    "file": "figures.json",

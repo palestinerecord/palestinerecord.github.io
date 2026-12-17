@@ -5,15 +5,15 @@
   "source": "data/provenance.json; data/statements.json",
   "repo": "palestinerecord/palestinerecord.github.io",
   "label": "challenge",
-  "entries": 533,
+  "entries": 536,
   "kinds": {
-   "figure": 136,
+   "figure": 139,
    "statement": 163,
    "record": 234
   },
   "single_origin": 382,
   "exposed": 234,
-  "claims": 592
+  "claims": 595
  },
  "conditions": [
   {
@@ -132,6 +132,10 @@
    "name": "Entertainment and trade press",
    "origin": "media"
   },
+  "aljazeera": {
+   "name": "Al Jazeera",
+   "origin": "media"
+  },
   "site-derived": {
    "name": "Derived within this record",
    "origin": "data-project"
@@ -143,10 +147,6 @@
   "israel-tv": {
    "name": "Israeli broadcast media",
    "origin": "israeli-media"
-  },
-  "aljazeera": {
-   "name": "Al Jazeera",
-   "origin": "media"
   },
   "icj": {
    "name": "International Court of Justice",
@@ -168,6 +168,10 @@
    "name": "UN Commission of Inquiry on the OPT",
    "origin": "un"
   },
+  "cia-archive": {
+   "name": "Declassified state archives",
+   "origin": "archive"
+  },
   "tfp": {
    "name": "Tech For Palestine open datasets",
    "origin": "data-project"
@@ -179,10 +183,6 @@
   "jpost": {
    "name": "The Jerusalem Post",
    "origin": "israeli-media"
-  },
-  "cia-archive": {
-   "name": "Declassified state archives",
-   "origin": "archive"
   },
   "euromed": {
    "name": "Euro-Mediterranean Human Rights Monitor",
@@ -235,6 +235,10 @@
   "ipc": {
    "name": "IPC Famine Review Committee",
    "origin": "un"
+  },
+  "idf": {
+   "name": "Israel Defense Forces",
+   "origin": "israeli-official"
   },
   "ohchr": {
    "name": "OHCHR",
@@ -295,10 +299,6 @@
   "iags": {
    "name": "International Association of Genocide Scholars",
    "origin": "international-ngo"
-  },
-  "idf": {
-   "name": "Israel Defense Forces",
-   "origin": "israeli-official"
   },
   "phr-israel": {
    "name": "Physicians for Human Rights Israel",
@@ -392,6 +392,10 @@
    "name": "Israeli Committee Against House Demolitions",
    "origin": "israeli-ngo"
   },
+  "knesset": {
+   "name": "Knesset",
+   "origin": "israeli-official"
+  },
   "lemkin": {
    "name": "Lemkin Institute for Genocide Prevention",
    "origin": "international-ngo"
@@ -451,10 +455,6 @@
   "j-street": {
    "name": "J Street",
    "origin": "international-ngo"
-  },
-  "knesset": {
-   "name": "Knesset",
-   "origin": "israeli-official"
   },
   "merip": {
    "name": "MERIP",
@@ -634,7 +634,7 @@
     "palestinian-ngo"
    ],
    "note": "The commonest objection to this record is that the casualty figures come from the Gaza Ministry of Health. This removes the ministry, the Palestinian Central Bureau of Statistics, WAFA and every Palestinian human rights organisation.",
-   "stands": 461,
+   "stands": 464,
    "falls": 31,
    "share": 93.7
   },
@@ -648,9 +648,9 @@
     "israeli-media"
    ],
    "note": "The mirror objection, that Israeli critics of the state are unrepresentative. This removes B'Tselem, Yesh Din, Breaking the Silence, Haaretz, the Israeli courts and the military’s own statements.",
-   "stands": 412,
+   "stands": 415,
    "falls": 80,
-   "share": 83.7
+   "share": 83.8
   },
   {
    "id": "no-un",
@@ -659,9 +659,9 @@
     "un"
    ],
    "note": "The objection that UN bodies are institutionally hostile. This removes OCHA, UNRWA, the WHO, the Commission of Inquiry, the Special Rapporteurs and the IPC.",
-   "stands": 424,
+   "stands": 427,
    "falls": 68,
-   "share": 86.2
+   "share": 86.3
   },
   {
    "id": "no-ngo",
@@ -672,9 +672,9 @@
     "israeli-ngo"
    ],
    "note": "The objection that the NGO sector campaigns rather than reports. This removes Amnesty, Human Rights Watch and every organisation of that kind on any side.",
-   "stands": 388,
+   "stands": 391,
    "falls": 104,
-   "share": 78.9
+   "share": 79.0
   },
   {
    "id": "israeli-western-only",
@@ -687,9 +687,9 @@
     "data-project"
    ],
    "note": "The hardest test the record can be put to: nothing Palestinian, nothing from the UN, nothing from an NGO. What is left is the Israeli state, the Israeli press, Israeli human rights organisations, Western states, Western courts, Western universities and the Western press.",
-   "stands": 290,
+   "stands": 293,
    "falls": 202,
-   "share": 58.9
+   "share": 59.2
   }
  ],
  "entries": [
@@ -9882,6 +9882,74 @@
    "ref": "§13.2",
    "attribution": "Quincy Institute and Brown University Costs of War; US Congress via the Library of Congress; Defense Security Cooperation Agency notifications",
    "context": "The suppliers' own numbers"
+  },
+  {
+   "id": "figures-british-israeli-dual-nationals-serving-in-the-idf-march-2025",
+   "claim": "British-Israeli dual nationals serving in the IDF (March 2025)",
+   "kind": "figure",
+   "file": "figures.json",
+   "sources": [
+    "idf",
+    "cia-archive",
+    "aljazeera",
+    "trade-press"
+   ],
+   "origins": [
+    "archive",
+    "israeli-official",
+    "media"
+   ],
+   "independence": 3,
+   "falls": [],
+   "ref": "§13.3D",
+   "value": 1686,
+   "attribution": "Israel Defense Forces response to a Freedom of Information request by Hatzlacha (Elad Man), data as of March 2025; Declassified UK, 11 February 2026; Al Jazeera, 15 February 2026",
+   "context": "The United Kingdom's own record"
+  },
+  {
+   "id": "figures-british-israeli-soldiers-holding-a-third-nationality-as-well-m",
+   "claim": "British-Israeli soldiers holding a third nationality as well (March 2025)",
+   "kind": "figure",
+   "file": "figures.json",
+   "sources": [
+    "idf",
+    "cia-archive",
+    "aljazeera",
+    "trade-press"
+   ],
+   "origins": [
+    "archive",
+    "israeli-official",
+    "media"
+   ],
+   "independence": 3,
+   "falls": [],
+   "ref": "§13.3D",
+   "value": 383,
+   "attribution": "Israel Defense Forces response to a Freedom of Information request by Hatzlacha (Elad Man), data as of March 2025; Declassified UK, 11 February 2026; Al Jazeera, 15 February 2026",
+   "context": "The United Kingdom's own record"
+  },
+  {
+   "id": "figures-britons-among-the-idf-s-lone-soldiers-august-2024",
+   "claim": "Britons among the IDF's \"lone soldiers\" (August 2024)",
+   "kind": "figure",
+   "file": "figures.json",
+   "sources": [
+    "knesset",
+    "cia-archive",
+    "trade-press"
+   ],
+   "origins": [
+    "archive",
+    "israeli-official",
+    "media"
+   ],
+   "independence": 3,
+   "falls": [],
+   "ref": "§13.3D",
+   "value": 54,
+   "attribution": "Knesset Research and Information Center report on lone soldiers, as cited by Declassified UK, 11 February 2026",
+   "context": "The United Kingdom's own record"
   },
   {
    "id": "conduct-record-sde-teiman-alone",
