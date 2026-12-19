@@ -569,29 +569,29 @@
  ],
  "ages": {
   "label": "Children on the named list of the dead, by age",
-  "note": "One bar for each year of age from 0 to 17, from the 72,835 named records the Gaza Ministry of Health publishes with a date of birth. There is no age at which the count falls away.",
+  "note": "One bar for each year of age from 0 to 17, from the 74,794 named records the Gaza Ministry of Health publishes with a date of birth. There is no age at which the count falls away.",
   "source": "Gaza Ministry of Health named list, via the Tech For Palestine open datasets.",
   "values": [
-   1072,
-   1052,
-   1113,
-   1045,
-   1011,
-   1116,
-   1077,
+   1128,
+   1087,
    1140,
-   1064,
-   1088,
-   1085,
-   1150,
-   1218,
-   1329,
-   1453,
-   1425,
-   1591,
-   1608
+   1070,
+   1033,
+   1138,
+   1119,
+   1153,
+   1099,
+   1109,
+   1111,
+   1171,
+   1247,
+   1347,
+   1460,
+   1419,
+   1594,
+   1625
   ],
-  "total": 21637
+  "total": 22050
  },
  "beyond": [
   {
@@ -633,8 +633,8 @@
   },
   {
    "label": "Children on the named list of the dead",
-   "value": 21637,
-   "note": "Of 72,835 people named with an identity number, date of birth and sex. Children are 29.7 per cent of the named dead.",
+   "value": 22050,
+   "note": "Of 74,794 people named with an identity number, date of birth and sex. Children are 29.5 per cent of the named dead.",
    "source": "Gaza Ministry of Health named list, via the Tech For Palestine open datasets."
   }
  ]

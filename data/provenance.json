@@ -2,7 +2,7 @@
  "meta": {
   "title": "Provenance graph",
   "description": "Every curated claim on this site, joined to the bodies it rests on. Source strings are normalised to entities with stable identifiers, and each entity is classified by origin so that a whole class of source can be removed and the remainder recounted.",
-  "generated": "2026-12-17",
+  "generated": "2026-12-19",
   "origins": [
    {
     "id": "palestinian-official",
@@ -7639,7 +7639,7 @@
    "file": "children.json",
    "path": "ages",
    "label": "Children on the named list of the dead, by age",
-   "value": "One bar for each year of age from 0 to 17, from the 72,835 named records the Gaza Ministry of Health publishes with a date of birth. There is no age at which the count falls away.",
+   "value": "One bar for each year of age from 0 to 17, from the 74,794 named records the Gaza Ministry of Health publishes with a date of birth. There is no age at which the count falls away.",
    "numeric": false,
    "ref": "",
    "date": "",
@@ -7742,7 +7742,7 @@
    "file": "children.json",
    "path": "beyond[6]",
    "label": "Children on the named list of the dead",
-   "value": 21637,
+   "value": 22050,
    "numeric": true,
    "ref": "",
    "date": "",

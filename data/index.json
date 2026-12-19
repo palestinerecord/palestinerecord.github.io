@@ -3,8 +3,8 @@
   "description": "Every dataset behind the charts at palestinerecord.github.io, as plain JSON over HTTPS, with no login and no key.",
   "site": "https://palestinerecord.github.io/",
   "licence": "The compilation is published for re-use with attribution to The Documented Record. The underlying figures are not ours to licence: each record names the body that recorded it, and that body's terms govern the figure itself.",
-  "generated": "2026-12-18",
-  "total_bytes": 8653318,
+  "generated": "2026-12-19",
+  "total_bytes": 8710605,
   "datasets": [
     {
       "path": "data/chart-events.json",
@@ -36,7 +36,7 @@
         "ages",
         "beyond"
       ],
-      "updated": "2026-09-13"
+      "updated": "2026-12-19"
     },
     {
       "path": "data/chronology.json",
@@ -156,7 +156,7 @@
         "switches",
         "entries"
       ],
-      "updated": "2026-12-17"
+      "updated": "2026-12-19"
     },
     {
       "path": "data/figures.json",
@@ -286,26 +286,26 @@
       "title": "A slice of the identification list",
       "description": "A short excerpt of names.json, loaded while the record loads, so the count is not the only thing on screen.",
       "source": "Gaza Ministry of Health, via Tech For Palestine (public domain).",
-      "bytes": 22848,
+      "bytes": 23032,
       "records": 260,
       "fields": [
         "meta",
         "people"
       ],
-      "updated": "2026-12-18"
+      "updated": "2026-12-19"
     },
     {
       "path": "data/names.json",
       "title": "The identification list",
       "description": "The named dead of Gaza as published by the Ministry of Health: name in Arabic and in English, age, sex and date of record. Two megabytes; loaded only on request.",
       "source": "Gaza Ministry of Health, via Tech For Palestine (public domain).",
-      "bytes": 2084014,
-      "records": 24279,
+      "bytes": 2141117,
+      "records": 24932,
       "fields": [
         "meta",
         "people"
       ],
-      "updated": "2026-12-18"
+      "updated": "2026-12-19"
     },
     {
       "path": "data/provenance.json",
@@ -322,7 +322,7 @@
         "files",
         "claims"
       ],
-      "updated": "2026-12-17"
+      "updated": "2026-12-19"
     },
     {
       "path": "data/report-meta.json",
@@ -432,7 +432,7 @@
         "press_killed_count",
         "demographics"
       ],
-      "updated": "2026-12-18"
+      "updated": "2026-12-19"
     },
     {
       "path": "data/war-record.json",
