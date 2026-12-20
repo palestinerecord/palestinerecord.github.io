@@ -6,7 +6,7 @@
  "headline": [
   {
    "label": "Palestinians killed in Gaza",
-   "value": 74933,
+   "value": 74944,
    "suffix": "+",
    "note": "identified killed, Oct 2023 – Oct 2026",
    "source": "Gaza MoH / OCHA",
@@ -25,7 +25,7 @@
   },
   {
    "label": "Injured in Gaza",
-   "value": 176638,
+   "value": 176651,
    "note": "cumulative recorded injuries",
    "source": "Gaza MoH",
    "ref": "§6.3",
@@ -41,7 +41,7 @@
   },
   {
    "label": "Killed in the West Bank",
-   "value": 1132,
+   "value": 1134,
    "note": "including 240 children, since Oct 2023",
    "source": "OCHA",
    "ref": "§9.2",
@@ -51,7 +51,7 @@
   },
   {
    "label": "Settler attacks recorded",
-   "value": 5521,
+   "value": 5545,
    "note": "West Bank, since Oct 2023",
    "source": "OCHA",
    "ref": "§9.2",
