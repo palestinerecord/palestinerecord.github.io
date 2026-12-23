@@ -3,8 +3,8 @@
   "description": "Every dataset behind the charts at palestinerecord.github.io, as plain JSON over HTTPS, with no login and no key.",
   "site": "https://palestinerecord.github.io/",
   "licence": "The compilation is published for re-use with attribution to The Documented Record. The underlying figures are not ours to licence: each record names the body that recorded it, and that body's terms govern the figure itself.",
-  "generated": "2026-12-22",
-  "total_bytes": 8769274,
+  "generated": "2026-12-23",
+  "total_bytes": 8776813,
   "datasets": [
     {
       "path": "data/chart-events.json",
@@ -340,14 +340,14 @@
         "timeline_count",
         "parts"
       ],
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "path": "data/report.json",
       "title": "The source report, parsed",
       "description": "Every part, section, paragraph, list, table, chronology entry and bibliography entry of the report, converted losslessly by build.py and checked by verify.py. This is the whole document as structured data.",
       "source": "The report — A Forensic Academic Survey of State Conduct, Alleged Violations of International Law, and the Documented Record (1917–2026).",
-      "bytes": 2679479,
+      "bytes": 2686198,
       "records": null,
       "fields": [
         "title",
@@ -358,7 +358,7 @@
         "bibliography",
         "tables"
       ],
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "path": "data/sources.json",
@@ -407,13 +407,13 @@
       "title": "The contextual chronology",
       "description": "The legal and political steps between the massacres recorded in Appendix B — mandates, partitions, laws, plans, rulings, resolutions and admissions.",
       "source": "Primary documents as cited per entry.",
-      "bytes": 213788,
-      "records": 440,
+      "bytes": 214608,
+      "records": 442,
       "fields": [
         "meta",
         "items"
       ],
-      "updated": "2026-12-17"
+      "updated": "2026-12-23"
     },
     {
       "path": "data/timeseries.json",
@@ -432,7 +432,7 @@
         "press_killed_count",
         "demographics"
       ],
-      "updated": "2026-12-22"
+      "updated": "2026-12-23"
     },
     {
       "path": "data/war-record.json",
