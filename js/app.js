@@ -75,6 +75,7 @@ const App = (function () {
       ['entities', 'data/entities.json'],
       ['falsify', 'data/falsification.json'],
       ['tests', 'data/tests.json'],
+      ['top', 'data/headline.json'],
     ];
     // The open-data manifest is written by manifest.py and describes the files
     // above. It is fetched separately and never fatally: a dashboard that will

@@ -396,6 +396,22 @@ def last_changed(path, known=None):
 HEADLINE = DATA / 'headline.json'
 
 
+def long_hero():
+    """The first screen's three figures: the whole record, each with its own start year."""
+    rec = json.loads((DATA / 'long-record.json').read_text())
+    anchor = rec['toll']['anchor']
+    expelled = rec['dispossession']['displacement'][0]
+    return [
+        {'value': anchor['value'], 'suffix': '+', 'label': anchor['label'] + ' (PCBS, to June 2024)',
+         'to': '#/data/since-1948'},
+        {'value': expelled['value'], 'suffix': '+', 'label': 'Palestinians expelled or fled in 1948',
+         'to': '#/data/since-1948'},
+        # report-final.md: ICAHD and B'Tselem, "over 55,000"
+        {'value': 55000, 'suffix': '+', 'label': 'Palestinian homes demolished since 1967',
+         'to': '#/data/since-1948'},
+    ]
+
+
 def headline():
     """The eight figures on the first screen, in a file small enough to paint from.
 
@@ -426,6 +442,7 @@ def headline():
         },
         'title': meta['title'],
         'headline': figures['headline'],
+        'hero': long_hero(),
         'ratio': {
             'palestinian': now['palestinian'],
             'israeli': now['israeli'],
