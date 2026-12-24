@@ -190,28 +190,28 @@
     "title": "Since the ceasefire",
     "lede": "A ceasefire announced on 29 September 2025 entered into force on 10 October 2025. It ended the phase of the war that was killing tens of thousands a year. It did not end the killing, and it did not end the siege: on 6 June 2026 every crossing was closed again.",
     "ref": "§6.7",
-    "source": "Gaza Ministry of Health / WAFA, 5 September 2026; UNICEF, June 2026; Genocide Watch / Al Jazeera; OCHA",
+    "source": "Gaza Ministry of Health / WAFA, reported by Middle East Eye, 12 December 2026; UNICEF, June 2026; Genocide Watch / Al Jazeera; OCHA",
     "start": "2025-10-11",
     "figures": [
       {
         "label": "Killed since the ceasefire",
-        "value": 1344,
-        "note": "Palestinians killed between 10 October 2025 and 5 September 2026, a period in which a ceasefire was formally in force",
-        "source": "Gaza Ministry of Health / WAFA, 5 September 2026",
+        "value": 1763,
+        "note": "Palestinians killed between 10 October 2025 and 12 December 2026, a period in which a ceasefire was formally in force",
+        "source": "Gaza Ministry of Health / WAFA, reported by Middle East Eye, 12 December 2026",
         "ref": "§6.7"
       },
       {
         "label": "Children killed since the ceasefire",
-        "value": 265,
-        "note": "and over 400 injured; UNICEF puts the rate at roughly a child a day",
-        "source": "UNICEF, June 2026",
+        "value": 340,
+        "note": "nearly half of them killed near the Yellow Line",
+        "source": "UNICEF, October 2026",
         "ref": "§6.7",
         "floor": true
       },
       {
         "label": "Injured since the ceasefire",
-        "value": 4464,
-        "note": "wounded in the same period, alongside 815 bodies recovered from the rubble",
+        "value": 6385,
+        "note": "Palestinians wounded between 10 October 2025 and 12 December 2026",
         "source": "Gaza Ministry of Health / WAFA, 5 September 2026",
         "ref": "§6.7"
       },

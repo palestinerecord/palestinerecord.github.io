@@ -2,7 +2,7 @@
  "meta": {
   "title": "Provenance graph",
   "description": "Every curated claim on this site, joined to the bodies it rests on. Source strings are normalised to entities with stable identifiers, and each entity is classified by origin so that a whole class of source can be removed and the remainder recounted.",
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "origins": [
    {
     "id": "palestinian-official",
@@ -74,7 +74,7 @@
     "id": "media",
     "label": "International press",
     "sources": 22,
-    "claims": 105
+    "claims": 106
    },
    {
     "id": "data-project",
@@ -97,7 +97,7 @@
   "sources": 127,
   "origins": 14,
   "multi_source": 193,
-  "independent": 159
+  "independent": 160
  },
  "switches": [
   {
@@ -108,9 +108,9 @@
     "palestinian-ngo"
    ],
    "note": "The commonest objection to this record is that the casualty figures come from the Gaza Ministry of Health. This removes the ministry, the Palestinian Central Bureau of Statistics, WAFA and every Palestinian human rights organisation.",
-   "stands": 465,
-   "falls": 31,
-   "share": 93.8
+   "stands": 466,
+   "falls": 30,
+   "share": 94.0
   },
   {
    "id": "no-israeli",
@@ -161,9 +161,9 @@
     "data-project"
    ],
    "note": "The hardest test the record can be put to: nothing Palestinian, nothing from the UN, nothing from an NGO. What is left is the Israeli state, the Israeli press, Israeli human rights organisations, Western states, Western courts, Western universities and the Western press.",
-   "stands": 294,
-   "falls": 202,
-   "share": 59.3
+   "stands": 295,
+   "falls": 201,
+   "share": 59.5
   }
  ],
  "sources": [
@@ -240,19 +240,19 @@
    "claims": 20
   },
   {
-   "id": "haaretz",
-   "name": "Haaretz",
-   "kind": "press",
-   "origin": "israeli-media",
-   "origin_label": "Israeli press",
-   "claims": 18
-  },
-  {
    "id": "mee",
    "name": "Middle East Eye",
    "kind": "press",
    "origin": "media",
    "origin_label": "International press",
+   "claims": 20
+  },
+  {
+   "id": "haaretz",
+   "name": "Haaretz",
+   "kind": "press",
+   "origin": "israeli-media",
+   "origin_label": "Israeli press",
    "claims": 18
   },
   {
@@ -1243,7 +1243,7 @@
    "file": "figures.json",
    "path": "headline[0]",
    "label": "Palestinians killed in Gaza",
-   "value": 74956,
+   "value": 74962,
    "numeric": true,
    "ref": "§6.3",
    "date": "",
@@ -1273,7 +1273,7 @@
    "file": "figures.json",
    "path": "headline[2]",
    "label": "Injured in Gaza",
-   "value": 176709,
+   "value": 176732,
    "numeric": true,
    "ref": "§6.3",
    "date": "",
@@ -5248,14 +5248,15 @@
    "numeric": false,
    "ref": "§6.7",
    "date": "",
-   "source_text": "Gaza Ministry of Health / WAFA, 5 September 2026; UNICEF, June 2026; Genocide Watch / Al Jazeera; OCHA",
+   "source_text": "Gaza Ministry of Health / WAFA, reported by Middle East Eye, 12 December 2026; UNICEF, June 2026; Genocide Watch / Al Jazeera; OCHA",
    "sources": [
     "gaza-moh",
     "wafa",
     "ocha",
     "unicef",
     "genocide-watch",
-    "aljazeera"
+    "aljazeera",
+    "mee"
    ],
    "id": "conduct-record-since-the-ceasefire"
   },
@@ -5263,14 +5264,15 @@
    "file": "conduct-record.json",
    "path": "ceasefire.figures[0]",
    "label": "Killed since the ceasefire",
-   "value": 1344,
+   "value": 1763,
    "numeric": true,
    "ref": "§6.7",
    "date": "",
-   "source_text": "Gaza Ministry of Health / WAFA, 5 September 2026",
+   "source_text": "Gaza Ministry of Health / WAFA, reported by Middle East Eye, 12 December 2026",
    "sources": [
     "gaza-moh",
-    "wafa"
+    "wafa",
+    "mee"
    ],
    "id": "conduct-record-killed-since-the-ceasefire"
   },
@@ -5278,11 +5280,11 @@
    "file": "conduct-record.json",
    "path": "ceasefire.figures[1]",
    "label": "Children killed since the ceasefire",
-   "value": 265,
+   "value": 340,
    "numeric": true,
    "ref": "§6.7",
    "date": "",
-   "source_text": "UNICEF, June 2026",
+   "source_text": "UNICEF, October 2026",
    "sources": [
     "unicef"
    ],
@@ -5292,7 +5294,7 @@
    "file": "conduct-record.json",
    "path": "ceasefire.figures[2]",
    "label": "Injured since the ceasefire",
-   "value": 4464,
+   "value": 6385,
    "numeric": true,
    "ref": "§6.7",
    "date": "",

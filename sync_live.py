@@ -161,6 +161,20 @@ def sync_curated(name, series):
     return (name, figures) if touched else None
 
 
+def sync_period(series):
+    """Move the end month of "Oct 2023 – Mon YYYY" notes with the feed."""
+    last = str((series.get('meta') or {}).get('last_month') or '')
+    if not re.match(r'\d{4}-\d{2}$', last):
+        return
+    label = '%s %s' % ('Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split()[int(last[5:]) - 1], last[:4])
+    path = HERE / 'data' / 'figures.json'
+    text = path.read_text(encoding='utf-8')
+    new = re.sub(r'(identified killed, Oct 2023 – )[A-Z][a-z]{2} \d{4}', r'\g<1>' + label, text)
+    if new != text:
+        path.write_text(new, encoding='utf-8')
+        print('sync: period label moved to %s' % label)
+
+
 def replace_number(text, old, new, what):
     """Swap one written number for another inside a sentence that states it."""
     pattern = r'\b%s\b' % re.escape(f'{int(old):,}')
@@ -255,6 +269,9 @@ def main():
             print('sync: %s' % line, file=sys.stderr)
         print('sync: refusing to carry the feed into the curated files', file=sys.stderr)
         return 1
+
+    if not args.check:
+        sync_period(series)
 
     for line in changes:
         print('sync: %s' % line)

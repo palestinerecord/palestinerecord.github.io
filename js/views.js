@@ -35,6 +35,13 @@ const Views = (function () {
 
   /* ---------- shared fragments ---------- */
 
+  function monthName(v) {
+    const m = /^(\d{4})-(\d{2})/.exec(String(v || ''));
+    if (!m) return String(v || '');
+    return ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September',
+      'October', 'November', 'December'][+m[2] - 1] + ' ' + m[1];
+  }
+
   function head(eyebrow, title, lede) {
     return `<div class="section-head">
       <div class="eyebrow">${esc(eyebrow)}</div>
@@ -62,10 +69,12 @@ const Views = (function () {
             typeof Charts !== 'undefined' && Charts.hasEvents && Charts.hasEvents(name)
             ? `<button class="chart-tool" data-tool="events" title="Mark the dated events on this series" aria-label="events — mark the dated events on this chart" aria-pressed="false">events</button>`
             : ''}
+          <details class="chart-more"><summary class="chart-tool">share</summary><div>
           <button class="chart-tool" data-tool="link" title="Copy a link to this chart" aria-label="link — copy a link to this chart">link</button>
           <button class="chart-tool" data-tool="png" title="Download a captioned PNG" aria-label="png — download a captioned image of this chart">png</button>
           <button class="chart-tool" data-tool="csv" title="Download the plotted data" aria-label="csv — download the plotted data">csv</button>
           <button class="chart-tool" data-tool="embed" title="Copy an iframe that shows this chart on another site" aria-label="embed — copy an iframe for this chart">embed</button>
+          </div></details>
           <button class="chart-tool" data-tool="table" title="Read the numbers as a table" aria-label="table — read the numbers as a table" aria-expanded="false">table</button>
         </div>
       </div>
@@ -84,7 +93,7 @@ const Views = (function () {
       ${s.note ? `<div class="note">${esc(s.note)}</div>` : ''}
       ${s.source ? `<div class="src">${esc(s.source)}${s.ref ? ' · ' + esc(s.ref) : ''}</div>` : ''}
       <button class="share-card" data-share="figure" title="Save this figure as a shareable card"
-        aria-label="card — save this figure as an image">card</button>
+        aria-label="card — save this figure as an image">↗</button>
     </div>`;
   }
 
@@ -181,24 +190,18 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=265" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=266" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
-          <p class="hero-lede" data-hero-lede>${esc(D.rmeta.title)}. Every heading, paragraph, table and citation of the
-            source report, rendered as an interactive archive — with daily casualty data plotted month by month
-            across Gaza and the West Bank.</p>
-          <div class="hero-meta" data-hero-meta>
-            <span><b>${fmt(s.words)}</b> words</span>
-            <span><b>${s.parts}</b> parts · <b>${s.sections}</b> sections</span>
-            <span><b>${s.tables}</b> tables</span>
-            <span><b>${D.timeline.length}</b> chronology entries</span>
-            <span><b>${D.rmeta.bibliography_count}</b> sources</span>
-            <span>Data to <b>${esc(meta.last_month)}</b></span>
+          <p class="hero-lede" data-hero-lede>What has been done in Gaza and the Occupied Territories since 1917, with the source for every figure.</p>
+          <div class="hero-figs" data-hero-meta>
+            ${[[h[0], '#/data/gaza'], [h[1], '#/children'], [h[4], '#/data/west-bank']].map(([f, to]) =>
+              `<a href="${to}"><b>${fmt(f.value)}${f.suffix ? esc(f.suffix) : ''}</b><span>${esc(f.label)}</span></a>`).join('')}
           </div>
+          <p class="hero-date">Casualty data to ${esc(monthName(meta.last_month))}</p>
           <div class="hero-cta" data-hero-cta>
             <a class="btn primary" href="#/tour/1">Start here</a>
-            <a class="btn" href="#/data">Explore the data</a>
             <a class="btn" href="#/evidence">Read the full record</a>
             <a class="btn" href="#/rebuttals">Answer the arguments</a>
           </div>
@@ -214,21 +217,13 @@ const Views = (function () {
       </section>
 
       <section class="section wrap">
-        ${head('The headline figures', 'What the record establishes', 'Figures as recorded in the report and corroborated by the Tech For Palestine open datasets compiled from Gaza Ministry of Health, OCHA and UN reporting.')}
-        <div class="grid c4">
-          ${statCard(h[0], 'red')}${statCard(h[1], 'amber')}${statCard(h[2], 'red')}${statCard(h[3], '')}
-          ${statCard(h[4], 'red')}${statCard(h[5], 'amber')}${statCard(h[6], '')}${statCard(h[7], 'blue')}
-        </div>
-      </section>
-
-      <section class="section wrap">
         ${(() => {
           const a = D.long.asymmetry;
           const now = a.periods[a.periods.length - 1];
           const intifada = a.periods[1];
           return `${head('The asymmetry', 'How many die on each side', a.lede)}
         <div class="grid wide-left">
-          ${chartCard('ratio-trend', 'Palestinians killed for every Israeli killed', 'Each bar is one documented period. The dashed line is parity — one death on each side. The record has never been near it.', 'B’Tselem; OCHA; Israeli Ministry of Defense', 'tall')}
+          ${chartCard('ratio-trend', 'Palestinians killed for every Israeli killed', 'Each bar is one documented period. The dashed line is parity — one death on each side. The record has never been near it.', 'B’Tselem; DCI; OCHA; Gaza MoH; Israeli official bodies', 'tall')}
           <div class="card">
             <h3 style="font-size:18px;margin-bottom:14px">The current ratio</h3>
             <div class="grid">
@@ -243,7 +238,15 @@ const Views = (function () {
       </section>
 
       <section class="section wrap">
-        ${head('Violence over time', 'Gaza, month by month', 'Every month of the war since October 2023. The dashed line marks the ceasefire that came into force on 11 October 2025.')}
+        ${head('The headline figures', 'What the record establishes', 'Figures as recorded in the report and corroborated by the Tech For Palestine open datasets compiled from Gaza Ministry of Health, OCHA and UN reporting.')}
+        <div class="grid c4">
+          ${statCard(h[0], 'red')}${statCard(h[1], 'amber')}${statCard(h[2], 'red')}${statCard(h[3], '')}
+          ${statCard(h[4], 'red')}${statCard(h[5], 'amber')}${statCard(h[6], '')}${statCard(h[7], 'blue')}
+        </div>
+      </section>
+
+      <section class="section wrap">
+        ${head('Violence over time', 'Gaza, month by month', 'Every month of the war since October 2023. The dashed line marks the ceasefire that came into force on 10 October 2025.')}
         <div class="grid">
           ${chartCard('gaza-monthly', 'Palestinians killed in Gaza, per month', 'Bars show all recorded deaths; the amber overlay is the child share of the same month.', 'Tech For Palestine', 'tall')}
           ${chartCard('gaza-cumulative', 'Cumulative toll and protected categories', 'Children, women, medical personnel and journalists tracked against the total.', '§6.3', 'tall')}
@@ -305,24 +308,18 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=265" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=266" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
-          <p class="hero-lede" data-hero-lede>${esc(h.title)}. Every heading, paragraph, table and citation of the
-            source report, rendered as an interactive archive — with daily casualty data plotted month by month
-            across Gaza and the West Bank.</p>
-          <div class="hero-meta" data-hero-meta>
-            <span><b>${fmt(c.words)}</b> words</span>
-            <span><b>${c.parts}</b> parts · <b>${c.sections}</b> sections</span>
-            <span><b>${c.tables}</b> tables</span>
-            <span><b>${c.timeline}</b> chronology entries</span>
-            <span><b>${c.bibliography}</b> sources</span>
-            <span>Data to <b>${esc(h.meta.data_to)}</b></span>
+          <p class="hero-lede" data-hero-lede>What has been done in Gaza and the Occupied Territories since 1917, with the source for every figure.</p>
+          <div class="hero-figs" data-hero-meta>
+            ${[[h.headline[0], '#/data/gaza'], [h.headline[1], '#/children'], [h.headline[4], '#/data/west-bank']].map(([f, to]) =>
+              `<a href="${to}"><b>${fmt(f.value)}${f.suffix ? esc(f.suffix) : ''}</b><span>${esc(f.label)}</span></a>`).join('')}
           </div>
+          <p class="hero-date">Casualty data to ${esc(monthName(h.meta.data_to))}</p>
           <div class="hero-cta" data-hero-cta>
             <a class="btn primary" href="#/tour/1">Start here</a>
-            <a class="btn" href="#/data">Explore the data</a>
             <a class="btn" href="#/evidence">Read the full record</a>
             <a class="btn" href="#/rebuttals">Answer the arguments</a>
           </div>
@@ -379,7 +376,7 @@ const Views = (function () {
 
       <section class="section">
         ${head('Gaza', 'The killing over time',
-          `The ceasefire of 11 October 2025 is drawn on every series here. Press <b>events</b> on any chart that
+          `The ceasefire of 10 October 2025 is drawn on every series here. Press <b>events</b> on any chart that
            offers it to mark the other ${D.events.events.length} dated turning points: the siege order, the four
            rulings of the International Court of Justice, the arrest warrants, the Flour Massacre and the Rafah tent
            camp, the total blockade, the famine declaration, the two genocide findings of the Commission of Inquiry,
@@ -2235,7 +2232,7 @@ const Views = (function () {
           Israelis. Every figure in this dashboard is a floor, not a ceiling: it counts identified bodies and named
           records, and the people still under the rubble are not in it.`,
         chart: ['gaza-cumulative', 'The toll since 7 October 2023',
-          'Cumulative deaths by protected category. The dashed line marks the ceasefire of 11 October 2025.', '§6.3'],
+          'Cumulative deaths by protected category. The dashed line marks the ceasefire of 10 October 2025.', '§6.3'],
         read: ['#/data/gaza', 'The Gaza chapter in full'],
       },
       {

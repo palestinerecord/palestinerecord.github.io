@@ -11,8 +11,8 @@
    "statement": 163,
    "record": 234
   },
-  "single_origin": 385,
-  "exposed": 234,
+  "single_origin": 384,
+  "exposed": 233,
   "claims": 598
  },
  "conditions": [
@@ -152,13 +152,13 @@
    "name": "International Court of Justice",
    "origin": "international-court"
   },
-  "haaretz": {
-   "name": "Haaretz",
-   "origin": "israeli-media"
-  },
   "mee": {
    "name": "Middle East Eye",
    "origin": "media"
+  },
+  "haaretz": {
+   "name": "Haaretz",
+   "origin": "israeli-media"
   },
   "remember-children": {
    "name": "Remember These Children",
@@ -634,9 +634,9 @@
     "palestinian-ngo"
    ],
    "note": "The commonest objection to this record is that the casualty figures come from the Gaza Ministry of Health. This removes the ministry, the Palestinian Central Bureau of Statistics, WAFA and every Palestinian human rights organisation.",
-   "stands": 465,
-   "falls": 31,
-   "share": 93.8
+   "stands": 466,
+   "falls": 30,
+   "share": 94.0
   },
   {
    "id": "no-israeli",
@@ -687,9 +687,9 @@
     "data-project"
    ],
    "note": "The hardest test the record can be put to: nothing Palestinian, nothing from the UN, nothing from an NGO. What is left is the Israeli state, the Israeli press, Israeli human rights organisations, Western states, Western courts, Western universities and the Western press.",
-   "stands": 294,
-   "falls": 202,
-   "share": 59.3
+   "stands": 295,
+   "falls": 201,
+   "share": 59.5
   }
  ],
  "entries": [
@@ -1154,8 +1154,8 @@
     "israeli-western-only"
    ],
    "ref": "§6.7",
-   "value": 265,
-   "attribution": "UNICEF, June 2026",
+   "value": 340,
+   "attribution": "UNICEF, October 2026",
    "context": "Since the ceasefire"
   },
   {
@@ -1477,7 +1477,7 @@
     "israeli-western-only"
    ],
    "ref": "§6.3",
-   "value": 176709,
+   "value": 176732,
    "attribution": "Gaza MoH"
   },
   {
@@ -1498,7 +1498,7 @@
     "israeli-western-only"
    ],
    "ref": "§6.7",
-   "value": 4464,
+   "value": 6385,
    "attribution": "Gaza Ministry of Health / WAFA, 5 September 2026",
    "context": "Since the ceasefire"
   },
@@ -1541,28 +1541,6 @@
    "ref": "§9.2",
    "value": 1134,
    "attribution": "OCHA"
-  },
-  {
-   "id": "conduct-record-killed-since-the-ceasefire",
-   "claim": "Killed since the ceasefire",
-   "kind": "figure",
-   "file": "conduct-record.json",
-   "sources": [
-    "gaza-moh",
-    "wafa"
-   ],
-   "origins": [
-    "palestinian-official"
-   ],
-   "independence": 1,
-   "falls": [
-    "no-palestinian",
-    "israeli-western-only"
-   ],
-   "ref": "§6.7",
-   "value": 1344,
-   "attribution": "Gaza Ministry of Health / WAFA, 5 September 2026",
-   "context": "Since the ceasefire"
   },
   {
    "id": "long-record-land-declared-israeli-state-land-in-2024",
@@ -4702,7 +4680,7 @@
     "israeli-western-only"
    ],
    "ref": "§6.3",
-   "value": 74956,
+   "value": 74962,
    "attribution": "Gaza MoH / OCHA"
   },
   {
@@ -8419,6 +8397,27 @@
    "context": "Today"
   },
   {
+   "id": "conduct-record-killed-since-the-ceasefire",
+   "claim": "Killed since the ceasefire",
+   "kind": "figure",
+   "file": "conduct-record.json",
+   "sources": [
+    "gaza-moh",
+    "wafa",
+    "mee"
+   ],
+   "origins": [
+    "media",
+    "palestinian-official"
+   ],
+   "independence": 2,
+   "falls": [],
+   "ref": "§6.7",
+   "value": 1763,
+   "attribution": "Gaza Ministry of Health / WAFA, reported by Middle East Eye, 12 December 2026",
+   "context": "Since the ceasefire"
+  },
+  {
    "id": "figures-licences-revoked-or-suspended-under-the-september-2026-double-",
    "claim": "Licences revoked or suspended under the September 2026 \"double lock\"",
    "kind": "figure",
@@ -10354,7 +10353,8 @@
     "ocha",
     "unicef",
     "genocide-watch",
-    "aljazeera"
+    "aljazeera",
+    "mee"
    ],
    "origins": [
     "international-ngo",
@@ -10365,7 +10365,7 @@
    "independence": 4,
    "falls": [],
    "ref": "§6.7",
-   "attribution": "Gaza Ministry of Health / WAFA, 5 September 2026; UNICEF, June 2026; Genocide Watch / Al Jazeera; OCHA"
+   "attribution": "Gaza Ministry of Health / WAFA, reported by Middle East Eye, 12 December 2026; UNICEF, June 2026; Genocide Watch / Al Jazeera; OCHA"
   },
   {
    "id": "war-record-what-the-united-kingdom-suspended-and-what-it-left-in-force",
