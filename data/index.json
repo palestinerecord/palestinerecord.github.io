@@ -292,7 +292,7 @@
         "meta",
         "people"
       ],
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     {
       "path": "data/names.json",
@@ -305,7 +305,7 @@
         "meta",
         "people"
       ],
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     {
       "path": "data/provenance.json",
@@ -432,7 +432,7 @@
         "press_killed_count",
         "demographics"
       ],
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     {
       "path": "data/war-record.json",
