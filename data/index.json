@@ -4,7 +4,7 @@
   "site": "https://palestinerecord.github.io/",
   "licence": "The compilation is published for re-use with attribution to The Documented Record. The underlying figures are not ours to licence: each record names the body that recorded it, and that body's terms govern the figure itself.",
   "generated": "2026-12-24",
-  "total_bytes": 8823491,
+  "total_bytes": 8829274,
   "datasets": [
     {
       "path": "data/chart-events.json",
@@ -43,13 +43,13 @@
       "title": "The chronology of recorded crimes",
       "description": "Appendix B of the report: every dated crime and massacre in the record, split out of report.json so the Timeline can be read without loading the full report.",
       "source": "The report, Appendix B.",
-      "bytes": 29156,
-      "records": 175,
+      "bytes": 29421,
+      "records": 176,
       "fields": [
         "meta",
         "entries"
       ],
-      "updated": "2026-12-22"
+      "updated": "2026-12-24"
     },
     {
       "path": "data/conduct-record.json",
@@ -360,7 +360,7 @@
       "title": "The source report, parsed",
       "description": "Every part, section, paragraph, list, table, chronology entry and bibliography entry of the report, converted losslessly by build.py and checked by verify.py. This is the whole document as structured data.",
       "source": "The report — A Forensic Academic Survey of State Conduct, Alleged Violations of International Law, and the Documented Record (1917–2026).",
-      "bytes": 2722853,
+      "bytes": 2728371,
       "records": null,
       "fields": [
         "title",
