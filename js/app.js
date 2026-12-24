@@ -76,6 +76,7 @@ const App = (function () {
       ['falsify', 'data/falsification.json'],
       ['tests', 'data/tests.json'],
       ['top', 'data/headline.json'],
+      ['eras', 'data/eras.json'],
     ];
     // The open-data manifest is written by manifest.py and describes the files
     // above. It is fetched separately and never fatally: a dashboard that will
@@ -1070,14 +1071,7 @@ const App = (function () {
        survives the filter. */
     const periods = Array.prototype.slice.call(document.querySelectorAll('#tl-list .tl-period'));
 
-    const inEra = (year, era) => {
-      if (era === 'all') return true;
-      if (!year) return era === 'all';
-      if (era === 'pre') return year < 1948;
-      if (era === 'nakba') return year >= 1948 && year <= 1966;
-      if (era === 'occupation') return year >= 1967 && year <= 2022;
-      return year >= 2023;
-    };
+    const chapters = Array.prototype.slice.call(document.querySelectorAll('#tl-list .tl-chapter'));
 
     function apply() {
       const term = input.value.trim().toLowerCase();
@@ -1087,7 +1081,7 @@ const App = (function () {
       items.forEach((el) => {
         const e = D.timeline[Number(el.dataset.i)];
         const hay = (e.date + ' ' + e.event + ' ' + (e.note || '')).toLowerCase();
-        const ok = inEra(e.year, era) && (k === 'all' || e.kind === k) && (!term || hay.indexOf(term) >= 0);
+        const ok = (era === 'all' || el.dataset.era === era) && (k === 'all' || e.kind === k) && (!term || hay.indexOf(term) >= 0);
         el.style.display = ok ? '' : 'none';
         if (ok) {
           shown++;
@@ -1101,13 +1095,33 @@ const App = (function () {
         if (el.style.display !== 'none') live[el.dataset.period] = true;
       });
       periods.forEach((h) => { h.style.display = live[h.dataset.period] ? '' : 'none'; });
+      chapters.forEach((h) => {
+        h.style.display = items.some((el) => el.style.display !== 'none' && el.dataset.era === h.dataset.era) ? '' : 'none';
+      });
       count.textContent = `${shown} of ${items.length} events`;
     }
 
     input.addEventListener('input', apply);
     select.addEventListener('change', apply);
     kind.addEventListener('change', apply);
+    const jump = (id) => {
+      select.value = 'all';
+      input.value = '';
+      kind.value = 'all';
+      apply();
+      const el = document.getElementById('era-' + id);
+      if (!el) return;
+      const go = () => window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 76, behavior: 'instant' });
+      // Entries above are laid out as they come into view and the chart draws
+      // late, so the target moves after the first scroll. Aim again, twice.
+      go();
+      setTimeout(go, 250);
+      setTimeout(go, 1000);
+    };
+    document.querySelectorAll('[data-jump]').forEach((b) => b.addEventListener('click', () => jump(b.dataset.jump)));
     apply();
+    const wanted = (location.hash.match(/[?&]era=([a-z]+)/) || [])[1];
+    if (wanted) setTimeout(() => jump(wanted), 60);
   };
 
   /* The scorecard sorts in the browser rather than shipping several orders of

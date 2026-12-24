@@ -190,7 +190,7 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=267" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=268" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
@@ -213,6 +213,11 @@ const Views = (function () {
           </div>
         </div>
         <div class="scroll-hint">Scroll</div>
+      </section>
+
+      <section class="section wrap">
+        ${head('1917 to today', 'The turning points', 'Seven eras, each with its events and sources. Tap a year.')}
+        ${eraSpine(true)}
       </section>
 
       <section class="section wrap">
@@ -307,7 +312,7 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=267" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=268" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
@@ -1497,6 +1502,28 @@ const Views = (function () {
     return month >= 1 && month <= 12 ? PERIOD_MONTHS[month - 1] + ' ' + year : String(year);
   }
 
+  /* The seven eras, keyed by the year each turns on. data/eras.json holds the
+     summaries and facts, each with its source; the war figures are live. */
+  const eraOf = (e) => D.eras.eras.reduce((a, x) => ((e.key || 0) >= x.from ? x : a), D.eras.eras[0]);
+  const eraText = (v) => String(v)
+    .replace('{gaza}', fmt(D.fig.headline[0].value) + (D.fig.headline[0].suffix || ''))
+    .replace('{children}', fmt(D.fig.headline[1].value) + (D.fig.headline[1].suffix || ''));
+  const eraFacts = (x) => `<ul class="era-facts">${x.facts.map((f) =>
+    `<li><b>${esc(eraText(f.value))}</b> ${esc(f.label)} <cite>${esc(f.source)}</cite></li>`).join('')}</ul>`;
+
+  function eraSpine(link) {
+    return `<ol class="era-spine">${D.eras.eras.map((x) => {
+      const n = D.timeline.filter((e) => eraOf(e) === x).length;
+      const inner = `<span class="era-year">${esc(x.key_year)}</span>
+        <span class="era-body"><b>${esc(x.title)}</b>
+          <small>${esc(eraText(x.facts[0].value))} ${esc(x.facts[0].label)}</small>
+          <em>${esc(x.years)} · ${n} events →</em></span>`;
+      return `<li class="${x.major ? 'major' : ''}">${link
+        ? `<a href="#/timeline?era=${x.id}">${inner}</a>`
+        : `<button type="button" data-jump="${x.id}">${inner}</button>`}</li>`;
+    }).join('')}</ol>`;
+  }
+
   function timelineView() {
     const t = D.timeline;
     const years = t.map((e) => e.year).filter(Boolean);
@@ -1505,15 +1532,13 @@ const Views = (function () {
     return `<div class="view wrap">
       <section class="section">
         ${head('Timeline', `${t.length} dated events, ${Math.min.apply(null, years)}–${Math.max.apply(null, years)}`, 'Two chronologies in one. The <b>record</b> entries are the report\'s own chronology of major crimes and massacres (Appendix B). The <b>context</b> entries are the legal and political steps between them — the mandates, laws, plans, rulings and admissions that make the pattern legible. Filter by era or kind, or search the text of every entry.')}
+        ${eraSpine(false)}
         ${chartCard('era-density', 'Documented events per decade', 'The density of the record itself. Crimes and massacres against the legal and political record.', 'Appendix B + contextual chronology', '')}
         <div class="tl-controls" style="margin-top:26px">
           <input type="search" id="tl-search" placeholder="Search ${t.length} events — a place, a name, a year…" autocomplete="off">
           <select id="tl-era">
             <option value="all">All eras</option>
-            <option value="pre">Pre-state and Mandate (to 1947)</option>
-            <option value="nakba">Nakba and after (1948–1966)</option>
-            <option value="occupation">Occupation (1967–2022)</option>
-            <option value="now">2023–2026</option>
+            ${D.eras.eras.map((x) => `<option value="${x.id}">${esc(x.years)}: ${esc(x.title)}</option>`).join('')}
           </select>
           <select id="tl-kind">
             <option value="all">Both chronologies</option>
@@ -1525,12 +1550,21 @@ const Views = (function () {
         <div class="tl" id="tl-list">
           ${(() => {
             let last = null;
+            let lastEra = null;
             return t.map((e, i) => {
-              const p = period(e);
+              const x = eraOf(e);
+              const p = x.id + ' ' + period(e);
+              const chapter = x === lastEra ? '' :
+                `<div class="tl-chapter" id="era-${x.id}" data-era="${x.id}">
+                  <span class="era-year">${esc(x.key_year)}</span>
+                  <h2>${esc(x.title)}</h2><p class="small muted">${esc(x.years)}</p>
+                  <p>${esc(x.summary)}</p>${eraFacts(x)}
+                </div>`;
               const heading = p === last ? '' :
-                `<h3 class="tl-period" data-period="${esc(p)}">${esc(p)}</h3>`;
+                `<h3 class="tl-period" data-period="${esc(p)}">${esc(period(e))}</h3>`;
               last = p;
-              return heading + `<div class="tl-item ${era(e.year)} tl-${e.kind}" id="tl-${i}" data-year="${e.year || ''}" data-period="${esc(p)}" data-i="${i}">
+              lastEra = x;
+              return chapter + heading + `<div class="tl-item ${era(e.year)} tl-${e.kind}" id="tl-${i}" data-era="${x.id}" data-year="${e.year || ''}" data-period="${esc(p)}" data-i="${i}">
             <div class="tl-date">${esc(e.date)}</div>
             <div class="tl-text">${esc(e.event)}</div>
             ${e.note ? `<div class="tl-note">${esc(e.note)}</div>` : ''}
@@ -2607,6 +2641,7 @@ const Views = (function () {
     'nakba.json': '#/data/land',
     'world-positions.json': '#/data/world',
     'chronology.json': '#/timeline',
+    'eras.json': '#/timeline',
     'timeline-extra.json': '#/timeline',
   };
 

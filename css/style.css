@@ -2321,3 +2321,22 @@ tr.struck td { text-decoration: line-through; color: var(--red); }
 .ux-toc button { display: block; width: 100%; text-align: left; border: 0; box-shadow: none; border-radius: 8px; padding: 8px 12px; }
 @media print { .ux-bar, .ux-fab { display: none; } }
 .scroll-hint { display: none; }
+
+/* 24/12/2026 era spine, 1917 to today */
+.era-spine { list-style: none; margin: 0 0 28px; padding: 0; max-width: 760px; }
+.era-spine li { position: relative; padding: 0 0 10px; }
+.era-spine a, .era-spine button { display: grid; grid-template-columns: 5.2em minmax(0, 1fr); gap: 14px; width: 100%; text-align: left; font: inherit; cursor: pointer; padding: 14px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--panel); color: var(--text); text-decoration: none; }
+.era-spine a:hover, .era-spine button:hover { border-color: var(--accent); }
+.era-year { font-size: 22px; font-weight: 700; color: var(--accent); line-height: 1.2; }
+.era-spine .major a, .era-spine .major button { border-left: 4px solid var(--accent); }
+.era-spine .major .era-year { font-size: 26px; }
+.era-body b, .era-body small, .era-body em { display: block; }
+.era-body small { font-size: 13px; color: var(--text-2); margin: 3px 0; }
+.era-body em { font-size: 12px; font-style: normal; color: var(--muted); }
+.tl-chapter { margin: 34px 0 22px; padding: 18px; border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 14px; background: var(--panel); }
+.tl-chapter .era-year { font-size: 34px; }
+.tl-chapter h2 { margin: 4px 0; font-size: 22px; }
+.era-facts { list-style: none; margin: 12px 0 0; padding: 0; }
+.era-facts li { padding: 8px 0; border-top: 1px solid var(--line); }
+.era-facts b { color: var(--red); font-size: 18px; }
+.era-facts cite { display: block; font-size: 12px; font-style: normal; color: var(--muted); }

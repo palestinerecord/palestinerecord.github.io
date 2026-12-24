@@ -202,6 +202,11 @@ DESCRIPTIONS = {
         'the findings made under the Genocide, Fourth Geneva and Apartheid Conventions.',
         'ICJ and ICC filings and orders; UN Commission of Inquiry reports.',
     ),
+    'eras.json': (
+        'The seven eras, 1917 to today',
+        'Key years, a summary and sourced facts for each era of the timeline.',
+        'Each fact carries its own source field.',
+    ),
     'long-record.json': (
         'The long record, 1917–2026',
         'Dispossession, detention, demolition, recognition and complicity across the whole '

@@ -1,0 +1,163 @@
+{
+ "eras": [
+  {
+   "id": "mandate",
+   "key_year": "1917",
+   "years": "1917–1947",
+   "title": "The promise: Balfour and British rule",
+   "summary": "On 2 November 1917 Britain pledged a Jewish national home in a land it did not yet hold. The Mandate, the Arab Revolt and the partition resolution follow.",
+   "facts": [
+    {
+     "value": "c. 10%",
+     "label": "of Palestine’s people were Jewish at the time of the pledge",
+     "source": "Report §1.1"
+    },
+    {
+     "value": "11% → 30%+",
+     "label": "Jewish share of the population, 1922 to 1947",
+     "source": "1922 British census; report §2.6"
+    },
+    {
+     "value": "55–56%",
+     "label": "of the land allotted to a Jewish state by partition, for about a third of the people",
+     "source": "UNGA 181(II), 29 November 1947"
+    }
+   ],
+   "major": true,
+   "from": 0
+  },
+  {
+   "id": "nakba",
+   "key_year": "1948",
+   "years": "1947–1966",
+   "title": "The Nakba",
+   "summary": "War, expulsion and the destruction of villages, then military rule over the Palestinians who remained inside Israel.",
+   "facts": [
+    {
+     "value": "750,000",
+     "label": "Palestinians expelled or fled",
+     "source": "Report §2.3"
+    },
+    {
+     "value": "c. 530",
+     "label": "villages destroyed",
+     "source": "Report §2.3"
+    },
+    {
+     "value": "13,000",
+     "label": "Palestinians killed, 1947–49 (estimates 5,700–15,000)",
+     "source": "Aref al-Aref; PCBS; Benny Morris"
+    }
+   ],
+   "major": true,
+   "from": 19471129
+  },
+  {
+   "id": "occupation",
+   "key_year": "1967",
+   "years": "1967–1986",
+   "title": "The occupation and the settlements",
+   "summary": "Israel occupies the West Bank, Gaza, East Jerusalem and the Golan. Settlement begins within months, against its own legal adviser’s warning.",
+   "facts": [
+    {
+     "value": "300,000",
+     "label": "Palestinians displaced in 1967",
+     "source": "UN Secretary-General, 1967"
+    },
+    {
+     "value": "Sep 1967",
+     "label": "first West Bank settlement, Kfar Etzion",
+     "source": "Appendix chronology"
+    }
+   ],
+   "major": true,
+   "from": 19670000
+  },
+  {
+   "id": "intifada",
+   "key_year": "1987",
+   "years": "1987–2000",
+   "title": "First Intifada and the Oslo years",
+   "summary": "A mass uprising, then a peace process during which the settler population grew sharply.",
+   "facts": [
+    {
+     "value": "1,222",
+     "label": "Palestinians killed, Dec 1987 – Sep 1993",
+     "source": "B’Tselem"
+    },
+    {
+     "value": "110,000 → 200,000+",
+     "label": "settlers, 1993 to 2000",
+     "source": "Report Part XIII"
+    }
+   ],
+   "from": 19870000
+  },
+  {
+   "id": "second",
+   "key_year": "2000",
+   "years": "2000–2007",
+   "title": "Second Intifada and the wall",
+   "summary": "Suicide bombings, the reoccupation of West Bank cities, the separation wall and the ICJ’s 2004 opinion on it.",
+   "facts": [
+    {
+     "value": "6,371",
+     "label": "Palestinians killed, Sep 2000 – Sep 2010",
+     "source": "B’Tselem"
+    },
+    {
+     "value": "1,083",
+     "label": "Israelis killed over the same ten years",
+     "source": "B’Tselem"
+    }
+   ],
+   "from": 20000928
+  },
+  {
+   "id": "blockade",
+   "key_year": "2007",
+   "years": "2007–2023",
+   "title": "Blockade and the Gaza wars",
+   "summary": "Gaza is sealed by land, sea and air, and attacked in repeated campaigns.",
+   "facts": [
+    {
+     "value": "1,400+",
+     "label": "killed in Operation Cast Lead, 2008–09",
+     "source": "Appendix chronology"
+    },
+    {
+     "value": "2,250+",
+     "label": "killed in Operation Protective Edge, 2014",
+     "source": "Appendix chronology"
+    }
+   ],
+   "from": 20070614
+  },
+  {
+   "id": "war",
+   "key_year": "2023",
+   "years": "Oct 2023 – today",
+   "title": "7 October and the war on Gaza",
+   "summary": "Hamas-led attacks killed 1,139 people in Israel. The campaign that followed is the subject of the genocide case at the ICJ.",
+   "facts": [
+    {
+     "value": "{gaza}",
+     "label": "Palestinians killed in Gaza",
+     "source": "Gaza Ministry of Health"
+    },
+    {
+     "value": "{children}",
+     "label": "of them children",
+     "source": "Gaza Ministry of Health"
+    },
+    {
+     "value": "1,139",
+     "label": "killed in Israel on 7 October 2023",
+     "source": "National Insurance Institute"
+    }
+   ],
+   "major": true,
+   "from": 20231007
+  }
+ ]
+}
