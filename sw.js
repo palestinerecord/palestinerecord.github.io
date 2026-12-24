@@ -34,7 +34,7 @@
    this worker and empties every cache it made.
    ============================================================ */
 
-const VERSION = 'v270';
+const VERSION = 'v271';
 const SHELL = 'record-shell-' + VERSION;
 const DATA = 'record-data';
 const MINE = /^record-(shell|data)/;
@@ -46,16 +46,16 @@ const MINE = /^record-(shell|data)/;
 const SHELL_FILES = [
   './',
   './index.html',
-  './css/style.css?v=270',
-  './js/charts.js?v=270',
-  './js/share.js?v=270',
-  './js/views.js?v=270',
-  './js/app.js?v=270',
-  './js/ux.js?v=270',
-  './js/scene.js?v=270',
+  './css/style.css?v=271',
+  './js/charts.js?v=271',
+  './js/share.js?v=271',
+  './js/views.js?v=271',
+  './js/app.js?v=271',
+  './js/ux.js?v=271',
+  './js/scene.js?v=271',
   './manifest.webmanifest',
-  './assets/flag-palestine.svg?v=270',
-  './assets/favicon.svg?v=270',
+  './assets/flag-palestine.svg?v=271',
+  './assets/favicon.svg?v=271',
   './assets/icon-192.png',
   './assets/icon-512.png',
 ];

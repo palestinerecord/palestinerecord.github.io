@@ -190,7 +190,7 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=270" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=271" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
@@ -198,7 +198,7 @@ const Views = (function () {
           <div class="hero-figs" data-hero-meta>
             ${D.top.hero.map(f => `<a href="${f.to}"><b>${fmt(f.value)}${esc(f.suffix)}</b><span>${esc(f.label)}</span></a>`).join('')}
           </div>
-          <p class="hero-date">No published total goes back to 1917, so each figure shows its own start year. Since 7 October 2023: <a href="#/data/gaza">${fmt(h[0].value)}${esc(h[0].suffix || '')} killed in Gaza</a>, <a href="#/children">${fmt(h[1].value)}${esc(h[1].suffix || '')} of them children</a> (to ${esc(monthName(meta.last_month))}).</p>
+          <p class="hero-date">Since 7 October 2023: <a href="#/data/gaza">${fmt(h[0].value)}${esc(h[0].suffix || '')} killed in Gaza</a>, <a href="#/children">${fmt(h[1].value)}${esc(h[1].suffix || '')} of them children</a> (to ${esc(monthName(meta.last_month))}).</p>
           <div class="hero-cta" data-hero-cta>
             <a class="btn primary" href="#/tour/1">Start here</a>
             <a class="btn" href="#/evidence">Read the full record</a>
@@ -312,7 +312,7 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=270" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=271" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
@@ -320,7 +320,7 @@ const Views = (function () {
           <div class="hero-figs" data-hero-meta>
             ${h.hero.map(f => `<a href="${f.to}"><b>${fmt(f.value)}${esc(f.suffix)}</b><span>${esc(f.label)}</span></a>`).join('')}
           </div>
-          <p class="hero-date">No published total goes back to 1917, so each figure shows its own start year. Since 7 October 2023: <a href="#/data/gaza">${fmt(h.headline[0].value)}${esc(h.headline[0].suffix || '')} killed in Gaza</a>, <a href="#/children">${fmt(h.headline[1].value)}${esc(h.headline[1].suffix || '')} of them children</a> (to ${esc(monthName(h.meta.data_to))}).</p>
+          <p class="hero-date">Since 7 October 2023: <a href="#/data/gaza">${fmt(h.headline[0].value)}${esc(h.headline[0].suffix || '')} killed in Gaza</a>, <a href="#/children">${fmt(h.headline[1].value)}${esc(h.headline[1].suffix || '')} of them children</a> (to ${esc(monthName(h.meta.data_to))}).</p>
           <div class="hero-cta" data-hero-cta>
             <a class="btn primary" href="#/tour/1">Start here</a>
             <a class="btn" href="#/evidence">Read the full record</a>
