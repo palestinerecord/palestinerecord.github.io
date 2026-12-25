@@ -3034,7 +3034,7 @@ const Charts = (function () {
   const testById = (id) => data.tests.tests.find((t) => t.id === id);
 
   R['tests-rates'] = () => {
-    const rows = ['H2a', 'H2b', 'H2c', 'H3a', 'H3b', 'H3c', 'H4a', 'H4b', 'H11a', 'H13', 'H14a', 'H14b'].map(testById).filter((t) => t && t.effect).reverse();
+    const rows = ['H2a', 'H2b', 'H2c', 'H3a', 'H3b', 'H3c', 'H4a', 'H4b', 'H11a', 'H13', 'H14a', 'H14b', 'H17a', 'H17b', 'H18'].map(testById).filter((t) => t && t.effect).reverse();
     const tone = (t) => (t.result === 'null rejected' ? (t.effect.value < 1 ? C.green : C.red) : C.muted);
     return Object.assign({}, base, {
       grid: { left: 250, right: 40, top: 10, bottom: 50 },

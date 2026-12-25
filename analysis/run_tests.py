@@ -25,6 +25,7 @@ sample of it.
 import datetime as dt
 import glob
 import html
+import itertools
 import json
 import math
 import pathlib
@@ -853,14 +854,20 @@ def h11():
                          "url": "https://data.humdata.org/dataset/state-of-palestine-price-of-basic-commodities-in-gaza"}],
                ref="§6.3")
     peak = int(np.argmax(idx))
+    lx = np.log(idx)
+    hac = sm.OLS(lx, np.ones_like(lx)).fit(cov_type="HAC", cov_kwds={"maxlags": 6}, use_t=True)
+    naive_ci = ci(*np.exp(stats.t.interval(0.95, len(lx) - 1, loc=lx.mean(), scale=stats.sem(lx))))
+    DEPARTURES.append({"test": "H11c", "text": "Changed on 25 December 2026, after the results had been seen. The one-sample t-test first used assumes independent months, but each month's price level depends heavily on the month before, which makes its interval too narrow. The test now uses Newey-West errors with a lag of six months; the original is kept as a sensitivity analysis."})
     record(id="H11c", group="H11", title="Food prices in Gaza against their pre-war level",
            null="Food prices in Gaza during the war were at their pre-war level.",
            data=f"As H11a; each month's index is the geometric mean of the {len(items)} items' prices relative to their average before 7 October 2023.",
-           test="One-sample t-test of the monthly log index against zero",
+           test="Mean of the monthly log index against zero, Newey-West errors (lag 6 months)",
            statistic={"months": len(months), "months_above_prewar": int((idx > 1).sum())},
-           p=float(stats.ttest_1samp(np.log(idx), 0).pvalue),
+           p=float(hac.pvalues[0]),
+           sensitivity=[{"name": "Original t-test, months treated as independent", "value": round(float(np.exp(lx.mean())), 2), "ci": naive_ci,
+                         "p": float(stats.ttest_1samp(lx, 0).pvalue)}],
            effect={"name": "Mean price level against pre-war (geometric)", "value": round(float(np.exp(np.log(idx).mean())), 2),
-                   "ci": ci(*np.exp(stats.t.interval(0.95, len(idx) - 1, loc=np.log(idx).mean(), scale=stats.sem(np.log(idx)))))},
+                   "ci": ci(*np.exp(hac.conf_int()[0]))},
            descriptive={"peak_month": months[peak], "peak_index": round(float(idx[peak]), 1)},
            ref="§6.3")
 
@@ -999,7 +1006,8 @@ def h16():
 
 # The tests the dashboard publishes, chosen by the editor.
 PUBLISHED = ["H1b", "H2a", "H2b", "H2c", "H3a", "H3b", "H3c", "H4a", "H4b", "H6a", "H6b", "H8b",
-             "H9a", "H9b", "H10a", "H10b", "H11a", "H11c", "H13", "H14a", "H14b", "H15a", "H15b", "H16a", "H16c"]
+             "H9a", "H9b", "H10a", "H10b", "H11a", "H11c", "H13", "H14a", "H14b", "H15a", "H15b", "H16a", "H16c",
+             "H17a", "H17b", "H18"]
 
 GROUPS = {
     "H1": "Who is killed: age and sex against the population",
@@ -1018,6 +1026,8 @@ GROUPS = {
     "H14": "Journalists killed",
     "H15": "The destruction of buildings",
     "H16": "Earlier Gaza wars: who was killed",
+    "H17": "The West Bank since the Gaza ceasefire (exploratory)",
+    "H18": "Women and children, this war and 2014 (exploratory)",
 }
 
 
@@ -1069,6 +1079,9 @@ def readings():
         out[k] = (f"No detectable change in the level or the trend of daily deaths at the order (level rate ratio {e['value']}, 95% CI {iv(e)}; joint test p = {T[k]['p']:.2f}). "
                   f"The order was not followed by a measurable fall in the rate of killing, but the interval does not exclude a change in the level of between {pct(1 - e['ci'][0], 0)} down and {pct(e['ci'][1] - 1, 0)} up. "
                   "This is the absence of a detectable change, not proof that the order had no effect on any conduct.")
+        placebo = [x for x in T[k].get("sensitivity", []) if x["name"].startswith("Placebo")]
+        if placebo:
+            out[k] += f" Moved to other dates in the same months, {pct(placebo[0]['value'], 0)} of them show a fall at least as large as the one at the order."
     e = T["H4a"]["effect"]; st = T["H4a"]["statistic"]
     out["H4a"] = f"Palestinians were killed in the West Bank at {st['after_per_day']} a day after 7 October 2023 against {st['before_per_day']} before it, {e['value']} times the rate (95% CI {iv(e, 3)}), in a year that was already the deadliest on record before the war began."
     e = T["H4b"]["effect"]; s = T["H4b"]["sensitivity"][0]
@@ -1123,6 +1136,13 @@ def readings():
     for k in ("H16a", "H16b", "H16c"):
         e = T[k]["effect"]
         out[k] = f"Of those killed whose status B'Tselem could determine, {pct(e['value'], 0)} took no part in the hostilities ({ci1(e, 'lower')})." + (" This counts the police officers killed on the first day as taking part, the reading least favourable to the finding." if k == "H16a" else "")
+    for k, what in (("H17a", "Palestinians killed in the West Bank"), ("H17b", "Settler attacks in the West Bank")):
+        e = T[k]["effect"]; s = T[k]["statistic"]
+        verdict = ("" if T[k]["result"] == "null rejected" else " No change was detected.")
+        out[k] = (f"{what} averaged {s['after_per_week']:g} a week in the {s['weeks_each_side']} weeks from 10 October 2025, against {s['before_per_week']:g} a week in the {s['weeks_each_side']} weeks before: "
+                  f"{e['value']} times the rate (95% CI {iv(e)}).{verdict}")
+    e = T["H18"]["effect"]; s = T["H18"]["statistic"]
+    out["H18"] = (f"Women and children are {pct(s['share_now'])} of the identified dead in this war, against {pct(s['share_2014'])} of those killed in 2014: {e['value']} times the share (95% CI {iv(e)}).")
     for t_ in TESTS:
         t_["reading"] = out.get(t_["id"], t_.get("reading", ""))
 
@@ -1157,6 +1177,8 @@ def build_primer(T):
     h16 = (T["H16a"], T["H16c"])
     need(all(t["result"] == "null rejected" for t in h16), "H16: a share is no longer above one half")
     need(all(T[k]["result"] == "null rejected" for k in ("H9a", "H9b", "H10a", "H11c", "H13", "H14a", "H14b")), "H9 to H14: a result is no longer rejected")
+    need(all(T[k]["result"] == "null rejected" for k in ("H17a", "H17b", "H18")) and T["H17a"]["effect"]["value"] < 1 < T["H17b"]["effect"]["value"] and T["H18"]["effect"]["value"] > 1,
+         "H17/H18: an exploratory result has changed")
     need(T["H15a"]["statistic"]["intervals_with_increase"] == T["H15a"]["statistic"]["intervals"], "H15a: an interval between satellite assessments no longer adds destroyed structures")
     return {
         "title": "Start here: what a hypothesis test is",
@@ -1187,6 +1209,10 @@ def build_primer(T):
             ]},
             {"head": "Not detected: the null is not rejected", "items": [
                 f"The three ICJ orders of 2024 were not followed by a detectable change in the daily death rate: ratios {h3[0]['effect']['value']:.3f}, {hu(h3[1]['effect']['value'], 2)} and {hu(h3[2]['effect']['value'], 2)}, adjusted p {h3[0]['p_adjusted']:.2f}, {h3[1]['p_adjusted']:.2f} and {h3[2]['p_adjusted']:.2f}. The intervals ({iv(h3[0]['effect'])}, {iv(h3[1]['effect'])} and {iv(h3[2]['effect'])}) do not exclude a fall in the level of {pct(1 - h3[0]['effect']['ci'][0], 0)}, {pct(1 - h3[1]['effect']['ci'][0], 0)} and {pct(1 - h3[2]['effect']['ci'][0], 0)} respectively, so the result is that no change was detected, not that there was none (H3).",
+            ]},
+            {"head": "Exploratory: added after the data were seen, so weigh them less", "items": [
+                f"In the West Bank, in the weeks after the Gaza ceasefire of 10 October 2025, Palestinians were killed at {T['H17a']['effect']['value']:.2g} times the rate of the equal period before, while settler attacks ran at {T['H17b']['effect']['value']:.2g} times the rate (H17).",
+                f"Women and children are {pct(T['H18']['statistic']['share_now'], 0)} of the identified dead in this war against {pct(T['H18']['statistic']['share_2014'], 0)} of those killed in 2014; the two were counted differently (H18).",
             ]},
             {"head": "What no test here establishes", "items": [
                 "Why a rate changed: a change at a dated event is an association, not proof of cause.",
@@ -1246,6 +1272,159 @@ def build_method(unidentified, windows):
 
 
 
+# ---------------------------------------------------------------- H17, H18 (exploratory, added after registration)
+
+EXPLORATORY = "Exploratory: added on 25 December 2026, after the data had been seen, and not pre-registered."
+
+
+def west_bank_daily(key):
+    """Daily increments of a cumulative West Bank series (OCHA via Tech For Palestine)."""
+    rows = json.loads((RAW / "v2_west_bank_daily.min.json").read_text())
+    days, vals, last = [], [], None
+    for r in rows:
+        v = r.get(key)
+        if v is None:
+            continue
+        if last is not None:
+            days.append(iso(r["report_date"]))
+            vals.append(max(v - last, 0))
+        last = v
+    return np.array(days), np.array(vals, float)
+
+
+def weekly(days, vals, start, end):
+    """Totals of whole seven-day blocks from start, not running past end."""
+    n = ((end - start).days + 1) // 7
+    out = np.zeros(n)
+    for d, v in zip(days, vals):
+        k = (d - start).days
+        if 0 <= k < n * 7:
+            out[k // 7] += v
+    return out
+
+
+def h17():
+    start = iso("2025-10-10")
+    for tid, key, what, title in [
+        ("H17a", "killed_cum", "Palestinians killed", "West Bank killings since the Gaza ceasefire of October 2025"),
+        ("H17b", "settler_attacks_cum", "settler attacks", "Settler attacks since the Gaza ceasefire of October 2025"),
+    ]:
+        days, vals = west_bank_daily(key)
+        # The newest month is still being filled in, so it is left out.
+        end = days[-1] - dt.timedelta(days=30)
+        weeks = ((end - start).days + 1) // 7
+        before = weekly(days, vals, start - dt.timedelta(weeks=weeks), start)[:weeks]
+        after = weekly(days, vals, start, end)
+        y = np.concatenate([before, after])
+        x = np.concatenate([np.zeros(weeks), np.ones(weeks)])
+        res, alpha, p_over = nb_hac(y, sm.add_constant(x), lags=4)
+        lo, hi = np.exp(res.conf_int()[1])
+        rr_x, ci_x, p_x = rate_ratio_exact(after.sum(), weeks, before.sum(), weeks)
+        stop = start + dt.timedelta(weeks=weeks, days=-1)
+        record(id=tid, group="H17", title=title,
+               null=f"The weekly number of {what} in the West Bank was the same after 10 October 2025 as in the equal period before it.",
+               data=f"OCHA via Tech For Palestine, West Bank daily series: {weeks} weeks each side of 10 October 2025, ending {stop:%d %B %Y}. The most recent 30 days are left out because reports arrive late.",
+               test=("Negative binomial" if alpha else "Poisson") + " regression of weekly totals on a period indicator, Newey-West errors (lag 4)",
+               statistic={"weeks_each_side": weeks, "before_per_week": round(float(before.mean()), 2), "after_per_week": round(float(after.mean()), 2)},
+               p=float(res.pvalues[1]), effect={"name": "Rate ratio, after against before", "value": round(float(math.exp(res.params[1])), 2), "ci": ci(lo, hi)},
+               sensitivity=[{"name": "Exact test on the two totals", "value": round(rr_x, 2), "ci": ci_x, "p": p_x}],
+               caveat=EXPLORATORY + " Some days in the source are filled between OCHA reports, and OCHA's recording of settler attacks may have changed over time.",
+               ref="§11")
+
+
+def h18(people):
+    # OCHA, Key figures on the 2014 hostilities: 2,251 Palestinians killed, 551 children and 299 women.
+    k0, n0 = 551 + 299, 2251
+    k1 = sum(1 for p in people if p["age"] < 18 or p["sex"] == "f")
+    n1 = len(people)
+    a, b = k1 / n1, k0 / n0
+    se = math.sqrt((1 - a) / k1 + (1 - b) / k0)
+    rr = a / b
+    record(id="H18", group="H18", title="Women and children among the dead: this war against 2014",
+           null="The share of women and children among the Palestinians killed in Gaza is the same in this war as in the 2014 war.",
+           data=f"This war: {k1:,} women and children among {n1:,} identified dead on the Ministry of Health named list. 2014: 551 children and 299 women among 2,251 killed (OCHA).",
+           test="Fisher's exact test on the two shares",
+           statistic={"share_now": round(a, 4), "share_2014": round(b, 4)},
+           p=float(stats.fisher_exact([[k1, n1 - k1], [k0, n0 - k0]]).pvalue),
+           effect={"name": "Ratio of shares, this war against 2014", "value": round(rr, 3), "ci": ci(rr * math.exp(-1.96 * se), rr * math.exp(1.96 * se))},
+           caveat=EXPLORATORY + " The two counts were compiled differently: 2014 was checked case by case after the fighting, while the current list holds only those identified so far.",
+           sources=[{"title": "Key figures on the 2014 hostilities", "org": "UN OCHA", "date": "23 June 2015", "url": "https://www.ochaopt.org/content/key-figures-2014-hostilities"}],
+           ref="§13")
+
+
+def robustness():
+    """Extra checks on the weak points of particular tests. None changes a primary result."""
+    T = {t["id"]: t for t in TESTS}
+
+    def add(tid, **s):
+        T[tid].setdefault("sensitivity", []).append(s)
+
+    # H4: the exact test treats every death or incident as independent; widen it by the week-to-week dispersion.
+    for tid, key, a, b in [("H4a", "killed_cum", "2023-10-07", "2023-12-31"), ("H4b", "settler_attacks_cum", "2024-01-01", "2024-12-31")]:
+        days, vals = west_bank_daily(key)
+        w = weekly(days, vals, iso(a), iso(b))
+        phi = max(1.0, float(w.var(ddof=1) / w.mean()))
+        e = T[tid]["effect"]
+        half = (math.log(e["ci"][1]) - math.log(e["ci"][0])) / 2 * math.sqrt(phi)
+        add(tid, name=f"Interval widened for bunching in weekly counts (dispersion {phi:.1f})", value=e["value"],
+            ci=ci(e["value"] * math.exp(-half), e["value"] * math.exp(half)))
+
+    # H11a: items share the same shocks, and there are only three months a side.
+    months, items = prices()
+    idx = dict(zip(months, food_index(months, items)))
+    for tid, six in [("H11a", ["2024-12", "2025-01", "2025-02", "2025-03", "2025-04", "2025-05"]),
+                     ("H11b", ["2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08"])]:
+        v = np.log([idx[m] for m in six])
+        obs = v[3:].mean() - v[:3].mean()
+        perms = [np.delete(v, c).mean() - v[list(c)].mean() for c in itertools.combinations(range(6), 3)]
+        pp = float(np.mean([abs(d) >= abs(obs) - 1e-12 for d in perms]))
+        add(tid, name="Exact permutation of the six monthly index values (smallest possible p is 0.1)",
+            value=round(float(math.exp(obs)), 3), p=pp)
+        if tid == "H11a" and pp > 0.1:
+            T[tid]["caveat"] = ((T[tid].get("caveat") or "") + f" The test above treats the food items as separate evidence, but they share the same shocks. Taking each month as one observation, the change is not distinguishable from ordinary month-to-month swings (permutation p = {pp:.2g}), so this is a measured rise during the blockade and weak evidence of anything more.").strip()
+
+    # H13: regression errors on 19 yearly points are unreliable; permute the years instead.
+    a = ext()["detention"]["administrative_detainees"]
+    y = np.array([a[k] for k in sorted(a)], float)
+    n, k = len(y), sum(1 for yr in a if int(yr) >= 2023)
+    obs = abs(math.log(y[-k:].mean() / y[:-k].mean()))
+    hits = total = 0
+    for c in itertools.combinations(range(n), k):
+        m = np.zeros(n, bool)
+        m[list(c)] = True
+        total += 1
+        hits += abs(math.log(y[m].mean() / y[~m].mean())) >= obs - 1e-12
+    add("H13", name=f"Exact permutation of the {n} yearly figures ({total:,} splits)", value=T["H13"]["effect"]["value"], p=hits / total)
+
+    # H14, H16: deaths often come in clusters. How strong would clustering have to be to remove the result?
+    for tid in ("H14a", "H14b"):
+        e = T[tid]["effect"]
+        half = (math.log(e["ci"][1]) - math.log(e["ci"][0])) / 2
+        add(tid, name="Clustering (design effect) needed before the interval would include 1", value=round((math.log(e["value"]) / half) ** 2, 1))
+    for tid, war in zip(("H16a", "H16b", "H16c"), ext()["btselem_wars"]["wars"]):
+        v = T[tid]["effect"]["value"]
+        if T[tid]["p"] < 0.05 and v > 0.5:
+            nn = war["not_taking_part"] + war["taking_part"] + war.get("police", 0)
+            add(tid, name="Clustering (design effect) needed before the share could be one half", value=round(((v - 0.5) / (1.645 * math.sqrt(v * (1 - v) / nn))) ** 2, 1))
+
+    # H3: is the change at each order unusual compared with a change placed at any other date?
+    dates, total, _ = series()
+    m = window(dates, iso("2023-12-01"), iso("2024-07-31"))
+    d, yy = np.array(dates)[m], total[m]
+    t = np.arange(len(d), dtype=float)
+    alpha = T["H3a"]["statistic"]["overdispersion_alpha"]
+    fam = sm.families.NegativeBinomial(alpha=alpha) if alpha else sm.families.Poisson()
+    steps = {}
+    for kk in range(14, len(d) - 14):
+        step = (t >= kk).astype(float)
+        X = np.column_stack([np.ones_like(t), t, step, step * (t - kk)])
+        steps[d[kk]] = float(sm.GLM(yy, X, family=fam).fit().params[2])
+    for tid, when in [("H3a", "2024-01-26"), ("H3b", "2024-03-28"), ("H3c", "2024-05-24")]:
+        here = steps[iso(when)]
+        add(tid, name=f"Placebo dates: share of {len(steps)} possible dates with as large a fall in level as at the order (one change fitted at a time)",
+            value=round(float(np.mean([v <= here for v in steps.values()])), 3))
+
+
 # ---------------------------------------------------------------- main
 
 def main():
@@ -1267,6 +1446,10 @@ def main():
     h14()
     h15()
     h16()
+    h17()
+    h18(people)
+    DEPARTURES.append({"test": "H17, H18", "text": "Not pre-registered. Added on 25 December 2026, after the data had been seen, and labelled exploratory. They are included in the false discovery correction. The robustness checks added to H3, H4, H11, H13, H14 and H16 on the same date are sensitivity analyses and change no primary result."})
+    robustness()
     corr = [t for t in TESTS if t.get("p") is not None]
     rej, padj, _, _ = multipletests([t["p"] for t in corr], alpha=0.05, method="fdr_bh")
     for t, r, q in zip(corr, rej, padj):
@@ -1280,6 +1463,13 @@ def main():
             t["result"] = t["effect"]["scale"]
         if t["id"] == "H6a":
             t["result"] = t["decision"] + "; the 10% fabrication benchmark is rejected" if t["p_adjusted"] < 0.05 else t["decision"]
+    _, holm, _, _ = multipletests([t["p"] for t in corr], alpha=0.05, method="holm")
+    _, by, _, _ = multipletests([t["p"] for t in corr], alpha=0.05, method="fdr_by")
+    n_holm, n_by, n_bh = int((holm < 0.05).sum()), int((by < 0.05).sum()), int(rej.sum())
+    lost = [t["id"] for t, h in zip(corr, holm) if t["result"] == "null rejected" and h >= 0.05]
+    stricter = (f" As a check, {n_holm} of the {n_bh} rejections also survive the stricter Holm correction for any false positive at all, "
+                f"and {n_by} survive Benjamini-Yekutieli, which allows for tests that depend on one another"
+                + (f" (not surviving Holm: {', '.join(lost)})." if lost else "."))
     readings()
     T_ = {t["id"]: t for t in TESTS}
     PRIMER = build_primer(T_)
@@ -1329,13 +1519,15 @@ def main():
     n_measures = sum(1 for t_ in shown if t_.get("p") is None)
     correction_site = (f"p-values are adjusted for the false discovery rate (Benjamini-Hochberg, 5%) across all {len(corr)} tests with a p-value that were run in the analysis. "
                        f"{len(shown_p)} of them are shown on this page, beside {n_measures} descriptive measures that carry no p-value and are outside the correction. "
-                       f"The other {len(corr) - len(shown_p)} were run and are not shown, so the correction covers them and their results are listed here: {hidden_txt}.")
+                       f"The other {len(corr) - len(shown_p)} were run and are not shown, so the correction covers them and their results are listed here: {hidden_txt}."
+                       + stricter)
     site = {
         "meta": {
             "title": "Statistical tests on the record",
             "description": "Hypothesis tests on the data this dashboard publishes: whether the identified dead are confined to men of fighting age, "
                            "whether killing continued through the ceasefires, whether the ICJ orders changed the daily death rate, the West Bank before and after "
-                           "7 October 2023, the integrity of the Ministry of Health named list, and recognition of Palestine against governments calling it genocide.",
+                           "7 October 2023, the integrity of the Ministry of Health named list, recognition of Palestine against governments calling it genocide, the West Bank since the October 2025 ceasefire, "
+                           "and women and children among the dead against 2014.",
             "generated": out["meta"]["generated"],
             "data_to": out["meta"]["data_to"],
             "correction": correction_site,

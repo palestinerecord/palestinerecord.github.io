@@ -190,7 +190,7 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=274" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=275" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
@@ -312,7 +312,7 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=274" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=275" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
@@ -2883,12 +2883,12 @@ const Views = (function () {
       <section class="section">
         ${head('Tests', 'The record, put to statistical test',
           'Hypothesis tests on the data this site publishes and on public datasets from the UN, the Palestinian Central Bureau of Statistics, the Israel Prison Service, B\u2019Tselem, Yesh Din and the Committee to Protect Journalists: '
-          + 'who is killed, the ceasefires, the ICJ orders, the West Bank, the named list of the dead, settler impunity, Area C, food prices, detention without charge, journalists and the destruction of buildings. '
+          + 'who is killed, the ceasefires, the ICJ orders, the West Bank, the named list of the dead, settler impunity, Area C, food prices, detention without charge, journalists, the destruction of buildings, the West Bank since the October 2025 ceasefire, and women and children against the 2014 war. '
           + 'Each test is stated with its null hypothesis, its data, its effect size and its confidence interval, and every figure on this page is read out of the published data file.')}
         ${primerBlock(M.primer)}
         <div class="grid c4">
           ${statCard({ value: T.tests.length, label: 'Tests', note: 'each with its null hypothesis, data, effect size and interval' }, 'blue')}
-          ${statCard({ value: 72835, label: 'Identity numbers checked', note: 'every one passes the Population Registry check digit' }, 'green')}
+          ${statCard({ value: T.tests.find((t) => t.id === 'H6a').statistic.n, label: 'Identity numbers checked', note: 'every one passes the Population Registry check digit' }, 'green')}
           ${statCard({ value: rejected.length, label: 'Nulls rejected', note: 'after correction for multiple testing' }, 'red')}
           ${statCard({ value: 3, label: 'ICJ orders with no detectable fall', note: 'in the daily death rate after the order' }, 'amber')}
         </div>
@@ -2904,7 +2904,7 @@ const Views = (function () {
 
       <section class="section">
         ${head('The rates', 'Every rate ratio on one axis',
-          'The ceasefires, the ICJ orders, the West Bank, food prices under blockade, detention without charge and journalists killed, each as a ratio with its 95% interval. A ratio of 1 is no change. Green is a fall that survives the correction, red a rise, grey no detectable change.')}
+          'The ceasefires, the ICJ orders, the West Bank, food prices under blockade, detention without charge, journalists killed, the West Bank since the 2025 ceasefire and women and children against 2014, each as a ratio with its 95% interval. A ratio of 1 is no change. Green is a fall that survives the correction, red a rise, grey no detectable change.')}
         ${chartCard('tests-rates', 'Ratios with 95% intervals', 'Log scale. Each line is the interval; the dot is the estimate.', 'data/tests.json', 'tall')}
       </section>
 
