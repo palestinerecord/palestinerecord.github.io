@@ -971,7 +971,7 @@ const Charts = (function () {
       { key: 'monthly_medical', name: 'Medical workers killed' },
       { key: 'monthly_press', name: 'Journalists killed' },
       { key: 'monthly_aid_seekers', name: 'Killed seeking aid' },
-      { key: 'monthly_massacres', name: 'Massacres recorded' },
+      { key: 'monthly_massacres', name: 'Massacres (to Apr 2025)' },
     ].filter((r) => g[r.key]);
     const months = g.monthly_killed.months;
     const cells = [];
@@ -979,6 +979,8 @@ const Charts = (function () {
       const v = g[r.key].values;
       const max = Math.max.apply(null, v) || 1;
       months.forEach((m, x) => {
+        /* A series shorter than the axis means the source stopped: no cell. */
+        if (x >= v.length) return;
         const raw = v[x] || 0;
         cells.push({ value: [x, y, Math.round(1000 * raw / max) / 10], raw: raw });
       });

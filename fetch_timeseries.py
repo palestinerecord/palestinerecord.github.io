@@ -261,6 +261,14 @@ def build(offline):
     famine_cum = last_of_each_month(gaza, "famine_cum")
     child_famine_cum = last_of_each_month(gaza, "child_famine_cum")
     massacres_cum = last_of_each_month(gaza, "ext_massacres_cum")
+    # The source stopped counting massacres: ext_massacres_cum only carries the
+    # last figure forward, which would plot as months with none. Cut the series
+    # at the last month the Ministry field itself was reported.
+    massacres_end = max(month_key(r["report_date"]) for r in gaza
+                        if isinstance(r.get("massacres_cum"), (int, float)))
+    massacres_cum = OrderedDict((m, v) for m, v in massacres_cum.items() if m <= massacres_end)
+    massacres_new = OrderedDict((m, v) for m, v in monthly_new(gaza, "ext_massacres_cum").items()
+                                if m <= massacres_end)
 
     wb_killed_cum = last_of_each_month(west_bank, "killed_cum")
     wb_children_cum = last_of_each_month(west_bank, "killed_children_cum")
@@ -302,14 +310,14 @@ def build(offline):
             "monthly_press": series(monthly_new(gaza, "ext_press_killed_cum"), "Journalists killed per month"),
             "monthly_medical": series(monthly_new(gaza, "ext_med_killed_cum"), "Medical personnel killed per month"),
             "monthly_aid_seekers": series(monthly_new(gaza, "aid_seeker_killed_cum"), "Aid seekers killed per month"),
-            "monthly_massacres": series(monthly_new(gaza, "ext_massacres_cum"), "Recorded massacres per month"),
+            "monthly_massacres": series(massacres_new, "Recorded massacres per month (source stopped April 2025)"),
             "monthly_recovered": series(monthly_sum(gaza, "killed_recovered"), "Bodies recovered from rubble"),
             "monthly_succumbed": series(monthly_sum(gaza, "killed_succumbed"), "Died later of wounds"),
             "cumulative_aid_seekers_killed": series(aid_killed_cum, "Aid seekers killed"),
             "cumulative_aid_seekers_injured": series(aid_injured_cum, "Aid seekers injured"),
             "cumulative_famine": series(famine_cum, "Deaths from starvation and malnutrition"),
             "cumulative_child_famine": series(child_famine_cum, "Children dead of starvation and malnutrition"),
-            "cumulative_massacres": series(massacres_cum, "Recorded massacres"),
+            "cumulative_massacres": series(massacres_cum, "Recorded massacres (source stopped April 2025)"),
         },
         "west_bank": {
             "monthly_killed": series(monthly_new(west_bank, "killed_cum"), "Killed per month"),

@@ -32,8 +32,8 @@
      that has to run before first paint. Neither widens the set of origins
      script may be fetched from, which is the part that matters here. -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://cdn.jsdelivr.net https://data.techforpalestine.org https://api.postcodes.io; worker-src 'self' blob:; base-uri 'self'; form-action 'none'; object-src 'none'">
-<link rel="icon" href="../assets/favicon.svg?v=279" type="image/svg+xml">
-<link rel="apple-touch-icon" href="../assets/flag-palestine.svg?v=279">
+<link rel="icon" href="../assets/favicon.svg?v=280" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/flag-palestine.svg?v=280">
 <style>.snapshot-note { max-width: 1280px; margin: 0 auto 28px; padding: 16px 20px;
   border: 1px solid rgba(217,164,65,.35); border-left: 3px solid #d9a441;
   border-radius: 12px; background: rgba(217,164,65,.07); font-size: 14px; line-height: 1.6; }
@@ -66,8 +66,8 @@
 <meta name="twitter:title" content="Timeline — a dated chronology, 1917–2026 · The Documented Record">
 <meta name="twitter:description" content="Two chronologies in one: the record of major crimes and massacres, set against the mandates, laws, plans, rulings and admissions between them.">
 <meta name="twitter:image" content="https://palestinerecord.github.io/assets/og/timeline.png">
-<link rel="preload" href="../css/style.css?v=279" as="style">
-<link rel="stylesheet" href="../css/style.css?v=279">
+<link rel="preload" href="../css/style.css?v=280" as="style">
+<link rel="stylesheet" href="../css/style.css?v=280">
 <!-- Before the stylesheet paints anything: a reader who chose the light theme
      should not be shown the dark one first. Inline and synchronous by
      necessity; a deferred script runs too late to prevent the flash. -->
@@ -82,7 +82,7 @@
 <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
 <!-- The first screen is painted from this one file; the request should be in
      flight while the parser is still in the head. -->
-<link rel="preload" href="../data/headline.json?v=279" as="fetch" type="application/json" crossorigin="" fetchpriority="high">
+<link rel="preload" href="../data/headline.json?v=280" as="fetch" type="application/json" crossorigin="" fetchpriority="high">
 
 
 
@@ -105,7 +105,7 @@
   "url": "https://palestinerecord.github.io/",
   "mainEntityOfPage": "https://palestinerecord.github.io/#/evidence",
   "image": "https://palestinerecord.github.io/assets/share-card.png",
-  "wordCount": 349946,
+  "wordCount": 350629,
   "dateModified": "2026-12-25",
   "temporalCoverage": "1917/2026",
   "keywords": ["Palestine", "Israel", "international humanitarian law", "Genocide Convention", "International Court of Justice", "International Criminal Court", "occupation", "Gaza", "West Bank"],
@@ -261,7 +261,7 @@
 
 <header class="topbar">
   <a class="brand" href="../index.html#/overview">
-    <img class="brand-mark flag-ps" src="../assets/flag-palestine.svg?v=279" alt="Flag of Palestine">
+    <img class="brand-mark flag-ps" src="../assets/flag-palestine.svg?v=280" alt="Flag of Palestine">
     <span class="brand-text">
       <strong>The Documented Record</strong>
       <em>Israel &amp; the Occupied Territories · 1917–2026</em>
@@ -318,7 +318,7 @@
       <section class="section">
         <div class="section-head">
       <div class="eyebrow">Timeline</div>
-      <h2>623 dated events, 1899–2026</h2>
+      <h2>638 dated events, 1899–2026</h2>
       <p>Two chronologies in one. The <b>record</b> entries are the report's own chronology of major crimes and massacres (Appendix B). The <b>context</b> entries are the legal and political steps between them — the mandates, laws, plans, rulings and admissions that make the pattern legible. Filter by era or kind, or search the text of every entry.</p>
     </div>
         <ol class="era-spine"><li class="major"></li><li class="major"></li><li class="major"></li><li class=""></li><li class=""></li><li class=""></li><li class="major"></li></ol>
@@ -341,17 +341,17 @@
       <div class="chart-table" hidden=""></div>
     </div>
         <div class="tl-controls" style="margin-top:26px">
-          <input type="search" id="tl-search" placeholder="Search 623 events — a place, a name, a year…" autocomplete="off">
+          <input type="search" id="tl-search" placeholder="Search 638 events — a place, a name, a year…" autocomplete="off">
           <select id="tl-era">
             <option value="all">All eras</option>
             <option value="mandate">1917–1947: The promise: Balfour and British rule</option><option value="nakba">1947–1966: The Nakba</option><option value="occupation">1967–1986: The occupation and the settlements</option><option value="intifada">1987–2000: First Intifada and the Oslo years</option><option value="second">2000–2007: Second Intifada and the wall</option><option value="blockade">2007–2023: Blockade and the Gaza wars</option><option value="war">Oct 2023 – today: 7 October and the war on Gaza</option>
           </select>
           <select id="tl-kind">
             <option value="all">Both chronologies</option>
-            <option value="record">Crimes and massacres (176)</option>
+            <option value="record">Crimes and massacres (191)</option>
             <option value="context">Legal and political context (447)</option>
           </select>
-          <span class="small muted" id="tl-count">623 of 623 events</span>
+          <span class="small muted" id="tl-count">638 of 638 events</span>
         </div>
         <div class="tl" id="tl-list">
           <div class="tl-chapter" id="era-mandate" data-era="mandate">
@@ -2050,827 +2050,887 @@
             <div class="tl-date">12 Sep 2026</div>
             <div class="tl-text">NAZA wins the Special Jury Prize at the 83rd Venice International Film Festival</div>
             <div class="tl-note">The only documentary in the main competition, built on interviews with 24 Israeli soldiers and intelligence officers who operated the Gaza targeting systems, and named for the Hebrew military acronym for the number of civilians expected to be killed in a strike. Its premiere on 10 September drew a record standing ovation of about twenty-four and a half minutes.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-417" data-era="war" data-year="2026" data-period="war September 2026" data-i="417">
+          </div><div class="tl-item era-now tl-record" id="tl-417" data-era="war" data-year="2026" data-period="war September 2026" data-i="417">
+            <div class="tl-date">13 Sep 2026</div>
+            <div class="tl-text">Israeli air strike on a vehicle two metres from a marked MSF bus carrying ten staff in Gaza City (§13.9)</div>
+            
+          </div><div class="tl-item era-now tl-context" id="tl-418" data-era="war" data-year="2026" data-period="war September 2026" data-i="418">
             <div class="tl-date">13 Sep 2026</div>
             <div class="tl-text">Israel's culture minister announces that he will seek to revoke the citizenship of the filmmakers behind NAZA</div>
             <div class="tl-note">Miki Zohar called the film vile and the award shocking and said he would act immediately to revoke the citizenship of the directors for betraying the state; Itamar Ben-Gvir told them to leave the country. The Culture Minister holds no such power: revocation runs under Article 11(b)(2) of the Citizenship Law, 5712-1952, through an application by the Interior Minister to a court for administrative affairs, on criteria the Supreme Court enumerated in Zayoud (21 July 2022) as terrorism, treason or serious espionage.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-418" data-era="war" data-year="2026" data-period="war September 2026" data-i="418">
+          </div><div class="tl-item era-now tl-context" id="tl-419" data-era="war" data-year="2026" data-period="war September 2026" data-i="419">
             <div class="tl-date">13 Sep 2026</div>
             <div class="tl-text">Israeli ministers move to strip the NAZA filmmakers of citizenship</div>
             <div class="tl-note">A day after the documentary NAZA won the Special Jury Prize at the 83rd Venice International Film Festival, Culture Minister Miki Zohar wrote that he would act “immediately to revoke the Israeli citizenship of these despicable creators for betraying the state,” and National Security Minister Itamar Ben-Gvir called the two directors a “disgrace and an embarrassment.” The Culture Minister holds no such power: revocation runs under Article 11(b)(2) of the Citizenship Law, 5712-1952 through a court for administrative affairs on the Interior Minister's application, and the criteria the Supreme Court set out in Zayoud (2022) are terrorism, treason or serious espionage. §14.1C.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-419" data-era="war" data-year="2026" data-period="war September 2026" data-i="419">
+          </div><div class="tl-item era-now tl-context" id="tl-420" data-era="war" data-year="2026" data-period="war September 2026" data-i="420">
             <div class="tl-date">13 Sep 2026</div>
             <div class="tl-text">UK Lawyers for Israel asks the Home Secretary to proscribe Médecins Sans Frontières under the Terrorism Act 2000</div>
             <div class="tl-note">The letter to Shabana Mahmood rests on two named individuals, one claimed posthumously by Palestinian Islamic Jihad and one named on an Israeli allegation; proscription would make membership of or support for MSF an offence carrying up to fourteen years, on the precedent of Palestine Action in July 2025. MSF: "We would never knowingly employ people engaging in military activity."</div>
-          </div><div class="tl-item era-now tl-context" id="tl-420" data-era="war" data-year="2026" data-period="war September 2026" data-i="420">
+          </div><div class="tl-item era-now tl-context" id="tl-421" data-era="war" data-year="2026" data-period="war September 2026" data-i="421">
             <div class="tl-date">13 September 2026</div>
             <div class="tl-text">An Israeli strike two metres from a marked MSF bus injures a staff member</div>
             <div class="tl-note">Ten staff aboard in Gaza City, on the day UK Lawyers for Israel asked for MSF to be proscribed (§13.9).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-421" data-era="war" data-year="2026" data-period="war September 2026" data-i="421">
+          </div><div class="tl-item era-now tl-context" id="tl-422" data-era="war" data-year="2026" data-period="war September 2026" data-i="422">
             <div class="tl-date">14 Sep 2026</div>
             <div class="tl-text">Macklemore removed from Ed Sheeran's US tour after onstage “Free Palestine” statements</div>
             <div class="tl-note">Messina Touring Group told Rolling Stone it had been notified by venues that they would not allow a concert with Macklemore on the lineup. Seven stadiums were reported as objecting, covering eight of the last ten US dates. Ed Sheeran made no public statement. At MetLife Stadium on 4 and 5 September Macklemore had told the crowd that criticism of Israel, of apartheid and of genocide is in no way a criticism of Jewish people. Macklemore published a statement the same day naming Sheeran and his team as having made the decision, quoting Sheeran's position as “I don’t take sides”, and arguing that there is no neutral position between the oppressor and the oppressed. The passages describing private conversations are his account and are unconfirmed by the other parties.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-422" data-era="war" data-year="2026" data-period="war September 2026" data-i="422">
+          </div><div class="tl-item era-now tl-context" id="tl-423" data-era="war" data-year="2026" data-period="war September 2026" data-i="423">
             <div class="tl-date">14 Sep 2026</div>
             <div class="tl-text">The Chief of the General Staff directs the Military Advocate General at the film and its sources</div>
             <div class="tl-note">Lt. Gen. Eyal Zamir instructed the Military Advocate General, Maj. Gen. Itai Ofir, to “examine and advance possible legal actions regarding the film and those involved in it,” and ordered an examination of “information security aspects and possible individuals involved in the leaking of classified materials” — an effort to identify the twenty-four anonymous serving and former personnel who testified. He called the film “blood libels” while stating in the same remarks that he had not watched it. The same day Netanyahu called the award “shocking” on Telegram and Zohar asked the authorities to consider whether the film's making amounted to “aiding the enemy during wartime,” an offence carrying life imprisonment or death under section 99 of the Penal Law, 5737-1977. §14.1D.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-423" data-era="war" data-year="2026" data-period="war September 2026" data-i="423">
+          </div><div class="tl-item era-now tl-context" id="tl-424" data-era="war" data-year="2026" data-period="war September 2026" data-i="424">
             <div class="tl-date">14 September 2026</div>
             <div class="tl-text">PACBI calls on Ed Sheeran to cancel his US tour and on opening artists to boycott it</div>
             <div class="tl-note">The Palestinian Campaign for the Academic and Cultural Boycott of Israel asked him "to cancel his now compromised US tour" and, until then, called on "opening artists, audience members and, where possible, crew members to boycott the complicit tour." A 15 September addendum asked him to reinvite Macklemore.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-424" data-era="war" data-year="2026" data-period="war September 2026" data-i="424">
+          </div><div class="tl-item era-now tl-context" id="tl-425" data-era="war" data-year="2026" data-period="war September 2026" data-i="425">
             <div class="tl-date">15 Sep 2026</div>
             <div class="tl-text">Declassified UK names six further British charities fundraising for illegal settlements</div>
             <div class="tl-note">Reporting by Melissa Müller identified six registered charities that appear to have sent more than £1.7 million to recipients in settlements over three years, four of them linked to Modiin Illit and the others to Alon Shvut and Ariel. Two state in their own filings that they support named settlements. None responded to the outlet; filed contact details for five did not work. The ICJP has complained to the Commission and the Metropolitan Police about one of them, and the Met said it had received 248 referrals relating to the war since October 2023 with no UK-based investigation under way. Recorded at §15.3A.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-425" data-era="war" data-year="2026" data-period="war September 2026" data-i="425">
+          </div><div class="tl-item era-now tl-context" id="tl-426" data-era="war" data-year="2026" data-period="war September 2026" data-i="426">
             <div class="tl-date">15 Sep 2026</div>
             <div class="tl-text">Ed Sheeran states that venues threatened to pull the shows and confirms Robert Kraft was one of them</div>
             <div class="tl-note">Eleven days after the MetLife set, the headline act posts a statement to Instagram: the removal “was the promoter’s decision, it was not mine”, and of the venue owners who said they would pull the shows, Kraft was “one of those people”. Every tour date is kept.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-426" data-era="war" data-year="2026" data-period="war September 2026" data-i="426">
+          </div><div class="tl-item era-now tl-context" id="tl-427" data-era="war" data-year="2026" data-period="war September 2026" data-i="427">
             <div class="tl-date">15 Sep 2026</div>
             <div class="tl-text">Jury at Southwark Crown Court acquits the Churchill statue defendant of criminal damage</div>
             <div class="tl-note">The second British jury within eight months to refuse to convict in a case arising from direct action over Gaza, after the Filton acquittals of 4 February 2026. The verdict is general, so it gives no reasons and creates no precedent.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-427" data-era="war" data-year="2026" data-period="war September 2026" data-i="427">
+          </div><div class="tl-item era-now tl-context" id="tl-428" data-era="war" data-year="2026" data-period="war September 2026" data-i="428">
             <div class="tl-date">15 September 2026</div>
             <div class="tl-text">Roger Waters posts a video captioned "Ed Who?"</div>
             <div class="tl-note">On the night of 15 September 2026, hours after Ed Sheeran's statement on Macklemore's removal from the Loop Tour, Roger Waters posted a short video captioned "Ed Who?". He said there are "two kinds of people in this world", placed Macklemore among those who do "the right thing", and addressed Sheeran as one of the "pricks like you who do the wrong thing. Goodbye." The remark was reported the following day in the form "little prick" (§15.12).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-428" data-era="war" data-year="2026" data-period="war September 2026" data-i="428">
+          </div><div class="tl-item era-now tl-context" id="tl-429" data-era="war" data-year="2026" data-period="war September 2026" data-i="429">
             <div class="tl-date">15 September 2026</div>
             <div class="tl-text">A Fox News host asks what in the stage remarks was objectionable</div>
             <div class="tl-note">On Fox News's panel programme The Five, host Jesse Watters questioned the stated ground for Macklemore's removal: "So what did he say that was bad?"; "He said 'Free Palestine?' Is that all?"; and "OK, well, all I heard was 'Free Palestine,'" adding, "I don't think that's hate speech." He nonetheless endorsed the outcome on proprietary grounds: "If Bob Kraft doesn't want you there ... you're gone! Who cares?" His co-host Greg Gutfeld called Macklemore "scum" for describing Israel's conduct as genocide. Recorded because a hostile witness on the programme that defended the removal could not identify anything in the remarks matching the description under which they were removed (§15.12).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-429" data-era="war" data-year="2026" data-period="war September 2026" data-i="429">
+          </div><div class="tl-item era-now tl-context" id="tl-430" data-era="war" data-year="2026" data-period="war September 2026" data-i="430">
             <div class="tl-date">15 September 2026</div>
             <div class="tl-text">Two members of Congress address the Loop Tour removal</div>
             <div class="tl-note">Representative Alexandria Ocasio-Cortez tells TMZ the matter is “not just about one music artist or two music artists” but about what Robert Kraft did “to line up all of the stadiums, to censor speech in that one specific way,” and that “we need to be very clear about how dangerous a precedent this is”; she notes the mechanism is not subject-specific (“It could be speaking out about AI”). Representative Rashida Tlaib, the only Palestinian-American member of Congress, says of the headline act’s refusal to back the removed performer that “it just shows who’s courageous and who’s not,” and that platforms are used for human rights “but it seems there’s always an exception when it comes to Palestinian lives.” The report declines to adopt Tlaib’s First Amendment characterisation, since the owner of a privately held stadium is not a state actor.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-430" data-era="war" data-year="2026" data-period="war September 2026" data-i="430">
+          </div><div class="tl-item era-now tl-context" id="tl-431" data-era="war" data-year="2026" data-period="war September 2026" data-i="431">
             <div class="tl-date">15 September 2026</div>
             <div class="tl-text">130 lawyers tell the British Prime Minister the settlement trade ban falls far short of the United Kingdom's legal obligations</div>
             <div class="tl-note">A six-page open letter from 130 lawyers and legal academics to Prime Minister Andy Burnham, a week after Foreign Secretary Ed Miliband announced an import ban on goods from the illegal settlements. Signatories include former Lord Justice of Appeal Sir Alan Moses, Michael Mansfield KC and UCL professor of international law Ralph Wilde. The letter measures the measures against the obligations identified in the ICJ Advisory Opinion of 19 July 2024 and against the United Kingdom's own Russia sanctions, which reached the whole Russian economy and are not confined to occupied Ukrainian territory, and calls that contrast an improperly narrow approach. It asks for extension beyond goods to insurance, accountancy services and digital infrastructure, public confirmation that no UK public body, pension scheme or sovereign fund holds settlement investments, and a comprehensive arms embargo. The arms embargo is asked for under Article 6(3) of the Arms Trade Treaty.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-431" data-era="war" data-year="2026" data-period="war September 2026" data-i="431">
+          </div><div class="tl-item era-now tl-context" id="tl-432" data-era="war" data-year="2026" data-period="war September 2026" data-i="432">
             <div class="tl-date">15 September 2026</div>
             <div class="tl-text">Every remaining support act withdraws from Ed Sheeran's Loop Tour</div>
             <div class="tl-note">Aaron Rowe, Beoga, Lukas Graham and Finneas announced withdrawals on the same day. Rowe and Lukas Graham had been booked to fill the slots the removal of Macklemore created. Finneas: "Artists must not be silenced when they speak up for the oppressed." Lukas Graham: "Money doesn't give you the right to own the conversation."</div>
-          </div><div class="tl-item era-now tl-context" id="tl-432" data-era="war" data-year="2026" data-period="war September 2026" data-i="432">
+          </div><div class="tl-item era-now tl-context" id="tl-433" data-era="war" data-year="2026" data-period="war September 2026" data-i="433">
             <div class="tl-date">15 September 2026</div>
             <div class="tl-text">Artists across the industry publicly back Macklemore after the Loop Tour removal</div>
             <div class="tl-note">Kneecap ("Free Palestine. They can never silence the truth"), Bob Vylan ("There is no thanks for a duty"), Garbage ("Those who exile, silence and censor others are never the good guys"), Kehlani, CMAT, Ms. Rachel, MUNA, Paloma Faith, Greta Thunberg, Zara Larsson and PinkPantheress. Kneecap and Bob Vylan were both subjects of the June 2025 Avon and Somerset Police investigation into their Glastonbury sets. (Irish News; Billboard; BuzzFeed UK.)</div>
-          </div><div class="tl-item era-now tl-context" id="tl-433" data-era="war" data-year="2026" data-period="war September 2026" data-i="433">
+          </div><div class="tl-item era-now tl-context" id="tl-434" data-era="war" data-year="2026" data-period="war September 2026" data-i="434">
             <div class="tl-date">15 September 2026</div>
             <div class="tl-text">Van Hollen leads 24 senators introducing Senate Resolution 852</div>
             <div class="tl-note">Requires a State Department report on the killing of nine Americans in the West Bank since 2022; a Data for Progress/IMEU poll finds 84% voter support including a Republican majority (§15.5).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-434" data-era="war" data-year="2026" data-period="war September 2026" data-i="434">
+          </div><div class="tl-item era-now tl-context" id="tl-435" data-era="war" data-year="2026" data-period="war September 2026" data-i="435">
             <div class="tl-date">15 September 2026</div>
             <div class="tl-text">Ireland's settlement-goods import ban comes into force</div>
             <div class="tl-note">The Israeli Settlements in the Occupied Palestinian Territory (Prohibition of Importation of Goods) Act 2026 commences, making the importation of goods originating in designated settlement postal codes an offence under section 14 of the Customs Act 2015. The first EU member state to convert the ICJ Advisory Opinion’s duty of non-assistance into a domestic criminal prohibition. Goods only; services excluded.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-435" data-era="war" data-year="2026" data-period="war September 2026" data-i="435">
+          </div><div class="tl-item era-now tl-context" id="tl-436" data-era="war" data-year="2026" data-period="war September 2026" data-i="436">
             <div class="tl-date">16 September 2026</div>
             <div class="tl-text">Paloma Faith says quitting the tour would be right, and calls the question nuanced</div>
             <div class="tl-note">Channel 4 News published an episode of its podcast The Fourcast titled "Paloma Faith: Ed Sheeran should QUIT TOUR over Palestine row". Asked whether Ed Sheeran should leave the remaining dates of the Loop Tour after Macklemore's removal, Paloma Faith said the question was "more nuanced than that" while stating that "ideologically it would be the right thing to do". She had already commented beneath Macklemore's own statement, calling him "a rare and important voice" and "a hero" (§15.12).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-436" data-era="war" data-year="2026" data-period="war September 2026" data-i="436">
+          </div><div class="tl-item era-now tl-context" id="tl-437" data-era="war" data-year="2026" data-period="war September 2026" data-i="437">
             <div class="tl-date">16 September 2026</div>
             <div class="tl-text">The petitioning organisation states on the BBC what it takes the words to mean</div>
             <div class="tl-note">Elan Carr, chief executive of the Israeli-American Council, which circulated the 6-8 September petition seeking Macklemore's removal from the Loop Tour, was interviewed on BBC Radio 4's Today programme. He called the stage remarks "outrageous", said the performer had taken a "captive audience of tens of thousands" and gone on to "slander the State of Israel and the Jewish people", and said "he put forth a blood libel against the state of Israel, and by connection, the Jewish people". Of the slogan itself: "Free Palestine absolutely is a call for the extermination of the State of Israel and the Jewish People." He added that the performer "has no right to hijack a stage at a concert", that political statements have "no place in a concert", which "is supposed to be inclusive", and that the removal was "entirely appropriate". Carr was United States Special Envoy to Monitor and Combat Anti-Semitism from 2019 to 2021 and told the Conference of Presidents of Major American Jewish Organizations in Jerusalem in February 2019: "I will work to eradicate the attempted distinction between anti-Zionism and anti-Semitism. There is no distinction." The stage remarks to which the characterisation was applied made the opposite distinction expressly: "Criticism of Israel, criticism of apartheid, being against genocide in no way is a criticism of you."</div>
-          </div><div class="tl-item era-now tl-context" id="tl-437" data-era="war" data-year="2026" data-period="war September 2026" data-i="437">
+          </div><div class="tl-item era-now tl-context" id="tl-438" data-era="war" data-year="2026" data-period="war September 2026" data-i="438">
             <div class="tl-date">16 September 2026</div>
             <div class="tl-text">Massive Attack answer the "professional platform" reasoning point by point</div>
             <div class="tl-note">Massive Attack posted a statement to Instagram responding to Ed Sheeran's statement of 15 September 2026: "Entertainment can never be bigger than resisting the apartheid &amp; genocide of fellow human beings"; "'Neutrality' in the face of the slaughter of more than 20,000 children can never be neutrality"; and "no artist should tolerate the censorship of another artist, however many millions of dollars are in play". They described an "arc of state, corporate and media silence that allowed a genocide to take place" as seeking to coerce high-profile artists and actors into that silence, and closed: "We stand in solidarity with all artists risking their careers in defence of the rights of the Palestinian people" (§15.12).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-438" data-era="war" data-year="2026" data-period="war September 2026" data-i="438">
+          </div><div class="tl-item era-now tl-context" id="tl-439" data-era="war" data-year="2026" data-period="war September 2026" data-i="439">
             <div class="tl-date">16 September 2026</div>
             <div class="tl-text">Garbage issue a second statement addressed to Ed Sheeran by name</div>
             <div class="tl-note">Having called the removal "madness. Sheer madness" on 15 September, Garbage posted again on 16 September 2026, calling the response "a major turning point" and writing that "the global consciousness has shifted" and that normalising or sanitising an apartheid state "will no longer be tolerated". Addressing the headline act directly: "Ed, there is only one victim here: the Palestinian people." The band commended Finneas, Lukas Graham and Aaron Rowe, and ticket-holders seeking refunds, as "choosing to stand with their conscience" (§15.12).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-439" data-era="war" data-year="2026" data-period="war September 2026" data-i="439">
+          </div><div class="tl-item era-now tl-context" id="tl-440" data-era="war" data-year="2026" data-period="war September 2026" data-i="440">
             <div class="tl-date">16 September 2026</div>
             <div class="tl-text">Two former support acts state a position without withdrawing, because their dates had ended</div>
             <div class="tl-note">Myles Smith, BRIT Rising Star 2025, answered calls to leave a tour he had already finished: "For everyone asking me to drop out of Ed's tour, let's get something straight: I'm not on that tour anymore." He declined to turn on Sheeran, whom he called a friend who had "put more time, care and money into making the world better than most people will ever know", and added: "My solidarity will never be selective." The Irish band BIIRD, whose final tour date was the MetLife Stadium show at which the remarks were made, posted: "We stand unequivocally behind every word he said," placing their support with the people of Palestine, with the artists who stepped away, and with "anybody that speaks up against Zionist lobbying groups". The Irish group Amble, who played Phoenix and Nashville in June, said they could not withdraw from a tour they were no longer on. None of the three withdrew, and none is counted among the four withdrawals of 15 September (§15.12).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-440" data-era="war" data-year="2026" data-period="war September 2026" data-i="440">
+          </div><div class="tl-item era-now tl-context" id="tl-441" data-era="war" data-year="2026" data-period="war September 2026" data-i="441">
             <div class="tl-date">16 September 2026</div>
             <div class="tl-text">Reported audience figures across the removal week, with their limits</div>
             <div class="tl-note">Newsweek, drawing on Social Blade, reported that Ed Sheeran's Instagram following fell by 43,648 on 14 September, by 149,635 on 15 September and by a further 70,111 by the morning of 16 September, a total of 263,394 across roughly two and a half days, against a fourteen-day net figure of 219,000. Macklemore gained 750,098 followers in the twenty-four hours after announcing the removal, passing 7.9 million; Sheeran's count fell to 47.3 million; Aaron Rowe grew his following by 73 per cent to more than 132,000; and the five acts together gained approximately 1.6 million, more than seven times the reported loss. Limits: these are net third-party estimates rather than an audited platform record, the 16 September figure was incomplete when reported, and at least one outlet noted that no independent public record confirms the precise change (§15.12).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-441" data-era="war" data-year="2026" data-period="war September 2026" data-i="441">
+          </div><div class="tl-item era-now tl-context" id="tl-442" data-era="war" data-year="2026" data-period="war September 2026" data-i="442">
             <div class="tl-date">16 September 2026</div>
             <div class="tl-text">Tommy Robinson posts in support of Ed Sheeran</div>
             <div class="tl-note">The British far-right activist Tommy Robinson (Stephen Yaxley-Lennon) posted on X in support of Ed Sheeran over Macklemore's removal, tagging him directly, adding an expletive remark against Palestinians and dismissing critics as "middle class brats who live in suburbia". Carried by a single outlet quoting it directly and recorded as reported there rather than as independently corroborated; no response from Sheeran or his representatives is documented (§15.12).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-442" data-era="war" data-year="2026" data-period="war September 2026" data-i="442">
+          </div><div class="tl-item era-now tl-context" id="tl-443" data-era="war" data-year="2026" data-period="war September 2026" data-i="443">
             <div class="tl-date">16 September 2026</div>
             <div class="tl-text">Lewis Hamilton and the scale of the endorsement</div>
             <div class="tl-note">Forbes reports that Macklemore’s statement of 14 September has passed 7.2 million likes, and that the seven-time Formula One world champion Sir Lewis Hamilton commented on it: “Thank you for using your voice, standing with you.” Kehlani’s comment alone draws close to 400,000 likes. Forbes names Florence Pugh, Penelope Cruz, Rachel Zegler, Cara Delevingne, Amanda Seyfried, Chase Infiniti, Bella Hadid and Hozier as endorsing the post without commenting. A like is not a position and is not recorded as one.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-443" data-era="war" data-year="2026" data-period="war September 2026" data-i="443">
+          </div><div class="tl-item era-now tl-context" id="tl-444" data-era="war" data-year="2026" data-period="war September 2026" data-i="444">
             <div class="tl-date">16 September 2026</div>
             <div class="tl-text">A governing-party legislator states that international law does not apply to Israel</div>
             <div class="tl-note">Likud MK Hanoch Milwidsky, speaking on the mission and religious identity of the Jewish people and reported by Israel's Channel 13: “We are not like everyone else, and therefore all the laws that apply to everyone cannot apply to us,” adding that “the considerations of all kinds of statesmen from around the world should not be relevant to us.” The same legislator told the Knesset on 29 July 2024, of a detainee raped at Sde Teiman, “if he is a Nukhba, everything is legitimate to do.” Article 27 of the Vienna Convention forecloses even the stronger claim that internal law excuses non-performance of a treaty.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-444" data-era="war" data-year="2026" data-period="war September 2026" data-i="444">
+          </div><div class="tl-item era-now tl-context" id="tl-445" data-era="war" data-year="2026" data-period="war September 2026" data-i="445">
             <div class="tl-date">16 September 2026</div>
             <div class="tl-text">A $2.8 billion package of 40,000 heavy bombs is held in Congress</div>
             <div class="tl-note">The ranking Democrat on the House Foreign Affairs Committee, Gregory Meeks, holds the proposed sale of 20,000 MK-84 and 20,000 BLU-117 bombs; Senator Jeanne Shaheen adds a second hold on 19 September.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-445" data-era="war" data-year="2026" data-period="war September 2026" data-i="445">
+          </div><div class="tl-item era-now tl-context" id="tl-446" data-era="war" data-year="2026" data-period="war September 2026" data-i="446">
             <div class="tl-date">16 September 2026</div>
             <div class="tl-text">The "double lock" revokes no licence</div>
             <div class="tl-note">Answering Iqbal Mohamed MP, the Department for Business and Trade confirms that no arms export licence for Israel has been revoked or suspended since the Foreign Secretary's 8 September statement, "largely because" the relevant licences were already suspended in 2024. F-35 and trainer-aircraft components remain licensed.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-446" data-era="war" data-year="2026" data-period="war September 2026" data-i="446">
+          </div><div class="tl-item era-now tl-context" id="tl-447" data-era="war" data-year="2026" data-period="war September 2026" data-i="447">
             <div class="tl-date">17 September 2026</div>
             <div class="tl-text">Four NFL stadium owners named in the Loop Tour removal</div>
             <div class="tl-note">The Wall Street Journal reported that representatives of Robert Kraft (New England Patriots), David Tepper (Carolina Panthers), Arthur Blank (Atlanta Falcons) and Jeffrey Lurie (Philadelphia Eagles) contacted Messina Touring Group after the MetLife Stadium show of 4 September 2026, and that the owners were told the issue of Palestine would not be raised again from the stage. Macklemore raised it again on 5 September. Three of the owners threatened to cancel their dates. Kraft and Ed Sheeran then spoke for forty minutes, Kraft expressing sympathy for Palestinians while describing the remarks as hate speech. Macklemore had been booked for ten dates and was removed from the remaining eight. The reporting corroborates the collective element of Macklemore's own account; it does not identify who gave the assurance or with what authority.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-447" data-era="war" data-year="2026" data-period="war September 2026" data-i="447">
+          </div><div class="tl-item era-now tl-context" id="tl-448" data-era="war" data-year="2026" data-period="war September 2026" data-i="448">
             <div class="tl-date">17 September 2026</div>
             <div class="tl-text">A Palestinian flag is raised from a stage in Orlando without consequence</div>
             <div class="tl-note">Gorillaz open their North American tour at the Kia Center in Orlando. Damon Albarn takes a Palestinian flag from the audience, holds it above his head and tells the crowd: "Don't forget this. Ever. Stand your position. Don't ever be neutral." Thirteen days after the MetLife Stadium remarks that led to Macklemore's removal, and in the same country, no venue cancels and no act is dropped. The Orlando arena is owned by the City of Orlando, not by a private proprietor.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-448" data-era="war" data-year="2026" data-period="war September 2026" data-i="448">
+          </div><div class="tl-item era-now tl-context" id="tl-449" data-era="war" data-year="2026" data-period="war September 2026" data-i="449">
             <div class="tl-date">18 September 2026</div>
             <div class="tl-text">The Intercept publishes the Kraft Family Foundation filings</div>
             <div class="tl-note">Jonah Valdez, analysing Kraft Family Foundation tax filings back to 2006 and Kraft Group FEC disclosures, recorded $196,000 to Friends of the IDF across seven gifts each earmarked "Promote education for young Jewish soldiers", $123,000 between Brothers for Life and Friends of Israel Disabled Veterans, $150,000 to MEMRI, $63,500 to CAMERA and $50,000 to the Investigative Project on Terrorism. The removal statement had offered the donor's philanthropy, including resources "directed to Palestine", as part of its ground. No donation in the filings names a Palestinian recipient. The giving is lawful and publicly filed; it is recorded because the statement itself made it checkable.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-449" data-era="war" data-year="2026" data-period="war September 2026" data-i="449">
+          </div><div class="tl-item era-now tl-context" id="tl-450" data-era="war" data-year="2026" data-period="war September 2026" data-i="450">
             <div class="tl-date">16-18 September 2026</div>
             <div class="tl-text">The donation and the matches</div>
             <div class="tl-note">Macklemore gave $1 million, the whole of his net Loop Tour earnings, to the Palestine Children's Relief Fund, HEAL Palestine, the Gaza Soup Kitchen, Medical Aid for Palestinians, Anera and UNRWA, citing "everything that has happened over the last 48 hours". Robert Kraft matched it with $2 million, stating that Ed Sheeran had asked him for the match and that Sheeran planned to approach other venue owners to "build bridges". Rachel Accurso (Ms. Rachel) matched $1 million to the Palestine Children's Relief Fund on 18 September, writing: "I will match Macklemore's donation and I invite every wealthy white celebrity to match it and speak out against the genocide in Gaza." Mara Kronenfeld of UNRWA USA recorded more than $509,000 already directed to the agency by "Hind's Hall" and its sequel.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-450" data-era="war" data-year="2026" data-period="war September 2026" data-i="450">
+          </div><div class="tl-item era-now tl-record" id="tl-451" data-era="war" data-year="2026" data-period="war September 2026" data-i="451">
+            <div class="tl-date">19 Sep 2026</div>
+            <div class="tl-text">Israeli fire kills six Palestinians across Gaza, including a ten-year-old girl and Basir al-Bursh, son of the Gaza Health Ministry's director-general (§6.7)</div>
+            
+          </div><div class="tl-item era-now tl-context" id="tl-452" data-era="war" data-year="2026" data-period="war September 2026" data-i="452">
             <div class="tl-date">19 September 2026</div>
             <div class="tl-text">Six Palestinians killed in Gaza in one day, among them a ten-year-old girl and the health ministry director-general's son</div>
             <div class="tl-note">Israeli fire killed six across the Strip on 19 September 2026, eleven months into the ceasefire: Basir al-Bursh, eldest son of Gaza Ministry of Health director-general Dr Munir al-Bursh, struck by a drone missile as he stepped out of a tent in az-Zahra west of Jabalia and pronounced dead on arrival; a ten-year-old girl who died at al-Aqsa Martyrs Hospital of wounds from Israeli gunfire north of Nuseirat; one killed and at least four wounded, two of them children, by a drone strike on a vehicle in the Sheikh Radwan market; one killed in Shujayea. The Israeli military said it had struck 'several militants' including Basir al-Bursh, without giving further information. Ministry of Health figures that day: 1,386 killed and 4,784 wounded since the ceasefire of 10 October 2025.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-451" data-era="war" data-year="2026" data-period="war September 2026" data-i="451">
+          </div><div class="tl-item era-now tl-context" id="tl-453" data-era="war" data-year="2026" data-period="war September 2026" data-i="453">
             <div class="tl-date">19 September 2026</div>
             <div class="tl-text">Ed Sheeran breaks his silence in Philadelphia, then apologises for it</div>
             <div class="tl-note">Opening the resumed Loop Tour at Lincoln Financial Field with no support act, Sheeran called the situation in Gaza "catastrophic and unjustifiable and disproportionate", said "the systemic injustice we're seeing unfold in the West Bank cannot be overlooked", and said venue pre-approval of performer content "should never happen in the free world". He named Israel in the sentence about 7 October and named no actor in the sentence about Gaza, and cited ticket sales as his reason for continuing. In a second, unscripted address at the end of the same show he called it "the best show of my life", said friends and family had "backed away", made no reference to Gaza, the West Bank or Palestinians, and apologised "for the first bit of the show where it wasn't about music and I had to talk". Recorded at §15.12D.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-452" data-era="war" data-year="2026" data-period="war September 2026" data-i="452">
+          </div><div class="tl-item era-now tl-context" id="tl-454" data-era="war" data-year="2026" data-period="war September 2026" data-i="454">
             <div class="tl-date">21 September 2026</div>
             <div class="tl-text">The United Kingdom agrees to refuel Saudi aircraft, entering the Yemen theatre by way of the Iran strikes</div>
             <div class="tl-note">Prime Minister Andy Burnham confirmed on the flight to the UN General Assembly that he had agreed a Saudi request for defensive air-to-air refuelling, on the advice of Defence Secretary Wes Streeting and Foreign Secretary Ed Miliband: one RAF Voyager tanker refuelling Saudi aircraft on defensive sorties, described as time limited, alongside the Sky Sabre air-defence system already in the kingdom. The sequence runs from the joint US-Israeli strikes on Iran of 28 February 2026, which closed the Strait of Hormuz within forty-eight hours, through the Houthi naval blockade of Saudi Arabia declared on 20 July 2026 and the September advance that took Mokha and Perim Island inside the Bab el-Mandeb strait, to the attacks of 8 September 2026 on Saudi installations at Jizan, Najran and Abha and the drone launched towards Mecca on 15 September. Jeremy Corbyn called the decision terrible and shameful and said it deepened British complicity in Saudi war crimes.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-453" data-era="war" data-year="2026" data-period="war September 2026" data-i="453">
+          </div><div class="tl-item era-now tl-context" id="tl-455" data-era="war" data-year="2026" data-period="war September 2026" data-i="455">
             <div class="tl-date">21 September 2026</div>
             <div class="tl-text">Israel's official map briefly shows northern Gaza unblurred</div>
             <div class="tl-note">govmap.gov.il exposes 2025 imagery of at least 11 military sites inside the buffer zone and the destruction of Beit Hanoun before partially re-blurring it.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-454" data-era="war" data-year="2026" data-period="war September 2026" data-i="454">
+          </div><div class="tl-item era-now tl-context" id="tl-456" data-era="war" data-year="2026" data-period="war September 2026" data-i="456">
             <div class="tl-date">21 September 2026</div>
             <div class="tl-text">Israel FA attacks Ireland manager for saying 'we are playing against genocide'</div>
             <div class="tl-note">Hallgrímsson's remark at the squad announcement and the Israel FA's 'stupidity, ignorance and hypocrisy' post (§15.12E).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-455" data-era="war" data-year="2026" data-period="war September 2026" data-i="455">
+          </div><div class="tl-item era-now tl-context" id="tl-457" data-era="war" data-year="2026" data-period="war September 2026" data-i="457">
             <div class="tl-date">21 September 2026</div>
             <div class="tl-text">New York's mayor says the ICC warrant should be honoured, and that the city cannot enforce it</div>
             <div class="tl-note">Interviewed by Christiane Amanpour on CNN on the eve of the General Assembly, Zohran Mamdani described Netanyahu as “a war criminal and an architect of a horrific genocide of the Palestinian people” and said the ICC warrant “is something that should be honored”, while stating that a review of every avenue under applicable law had found New York City has no independent authority to enforce it. The legal conclusion moved; the characterisation did not. Recorded at §15.5.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-456" data-era="war" data-year="2026" data-period="war September 2026" data-i="456">
+          </div><div class="tl-item era-now tl-context" id="tl-458" data-era="war" data-year="2026" data-period="war September 2026" data-i="458">
             <div class="tl-date">21 September 2026</div>
             <div class="tl-text">A Green MP sets the test the Philadelphia addresses failed</div>
             <div class="tl-note">Hannah Spencer, Green MP for Gorton and Denton since the by-election of 26 February 2026, told the Manchester Evening News: “Ed has finally learned this week that you can't take both sides in a genocide. And if you can't even say the word genocide, you can't claim to care about Palestinian people.” Recorded at §15.12D.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-457" data-era="war" data-year="2026" data-period="war September 2026" data-i="457">
+          </div><div class="tl-item era-now tl-context" id="tl-459" data-era="war" data-year="2026" data-period="war September 2026" data-i="459">
             <div class="tl-date">21 September 2026</div>
             <div class="tl-text">Javier Bardem shares the petition to remove P!nk as a UNICEF Goodwill Ambassador</div>
             <div class="tl-note">The petition, arguing that P!nk's 6 September characterisation of Macklemore's remarks as “anti-Israel propaganda” is incompatible with the humanitarian neutrality required of the role, passed 150,000 signatures after Bardem shared it, standing at 161,120. P!nk remains in post. The symmetrical case to the removal recorded at §15.12: one campaign against a paid touring slot succeeded in ten days, the other has not succeeded. Recorded at §15.12D.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-458" data-era="war" data-year="2026" data-period="war September 2026" data-i="458">
+          </div><div class="tl-item era-now tl-context" id="tl-460" data-era="war" data-year="2026" data-period="war September 2026" data-i="460">
             <div class="tl-date">22 September 2026</div>
             <div class="tl-text">Ireland’s foreign minister: "an attempt to erase a population"</div>
             <div class="tl-note">Helen McEntee tells RTE in New York that Israel is violating international law and that "we are seeing an attempt to erase a population", says the European Union’s credibility "is gone" on the issue, and calls for an EU-wide prohibition on trade in Israeli goods and services.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-459" data-era="war" data-year="2026" data-period="war September 2026" data-i="459">
+          </div><div class="tl-item era-now tl-context" id="tl-461" data-era="war" data-year="2026" data-period="war September 2026" data-i="461">
             <div class="tl-date">22 September 2026</div>
             <div class="tl-text">The General Assembly's first day: Macron, King Abdullah, Burnham</div>
             <div class="tl-note">Macron calls the declared peace in Gaza "a spectacle that shames us all"; King Abdullah II says the world chose to "manage the conflict, not confront it"; Andy Burnham states that the occupation is unlawful and defends the settlement ban beside President Trump. Israel's Prime Minister's office calls Macron's remarks a "grotesque absurdity" the next day.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-460" data-era="war" data-year="2026" data-period="war September 2026" data-i="460">
+          </div><div class="tl-item era-now tl-context" id="tl-462" data-era="war" data-year="2026" data-period="war September 2026" data-i="462">
             <div class="tl-date">22 September 2026</div>
             <div class="tl-text">The Nation sets out a federal statutory route to prosecute Netanyahu in the US</div>
             <div class="tl-note">Jake Romm argues the War Crimes Act and the Genocide Statute give US courts jurisdiction over Netanyahu on US soil, or over crimes against US nationals Ayşenur Ezgi Eygi and Mohammed Ibrahim, distinct from the ICC warrant (§15.5).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-461" data-era="war" data-year="2026" data-period="war September 2026" data-i="461">
+          </div><div class="tl-item era-now tl-context" id="tl-463" data-era="war" data-year="2026" data-period="war September 2026" data-i="463">
             <div class="tl-date">22 September 2026</div>
             <div class="tl-text">Guterres warns E1 would be a 'deathblow' and West Bank conduct raises the 'spectre of ethnic cleansing'</div>
             <div class="tl-note">Final General Assembly address as Secretary-General (§9.5).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-462" data-era="war" data-year="2026" data-period="war September 2026" data-i="462">
+          </div><div class="tl-item era-now tl-context" id="tl-464" data-era="war" data-year="2026" data-period="war September 2026" data-i="464">
             <div class="tl-date">23 September 2026</div>
             <div class="tl-text">Israel's election committee disqualifies every Arab list</div>
             <div class="tl-note">The United Arab List and the Joint List, with Ofer Cassif and Sami Abu Shehadeh, barred from the 27 October election against the Attorney General's advice on all but Abu Shehadeh; the Supreme Court to decide (§4.5).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-463" data-era="war" data-year="2026" data-period="war September 2026" data-i="463">
+          </div><div class="tl-item era-now tl-context" id="tl-465" data-era="war" data-year="2026" data-period="war September 2026" data-i="465">
             <div class="tl-date">24 September 2026</div>
             <div class="tl-text">Thirteen UK universities discussed campus protest with BAE Systems</div>
             <div class="tl-note">Liberty Investigates and Al Jazeera publish emails showing a Sheffield investigator spoke to BAE before disciplining four students; the same night Channel 4 Dispatches discloses the Foreign Office assessments behind the licensing decisions of 2023-24.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-464" data-era="war" data-year="2026" data-period="war September 2026" data-i="464">
+          </div><div class="tl-item era-now tl-context" id="tl-466" data-era="war" data-year="2026" data-period="war September 2026" data-i="466">
             <div class="tl-date">24 September 2026</div>
             <div class="tl-text">Netanyahu tells the UN settler violence is 'a handful of juvenile delinquents'</div>
             <div class="tl-note">After a walkout, he calls the genocide allegation 'the biggest lie of the century' and puts settler-violence casualties at 'maybe two or three' a year; UN figures cited in coverage record 81 Palestinians killed in the West Bank in 2026 by September.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-465" data-era="war" data-year="2026" data-period="war September 2026" data-i="465">
+          </div><div class="tl-item era-now tl-context" id="tl-467" data-era="war" data-year="2026" data-period="war September 2026" data-i="467">
             <div class="tl-date">24 September 2026</div>
             <div class="tl-text">Ed Miliband announces an £88 million humanitarian package at the UN</div>
             <div class="tl-note">Healthcare, water, sanitation and protection in Gaza and the West Bank, including support previously announced through UNRWA; not an UNRWA grant (Rebuttal 24).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-466" data-era="war" data-year="2026" data-period="war September 2026" data-i="466">
+          </div><div class="tl-item era-now tl-context" id="tl-468" data-era="war" data-year="2026" data-period="war September 2026" data-i="468">
             <div class="tl-date">24 September 2026</div>
             <div class="tl-text">The same committee declines to disqualify Otzma Yehudit</div>
             <div class="tl-note">Its evidence was "very troubling and very close to the prohibited zone", in the Attorney General's representative's words; Religious Zionism-Zehut also stays on the ballot (§4.5).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-467" data-era="war" data-year="2026" data-period="war September 2026" data-i="467">
+          </div><div class="tl-item era-now tl-context" id="tl-469" data-era="war" data-year="2026" data-period="war September 2026" data-i="469">
             <div class="tl-date">24 September 2026</div>
             <div class="tl-text">France, Italy, Greece and Canada permit Netanyahu's overflight despite the ICC warrant</div>
             <div class="tl-note">France states the Rome Statute imposes no overflight obligation, a reading UN Special Rapporteur Ben Saul disputes (§15.5).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-468" data-era="war" data-year="2026" data-period="war September 2026" data-i="468">
+          </div><div class="tl-item era-now tl-context" id="tl-470" data-era="war" data-year="2026" data-period="war September 2026" data-i="470">
             <div class="tl-date">25 September 2026</div>
             <div class="tl-text">The New York Times confirms the UAE warning before 7 October</div>
             <div class="tl-note">Two sources confirm that Mohammed bin Zayed warned Netanyahu of a 'major attack' by Hamas shortly before 7 October 2023.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-469" data-era="war" data-year="2026" data-period="war September 2026" data-i="469">
+          </div><div class="tl-item era-now tl-context" id="tl-471" data-era="war" data-year="2026" data-period="war September 2026" data-i="471">
             <div class="tl-date">25 September 2026</div>
             <div class="tl-text">The Atlantic reports Egypt's pre-7 October warning in person</div>
             <div class="tl-note">Officials from seven countries attest to Abbas Kamel's visit of 26 September 2023 and to Egyptian warnings continuing to 5 October (§18.7).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-470" data-era="war" data-year="2026" data-period="war September 2026" data-i="470">
+          </div><div class="tl-item era-now tl-record" id="tl-472" data-era="war" data-year="2026" data-period="war September 2026" data-i="472">
+            <div class="tl-date">26 Sep 2026</div>
+            <div class="tl-text">Mohammad Shakhriti, 8, killed by a bullet that entered his family's tent in Rafah (Human Rights Watch; §6.14B)</div>
+            
+          </div><div class="tl-item era-now tl-context" id="tl-473" data-era="war" data-year="2026" data-period="war September 2026" data-i="473">
             <div class="tl-date">27 September 2026</div>
             <div class="tl-text">Netanyahu makes an undisclosed visit to the UAE</div>
             <div class="tl-note">Reported to have asked bin Zayed to deny the earlier account of a pre-7 October warning call, a month before Israel's 27 October election (§18.7).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-471" data-era="war" data-year="2026" data-period="war September 2026" data-i="471">
+          </div><div class="tl-item era-now tl-context" id="tl-474" data-era="war" data-year="2026" data-period="war September 2026" data-i="474">
             <div class="tl-date">27-28 September 2026</div>
             <div class="tl-text">UN Commission of Inquiry reports war crimes finding to the 81st General Assembly</div>
             <div class="tl-note">Finds Israeli authorities responsible for extermination, murder, starvation as a method of war and forcible transfer; four of five Genocide Convention acts established (§10.7A).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-472" data-era="war" data-year="2026" data-period="war September 2026" data-i="472">
+          </div><div class="tl-item era-now tl-context" id="tl-475" data-era="war" data-year="2026" data-period="war September 2026" data-i="475">
             <div class="tl-date">27-28 September 2026</div>
             <div class="tl-text">Labour conference: 161 of ~230 Palestine Action arrests are of sign-holders</div>
             <div class="tl-note">Arrested for holding 'I oppose genocide - I support Palestine Action' signs; Ed Miliband says he is 'happy to have a chat' (§13.9A).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-473" data-era="war" data-year="2026" data-period="war September 2026" data-i="473">
+          </div><div class="tl-item era-now tl-context" id="tl-476" data-era="war" data-year="2026" data-period="war September 2026" data-i="476">
             <div class="tl-date">27 September 2026</div>
             <div class="tl-text">Ireland beat Israel 3-0 in Debrecen; racism allegation goes uninvestigated</div>
             <div class="tl-note">Officials did not hear the alleged abuse, so UEFA states it cannot open a formal investigation on the present protocol; the FAI is reviewing footage (§15.12E).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-474" data-era="war" data-year="2026" data-period="war September 2026" data-i="474">
+          </div><div class="tl-item era-now tl-context" id="tl-477" data-era="war" data-year="2026" data-period="war September 2026" data-i="477">
             <div class="tl-date">27 September 2026</div>
             <div class="tl-text">Smotrich calls for war in the West Bank to 'do what we did in Gaza'</div>
             <div class="tl-note">Ynet interview; also annexation to the Yellow Line and the Litani; Palestinian Foreign Ministry condemns (§6.2).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-475" data-era="war" data-year="2026" data-period="war September 2026" data-i="475">
+          </div><div class="tl-item era-now tl-context" id="tl-478" data-era="war" data-year="2026" data-period="war September 2026" data-i="478">
             <div class="tl-date">27 September 2026</div>
             <div class="tl-text">Israel closes the West Bank for Sukkot</div>
             <div class="tl-note">Comprehensive closure of crossings to about 3-4 October; Katz claims credit (§9.5).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-476" data-era="war" data-year="2026" data-period="war September 2026" data-i="476">
+          </div><div class="tl-item era-now tl-context" id="tl-479" data-era="war" data-year="2026" data-period="war September 2026" data-i="479">
             <div class="tl-date">27 September 2026</div>
             <div class="tl-text">Five men arrested near RAF Fairford; no explosive devices found</div>
             <div class="tl-note">British nationals aged 23-25 bailed on 28 September; Burnham later cites a 'strong indication' of Iranian involvement (§19.6).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-477" data-era="war" data-year="2026" data-period="war September 2026" data-i="477">
+          </div><div class="tl-item era-now tl-record" id="tl-480" data-era="war" data-year="2026" data-period="war September 2026" data-i="480">
+            <div class="tl-date">28 Sep 2026</div>
+            <div class="tl-text">UN Security Council briefed: more than 1,600 settler attacks in 2026 and more than 4,300 Palestinians displaced; bids invited for 1,234 homes in E1 (§9.5)</div>
+            
+          </div><div class="tl-item era-now tl-context" id="tl-481" data-era="war" data-year="2026" data-period="war September 2026" data-i="481">
             <div class="tl-date">28 September 2026</div>
             <div class="tl-text">Ed Miliband tells Labour conference Gaza is 'a stain on the conscience of the world'</div>
             <div class="tl-note">Andy Burnham reported as saying he has 'reset our approach'; no new licensing or embargo measure accompanied the statement (§13.3A).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-478" data-era="war" data-year="2026" data-period="war September 2026" data-i="478">
+          </div><div class="tl-item era-now tl-context" id="tl-482" data-era="war" data-year="2026" data-period="war September 2026" data-i="482">
             <div class="tl-date">28 September 2026</div>
             <div class="tl-text">Jewish Leadership Council statement on the Afghan/Palestinian resettlement scheme draws Islamophobia criticism</div>
             <div class="tl-note">Criticised by Baroness Meral Hussein-Ece, CAGE International, Saeed Taji Farouky and Barry Malone (Part XIII).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-479" data-era="war" data-year="2026" data-period="war September 2026" data-i="479">
+          </div><div class="tl-item era-now tl-context" id="tl-483" data-era="war" data-year="2026" data-period="war September 2026" data-i="483">
             <div class="tl-date">28 September 2026</div>
             <div class="tl-text">Security Council briefing on 2334: over 1,600 settler attacks in 2026, E1 tender for 1,234 homes</div>
             <div class="tl-note">Bids due 19 October 2026; UNRWA counts 1,394 killed in Gaza since the ceasefire (§9.5).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-480" data-era="war" data-year="2026" data-period="war September 2026" data-i="480">
+          </div><div class="tl-item era-now tl-context" id="tl-484" data-era="war" data-year="2026" data-period="war September 2026" data-i="484">
             <div class="tl-date">September 2026</div>
             <div class="tl-text">Old City shops ordered closed and residents confined to homes for Sukkot prayer</div>
             <div class="tl-note">Al-Qattanin market traders and ~200 residents affected; verbal order only; ACRI legal challenge (§3.5C).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-481" data-era="war" data-year="2026" data-period="war September 2026" data-i="481">
+          </div><div class="tl-item era-now tl-context" id="tl-485" data-era="war" data-year="2026" data-period="war September 2026" data-i="485">
             <div class="tl-date">29 September 2026</div>
             <div class="tl-text">Bono compares Ben-Gvir's rhetoric on Gaza to Himmler's</div>
             <div class="tl-note">Rolling Stone interview reported by Haaretz; Ben-Gvir replies with an AI video titled 'Gaza to Ireland' (§15.12E).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-482" data-era="war" data-year="2026" data-period="war September 2026" data-i="482">
+          </div><div class="tl-item era-now tl-context" id="tl-486" data-era="war" data-year="2026" data-period="war September 2026" data-i="486">
             <div class="tl-date">29 September 2026</div>
             <div class="tl-text">UN settlements database update names 214 companies, including firms with UK public contracts</div>
             <div class="tl-note">Egis, Motorola Solutions, Heidelberg Materials and CAF are named; Scottish Government guidance says such firms can be excluded from tenders (§15.3B).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-483" data-era="war" data-year="2026" data-period="war September 2026" data-i="483">
+          </div><div class="tl-item era-now tl-context" id="tl-487" data-era="war" data-year="2026" data-period="war September 2026" data-i="487">
             <div class="tl-date">September 2026</div>
             <div class="tl-text">B'Tselem publishes 'The Elimination Project' on the West Bank</div>
             <div class="tl-note">Five mechanisms of the elimination of Palestinian collective life (§9.5).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-484" data-era="war" data-year="2026" data-period="war September 2026" data-i="484">
+          </div><div class="tl-item era-now tl-context" id="tl-488" data-era="war" data-year="2026" data-period="war September 2026" data-i="488">
             <div class="tl-date">29 September 2026</div>
             <div class="tl-text">Netanyahu warns of attack 'ahead of the elections'; Lapid says his briefing contained nothing like it</div>
             <div class="tl-note">General pre-election warning issued the day before the Flydubai incident (§19.6).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-485" data-era="war" data-year="2026" data-period="war September 2026" data-i="485">
+          </div><div class="tl-item era-now tl-record" id="tl-489" data-era="war" data-year="2026" data-period="war September 2026" data-i="489">
+            <div class="tl-date">30 Sep 2026</div>
+            <div class="tl-text">Gaza death toll reaches 74,032 killed, 175,142 injured (Gaza MoH via Al Jazeera)</div>
+            
+          </div><div class="tl-item era-now tl-context" id="tl-490" data-era="war" data-year="2026" data-period="war September 2026" data-i="490">
             <div class="tl-date">30 September 2026</div>
             <div class="tl-text">Flydubai FZ1073 attacked in flight; Omani first officer arrested in Tabuk</div>
             <div class="tl-note">Katz calls it a jihadist attack before any investigation reports; motive unestablished (§19.6).</div>
-          </div><h3 class="tl-period" data-period="war October 2026">October 2026</h3><div class="tl-item era-now tl-context" id="tl-486" data-era="war" data-year="2026" data-period="war October 2026" data-i="486">
+          </div><h3 class="tl-period" data-period="war October 2026">October 2026</h3><div class="tl-item era-now tl-context" id="tl-491" data-era="war" data-year="2026" data-period="war October 2026" data-i="491">
             <div class="tl-date">1 October 2026</div>
             <div class="tl-text">Netanyahu claims on Fox News that Israel gave Britain intelligence of an Iranian-sponsored attack</div>
             <div class="tl-note">Made without evidence; a sixth arrest, of a dual Iranian-British national, follows (§19.6).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-487" data-era="war" data-year="2026" data-period="war October 2026" data-i="487">
+          </div><div class="tl-item era-now tl-context" id="tl-492" data-era="war" data-year="2026" data-period="war October 2026" data-i="492">
             <div class="tl-date">1 October 2026</div>
             <div class="tl-text">Israeli military publishes 'Press Files' naming 170 Gaza journalists it says served armed groups</div>
             <div class="tl-note">CPJ and critics dispute the evidence; claims not independently verified (Part VI).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-488" data-era="war" data-year="2026" data-period="war October 2026" data-i="488">
+          </div><div class="tl-item era-now tl-context" id="tl-493" data-era="war" data-year="2026" data-period="war October 2026" data-i="493">
             <div class="tl-date">2 October 2026</div>
             <div class="tl-text">Israel's Supreme Court overturns the Elections Committee's disqualification of Ra'am and the Joint List (unanimously) and of Ofer Cassif (7-2); Sami Abu Shehadeh withdraws</div>
             <div class="tl-note">Nine-justice panel; the lists may stand on 27 October (§4.5).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-489" data-era="war" data-year="2026" data-period="war October 2026" data-i="489">
+          </div><div class="tl-item era-now tl-context" id="tl-494" data-era="war" data-year="2026" data-period="war October 2026" data-i="494">
             <div class="tl-date">2 October 2026</div>
             <div class="tl-text">Royal College of Nursing ends its partnership with Teva UK over links to the Israeli military</div>
             <div class="tl-note">Letter of 23 September to Nurses for Palestine (§15.7).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-490" data-era="war" data-year="2026" data-period="war October 2026" data-i="490">
+          </div><div class="tl-item era-now tl-context" id="tl-495" data-era="war" data-year="2026" data-period="war October 2026" data-i="495">
             <div class="tl-date">2-3 October 2026</div>
             <div class="tl-text">Olive harvest opens at Beita: soldiers remove farmers, settlers beat harvesters</div>
             <div class="tl-note">Red Crescent: at least 12 hospitalised after settler beatings; six journalists briefly detained (§9.5).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-491" data-era="war" data-year="2026" data-period="war October 2026" data-i="491">
+          </div><div class="tl-item era-now tl-context" id="tl-496" data-era="war" data-year="2026" data-period="war October 2026" data-i="496">
             <div class="tl-date">3 October 2026</div>
             <div class="tl-text">Israel strikes Hamas official Ali al-Amoudi in a Gaza City apartment building</div>
             <div class="tl-note">Palestinian media report five killed, four of them women; toll since the ceasefire reaches 1,446 (§6.3).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-492" data-era="war" data-year="2026" data-period="war October 2026" data-i="492">
+          </div><div class="tl-item era-now tl-context" id="tl-497" data-era="war" data-year="2026" data-period="war October 2026" data-i="497">
             <div class="tl-date">3 October 2026</div>
             <div class="tl-text">Telegraph reports Polanski saying Israel has 'definitely' used false flags</div>
             <div class="tl-note">Remarks from an earlier podcast, with his caveat that accusations need evidence (§19.6).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-493" data-era="war" data-year="2026" data-period="war October 2026" data-i="493">
+          </div><div class="tl-item era-now tl-context" id="tl-498" data-era="war" data-year="2026" data-period="war October 2026" data-i="498">
             <div class="tl-date">4 October 2026</div>
             <div class="tl-text">Green Party of England and Wales adopts 'Zionism is racism' motion</div>
             <div class="tl-note">1,022 votes to 813; Polanski did not vote; Amendment III falls 1,026-684 (§21.10, §21.12).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-494" data-era="war" data-year="2026" data-period="war October 2026" data-i="494">
+          </div><div class="tl-item era-now tl-context" id="tl-499" data-era="war" data-year="2026" data-period="war October 2026" data-i="499">
             <div class="tl-date">3-4 October 2026</div>
             <div class="tl-text">Israeli media report on the Flydubai first officer; Netanyahu orders a review of foreign-flight security</div>
             <div class="tl-note">Reports include a reported prior bar by Oman Air and screening gaps; unverified by investigators (§19.6).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-495" data-era="war" data-year="2026" data-period="war October 2026" data-i="495">
+          </div><div class="tl-item era-now tl-context" id="tl-500" data-era="war" data-year="2026" data-period="war October 2026" data-i="500">
             <div class="tl-date">4 October 2026</div>
             <div class="tl-text">Green Party adopts motion that Zionism be treated as racism, 1,022 to 813</div>
             <div class="tl-note">First UK party to do so; Polanski did not vote; Board of Deputies and the Israeli government condemn it (§21.10).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-496" data-era="war" data-year="2026" data-period="war October 2026" data-i="496">
+          </div><div class="tl-item era-now tl-context" id="tl-501" data-era="war" data-year="2026" data-period="war October 2026" data-i="501">
             <div class="tl-date">4 October 2026</div>
             <div class="tl-text">Israel bars Green Party leader Zack Polanski from entering Israel after the Zionism motion</div>
             <div class="tl-note">Announced by Foreign Minister Sa'ar; Herzog calls the vote 'a disgrace'; Polanski did not vote (§21.10).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-497" data-era="war" data-year="2026" data-period="war October 2026" data-i="497">
+          </div><div class="tl-item era-now tl-context" id="tl-502" data-era="war" data-year="2026" data-period="war October 2026" data-i="502">
             <div class="tl-date">5 October 2026</div>
             <div class="tl-text">Mehdi Hasan answers the military's list on Piers Morgan Uncensored</div>
             <div class="tl-note">'You have a history of lying'; Segal and Conricus defend the list (Part VI).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-498" data-era="war" data-year="2026" data-period="war October 2026" data-i="498">
+          </div><div class="tl-item era-now tl-context" id="tl-503" data-era="war" data-year="2026" data-period="war October 2026" data-i="503">
             <div class="tl-date">5 October 2026</div>
             <div class="tl-text">Liberman attacks Netanyahu in the campaign as 'the father of Palestine'</div>
             <div class="tl-note">Election rhetoric from the right; Smotrich and Ben-Gvir respond (§9.3).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-499" data-era="war" data-year="2026" data-period="war October 2026" data-i="499">
+          </div><div class="tl-item era-now tl-context" id="tl-504" data-era="war" data-year="2026" data-period="war October 2026" data-i="504">
             <div class="tl-date">5 October 2026</div>
             <div class="tl-text">European Green Party distances itself from the UK Greens' motion; Jewish Greens chief mulls leaving</div>
             <div class="tl-note">Adam Wagner KC warns of Equality Act breach; EHRC complaint by MPs (§21.12.6).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-500" data-era="war" data-year="2026" data-period="war October 2026" data-i="500">
+          </div><div class="tl-item era-now tl-record" id="tl-505" data-era="war" data-year="2026" data-period="war October 2026" data-i="505">
+            <div class="tl-date">6 Oct 2026</div>
+            <div class="tl-text">Hassan Abu Mansi, 17, shot dead near the Yellow Line at al-Maghazi (Human Rights Watch; §6.14B)</div>
+            
+          </div><div class="tl-item era-now tl-context" id="tl-506" data-era="war" data-year="2026" data-period="war October 2026" data-i="506">
             <div class="tl-date">6 October 2026</div>
             <div class="tl-text">Zeteo publishes Mehdi Hasan's video on the Hannibal Directive and the 7 October 'media cover-up'</div>
             <div class="tl-note">Third anniversary; full video paywalled; preview gives a 1,195 toll breakdown (§18.6).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-501" data-era="war" data-year="2026" data-period="war October 2026" data-i="501">
+          </div><div class="tl-item era-now tl-context" id="tl-507" data-era="war" data-year="2026" data-period="war October 2026" data-i="507">
             <div class="tl-date">7 October 2026</div>
             <div class="tl-text">The Green Party opens an investigation into the proposer of the Zionism motion</div>
             <div class="tl-note">Complaints concern her friendship with a convicted al-Qaeda member and recent comments; no suspension (§21.10).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-502" data-era="war" data-year="2026" data-period="war October 2026" data-i="502">
+          </div><div class="tl-item era-now tl-context" id="tl-508" data-era="war" data-year="2026" data-period="war October 2026" data-i="508">
             <div class="tl-date">8 October 2026</div>
             <div class="tl-text">Holborn and St Pancras by-election: Labour's Sagal Abdi-Wali beats the Green leader Zack Polanski, 45% to 33%</div>
             <div class="tl-note">Turnout 38.76%; Green share up 22 points on 2024; Polanski had missed the Zionism vote to campaign (§21.10).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-503" data-era="war" data-year="2026" data-period="war October 2026" data-i="503">
+          </div><div class="tl-item era-now tl-context" id="tl-509" data-era="war" data-year="2026" data-period="war October 2026" data-i="509">
             <div class="tl-date">8 October 2026</div>
             <div class="tl-text">Caroline Lucas on Newsnight calls the Zionism motion 'flawed from top to bottom'</div>
             <div class="tl-note">Says Polanski should have been there and voted; will not say he should stand down (§21.10).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-504" data-era="war" data-year="2026" data-period="war October 2026" data-i="504">
+          </div><div class="tl-item era-now tl-context" id="tl-510" data-era="war" data-year="2026" data-period="war October 2026" data-i="510">
             <div class="tl-date">8 October 2026</div>
             <div class="tl-text">NYT reports a US embassy adviser suppressed reports on Israeli investigations of the killings of nine Americans</div>
             <div class="tl-note">David Milstein; Huckabee denies; relates to the Senate vote of 30 September (§15.5).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-505" data-era="war" data-year="2026" data-period="war October 2026" data-i="505">
+          </div><div class="tl-item era-now tl-context" id="tl-511" data-era="war" data-year="2026" data-period="war October 2026" data-i="511">
             <div class="tl-date">8 October 2026</div>
             <div class="tl-text">CNN publishes its investigation of the 40 hostages who died in captivity</div>
             <div class="tl-note">At least 11 killed by Israeli fire per summaries; many by captors (§18.6).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-506" data-era="war" data-year="2026" data-period="war October 2026" data-i="506">
+          </div><div class="tl-item era-now tl-context" id="tl-512" data-era="war" data-year="2026" data-period="war October 2026" data-i="512">
             <div class="tl-date">9 October 2026</div>
             <div class="tl-text">Navi Pillay, who chaired the UN Commission that found genocide in Gaza, wins the Nobel Peace Prize</div>
             <div class="tl-note">Israel's Foreign Ministry: 'Goebbels is certainly applauding from hell' (§15.13).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-507" data-era="war" data-year="2026" data-period="war October 2026" data-i="507">
+          </div><div class="tl-item era-now tl-context" id="tl-513" data-era="war" data-year="2026" data-period="war October 2026" data-i="513">
             <div class="tl-date">9 October 2026</div>
             <div class="tl-text">US sanctions the International Criminal Court itself under Executive Order 14203</div>
             <div class="tl-note">Rubio: 'Either the ICC will end its threats, or we will end the ICC' (§15.13).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-508" data-era="war" data-year="2026" data-period="war October 2026" data-i="508">
+          </div><div class="tl-item era-now tl-context" id="tl-514" data-era="war" data-year="2026" data-period="war October 2026" data-i="514">
             <div class="tl-date">9 October 2026</div>
             <div class="tl-text">Jerry Seinfeld answers Gaza protesters at the Chicago Theatre: 'I'm racist, it's a genocide, I'm into it'</div>
             <div class="tl-note">Organised by USPCN Chicago and the Anti-War Committee; the figures cited are the activists' (§15.9).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-509" data-era="war" data-year="2026" data-period="war October 2026" data-i="509">
+          </div><div class="tl-item era-now tl-context" id="tl-515" data-era="war" data-year="2026" data-period="war October 2026" data-i="515">
             <div class="tl-date">11 October 2026</div>
             <div class="tl-text">JNS election debate: eight of nine parties reject a Palestinian state; one declines a yes/no and one gives no answer</div>
             <div class="tl-note">Fleisher: 'tooth and nail'; Hassan-Nahoum: 'hell no' (§4.5).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-510" data-era="war" data-year="2026" data-period="war October 2026" data-i="510">
+          </div><div class="tl-item era-now tl-context" id="tl-516" data-era="war" data-year="2026" data-period="war October 2026" data-i="516">
             <div class="tl-date">12 October 2026</div>
             <div class="tl-text">UN Human Rights verifies 1,076 deaths, 268 of them children, in the first ten months of the Gaza ceasefire</div>
             <div class="tl-note">Ministry of Health count 1,493 killed since 10 October 2025 (§6.7).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-511" data-era="war" data-year="2026" data-period="war October 2026" data-i="511">
+          </div><div class="tl-item era-now tl-context" id="tl-517" data-era="war" data-year="2026" data-period="war October 2026" data-i="517">
             <div class="tl-date">13 October 2026</div>
             <div class="tl-text">YouGov: 34% of Britons say the Greens have a major or significant problem with prejudice against Jewish people, up from 25% in May</div>
             <div class="tl-note">Fieldwork 7-8 October after the Zionism motion; Reform 34%, Labour 27% (§21.10).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-512" data-era="war" data-year="2026" data-period="war October 2026" data-i="512">
+          </div><div class="tl-item era-now tl-record" id="tl-518" data-era="war" data-year="2026" data-period="war October 2026" data-i="518">
+            <div class="tl-date">14 Oct 2026</div>
+            <div class="tl-text">Israeli air strike on a Gaza City apartment starts a fire that kills Reem Asaad Awad, 33; her young daughter is found trapped in the flames (§6.7)</div>
+            
+          </div><div class="tl-item era-now tl-context" id="tl-519" data-era="war" data-year="2026" data-period="war October 2026" data-i="519">
             <div class="tl-date">14 October 2026</div>
             <div class="tl-text">Burnham, at PMQs, calls the Greens' Zionism motion 'antisemitic' and rules out a partnership while it stands</div>
             <div class="tl-note">Polanski: 'I'm the only Jewish leader of a political party ... You're a prime minister who arms a genocide' (§21.10).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-513" data-era="war" data-year="2026" data-period="war October 2026" data-i="513">
+          </div><div class="tl-item era-now tl-context" id="tl-520" data-era="war" data-year="2026" data-period="war October 2026" data-i="520">
             <div class="tl-date">14 October 2026</div>
             <div class="tl-text">The National reports Humza Yousaf criticising a historian and BBC presenter, named in summaries as Simon Schama, who said Israel is not committing genocide in Gaza</div>
             <div class="tl-note">Schama had called the genocide claim a 'blood libel' at the Holocaust Educational Trust dinner on 7 September 2026 (§21.11).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-514" data-era="war" data-year="2026" data-period="war October 2026" data-i="514">
+          </div><div class="tl-item era-now tl-context" id="tl-521" data-era="war" data-year="2026" data-period="war October 2026" data-i="521">
             <div class="tl-date">14 October 2026</div>
             <div class="tl-text">Faber stops supplying Sally Rooney's books in the UK, citing the Palestine Action proscription</div>
             <div class="tl-note">Stock already in shops stays on sale; Supreme Court hearing 4-5 November (§13.9A).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-515" data-era="war" data-year="2026" data-period="war October 2026" data-i="515">
+          </div><div class="tl-item era-now tl-context" id="tl-522" data-era="war" data-year="2026" data-period="war October 2026" data-i="522">
             <div class="tl-date">14 October 2026</div>
             <div class="tl-text">Israeli air strike on an apartment in Al-Rimal, Gaza City, kills Reem Asaad Awad, 33; her daughter is pulled from the fire</div>
             <div class="tl-note">1,501 killed in Gaza since the ceasefire per Al Jazeera (§6.7).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-516" data-era="war" data-year="2026" data-period="war October 2026" data-i="516">
+          </div><div class="tl-item era-now tl-context" id="tl-523" data-era="war" data-year="2026" data-period="war October 2026" data-i="523">
             <div class="tl-date">15 October 2026</div>
             <div class="tl-text">Israel halts commercial goods entering Gaza; COGAT blames merchants and a Hamas tax, importers blame Israeli restrictions</div>
             <div class="tl-note">WFP later cuts its caseload from 1.6 million to 1.1 million (§6.7).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-517" data-era="war" data-year="2026" data-period="war October 2026" data-i="517">
+          </div><div class="tl-item era-now tl-context" id="tl-524" data-era="war" data-year="2026" data-period="war October 2026" data-i="524">
             <div class="tl-date">16 October 2026</div>
             <div class="tl-text">Greens for Palestine hold a London press conference defending the 'Zionism is racism' motion; Alnaouq and Karmi speak</div>
             <div class="tl-note">Motion passed 1,022 to 813 on 4 October (§21.10).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-518" data-era="war" data-year="2026" data-period="war October 2026" data-i="518">
+          </div><div class="tl-item era-now tl-context" id="tl-525" data-era="war" data-year="2026" data-period="war October 2026" data-i="525">
             <div class="tl-date">20 October 2026</div>
             <div class="tl-text">The record adds the polling on Jewish Israeli attitudes, the character of the three intifadas and the record on Israel and the Syrian jihadists</div>
             <div class="tl-note">§3.5D, §5.3, §11.2.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-519" data-era="war" data-year="2026" data-period="war October 2026" data-i="519">
+          </div><div class="tl-item era-now tl-context" id="tl-526" data-era="war" data-year="2026" data-period="war October 2026" data-i="526">
             <div class="tl-date">21 October 2026</div>
             <div class="tl-text">The Bell review of antisemitism in schools and colleges in England is published; the government accepts all 27 recommendations, including encouraging schools and colleges to adopt the IHRA working definition</div>
             <div class="tl-note">Encouragement, not a statutory duty; revised guidance not located (§21.13).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-520" data-era="war" data-year="2026" data-period="war October 2026" data-i="520">
+          </div><div class="tl-item era-now tl-record" id="tl-527" data-era="war" data-year="2026" data-period="war October 2026" data-i="527">
+            <div class="tl-date">23-26 Oct 2026</div>
+            <div class="tl-text">After two Israeli soldiers are killed at a checkpoint, the Hebron operation demolishes homes and forcibly displaces more than 2,000 Palestinians (UN High Commissioner for Human Rights; §9.6)</div>
+            
+          </div><div class="tl-item era-now tl-context" id="tl-528" data-era="war" data-year="2026" data-period="war October 2026" data-i="528">
             <div class="tl-date">23 October 2026</div>
             <div class="tl-text">Two Israeli soldiers killed at a checkpoint near Hebron; Netanyahu orders an operation 'on a scale not seen since the Six Day War' and the army begins demolitions and expulsions</div>
             <div class="tl-note">'We will act to demolish this place, to change it completely' (§6.2, §9.6).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-521" data-era="war" data-year="2026" data-period="war October 2026" data-i="521">
+          </div><div class="tl-item era-now tl-context" id="tl-529" data-era="war" data-year="2026" data-period="war October 2026" data-i="529">
             <div class="tl-date">25 October 2026</div>
             <div class="tl-text">Board of Deputies votes 118 to 1 that the Green Party is 'a racist party'</div>
             <div class="tl-note">Green Party rejects the characterisation (§21.10).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-522" data-era="war" data-year="2026" data-period="war October 2026" data-i="522">
+          </div><div class="tl-item era-now tl-context" id="tl-530" data-era="war" data-year="2026" data-period="war October 2026" data-i="530">
             <div class="tl-date">26 October 2026</div>
             <div class="tl-text">UN Commission of Inquiry (A/81/430) finds genocidal acts continuing in Gaza after the ceasefire and crimes against humanity in the West Bank</div>
             <div class="tl-note">Presented by Srinivasan Muralidhar to the General Assembly's Third Committee (§10.7B).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-523" data-era="war" data-year="2026" data-period="war October 2026" data-i="523">
+          </div><div class="tl-item era-now tl-context" id="tl-531" data-era="war" data-year="2026" data-period="war October 2026" data-i="531">
             <div class="tl-date">26 October 2026</div>
             <div class="tl-text">UN High Commissioner Türk: Hebron operation is collective punishment and raises 'serious concerns of ethnic cleansing'</div>
             <div class="tl-note">Over 2,000 displaced on his figure; municipality counts 3,189, later 4,969 (§9.6).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-524" data-era="war" data-year="2026" data-period="war October 2026" data-i="524">
+          </div><div class="tl-item era-now tl-context" id="tl-532" data-era="war" data-year="2026" data-period="war October 2026" data-i="532">
             <div class="tl-date">27 October 2026</div>
             <div class="tl-text">Israeli general election: Netanyahu bloc 53 seats, Eisenkot bloc 48, Arab-led lists a record 19; turnout 77.7%</div>
             <div class="tl-note">Likud 27, Yashar 21; Herzog's consultations begin 4 November (§4.5).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-525" data-era="war" data-year="2026" data-period="war October 2026" data-i="525">
+          </div><div class="tl-item era-now tl-context" id="tl-533" data-era="war" data-year="2026" data-period="war October 2026" data-i="533">
             <div class="tl-date">27-29 October 2026</div>
             <div class="tl-text">UN Special Rapporteur Albanese's report 'Truth under the rubble: media in the time of genocide' (A/81/249) is launched and presented</div>
             <div class="tl-note">Finds that the BBC downplayed or omitted Israeli responsibility in 83% of relevant headlines in its sample (§15.9C).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-526" data-era="war" data-year="2026" data-period="war October 2026" data-i="526">
+          </div><div class="tl-item era-now tl-context" id="tl-534" data-era="war" data-year="2026" data-period="war October 2026" data-i="534">
             <div class="tl-date">29 October 2026</div>
             <div class="tl-text">Netanyahu and Likud say the election was 'stolen by Arab parties that support terrorism'; election committee and police find no basis</div>
             <div class="tl-note">Qatar denies funding claims (§4.5).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-527" data-era="war" data-year="2026" data-period="war October 2026" data-i="527">
+          </div><div class="tl-item era-now tl-record" id="tl-535" data-era="war" data-year="2026" data-period="war October 2026" data-i="535">
+            <div class="tl-date">31 Oct 2026</div>
+            <div class="tl-text">Gaza death toll reaches 74,594 killed, 175,834 injured (Gaza MoH; §6.7)</div>
+            
+          </div><div class="tl-item era-now tl-context" id="tl-536" data-era="war" data-year="2026" data-period="war October 2026" data-i="536">
             <div class="tl-date">31 October 2026</div>
             <div class="tl-text">325 arrested outside the US embassy in London for supporting Palestine Action, three days before the Supreme Court hearing</div>
             <div class="tl-note">Hearing listed 4-5 November (§13.9A).</div>
-          </div><h3 class="tl-period" data-period="war November 2026">November 2026</h3><div class="tl-item era-now tl-context" id="tl-528" data-era="war" data-year="2026" data-period="war November 2026" data-i="528">
+          </div><h3 class="tl-period" data-period="war November 2026">November 2026</h3><div class="tl-item era-now tl-record" id="tl-537" data-era="war" data-year="2026" data-period="war November 2026" data-i="537">
+            <div class="tl-date">1 Nov 2026</div>
+            <div class="tl-text">Israeli strikes kill at least eight in Gaza, among them a four-year-old boy (§6.7)</div>
+            
+          </div><div class="tl-item era-now tl-context" id="tl-538" data-era="war" data-year="2026" data-period="war November 2026" data-i="538">
             <div class="tl-date">1 November 2026</div>
             <div class="tl-text">Israeli strikes kill at least eight in Gaza a year into the ceasefire; the Ministry reports 74,594 killed and 1,580 killed since the ceasefire</div>
             <div class="tl-note">Four-year-old among the dead; five police officers killed in Khan Younis (§6.7).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-529" data-era="war" data-year="2026" data-period="war November 2026" data-i="529">
+          </div><div class="tl-item era-now tl-context" id="tl-539" data-era="war" data-year="2026" data-period="war November 2026" data-i="539">
             <div class="tl-date">2 November 2026</div>
             <div class="tl-text">The army withdraws from Hebron after about ten days; 3,189 people displaced on the municipality's count and 15 homes demolished</div>
             <div class="tl-note">Four weapons confiscated, the army said (§9.7).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-530" data-era="war" data-year="2026" data-period="war November 2026" data-i="530">
+          </div><div class="tl-item era-now tl-context" id="tl-540" data-era="war" data-year="2026" data-period="war November 2026" data-i="540">
             <div class="tl-date">2 November 2026</div>
             <div class="tl-text">Good Law Project sends a pre-action protocol letter to the government over the encouragement to adopt the IHRA definition in schools</div>
             <div class="tl-note">A letter before claim, not a filed claim; the government's reply was not located (§21.13).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-531" data-era="war" data-year="2026" data-period="war November 2026" data-i="531">
+          </div><div class="tl-item era-now tl-context" id="tl-541" data-era="war" data-year="2026" data-period="war November 2026" data-i="541">
             <div class="tl-date">3 November 2026</div>
             <div class="tl-text">Trump says US military aid to Israel will stop at the end of the year: 'they don't need it'</div>
             <div class="tl-note">The MOU provides $3.8 billion a year to 2028; a successor framework is being negotiated (§15.11).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-532" data-era="war" data-year="2026" data-period="war November 2026" data-i="532">
+          </div><div class="tl-item era-now tl-record" id="tl-542" data-era="war" data-year="2026" data-period="war November 2026" data-i="542">
+            <div class="tl-date">4 Nov 2026</div>
+            <div class="tl-text">About 30 settlers backed by Nachala and the Binyamin Regional Council take over eight Palestinian homes at Ein a-Duyuk a-Tahta, Jericho (§9.7)</div>
+            
+          </div><div class="tl-item era-now tl-context" id="tl-543" data-era="war" data-year="2026" data-period="war November 2026" data-i="543">
             <div class="tl-date">4 November 2026</div>
             <div class="tl-text">Settlers backed by Nachala take over eight homes in Ein a-Duyuk a-Tahta, Jericho; Binyamin Regional Council head: 'We are dismantling the Oslo Accords through our actions'</div>
             <div class="tl-note">UN condemns; army diverts platoons to guard the site (§9.7).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-533" data-era="war" data-year="2026" data-period="war November 2026" data-i="533">
+          </div><div class="tl-item era-now tl-context" id="tl-544" data-era="war" data-year="2026" data-period="war November 2026" data-i="544">
             <div class="tl-date">4-5 November 2026</div>
             <div class="tl-text">UK Supreme Court hears the Palestine Action proscription appeal and reserves judgment</div>
             <div class="tl-note">Lord Reed presiding; Articles 10 and 11 only (§13.9A).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-534" data-era="war" data-year="2026" data-period="war November 2026" data-i="534">
+          </div><div class="tl-item era-now tl-context" id="tl-545" data-era="war" data-year="2026" data-period="war November 2026" data-i="545">
             <div class="tl-date">5 November 2026</div>
             <div class="tl-text">NewsCord publishes "BBC: The Would Say Files": Israel's case put to critics in 252 of 267 BBC interviews, the Palestinian case to defenders in 15</div>
             <div class="tl-note">Reported by Middle East Monitor, 11 November 2026; a media-criticism platform's own count, not peer-reviewed (§15.9E).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-535" data-era="war" data-year="2026" data-period="war November 2026" data-i="535">
+          </div><div class="tl-item era-now tl-context" id="tl-546" data-era="war" data-year="2026" data-period="war November 2026" data-i="546">
             <div class="tl-date">5 November 2026</div>
             <div class="tl-text">NatCen: 78% of Britons see Israel as a serious threat to world peace, up from 48% in 2005</div>
             <div class="tl-note">British Social Attitudes 43, spring 2026 panel (§15.10).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-536" data-era="war" data-year="2026" data-period="war November 2026" data-i="536">
+          </div><div class="tl-item era-now tl-context" id="tl-547" data-era="war" data-year="2026" data-period="war November 2026" data-i="547">
             <div class="tl-date">6-9 November 2026</div>
             <div class="tl-text">First winter storm floods Gaza's tents: over 46,000 households affected on OCHA's count; four children and a woman killed in a sandbank collapse</div>
             <div class="tl-note">The Gaza Government Media Office puts the tents flooded at 70,000 (§6.12).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-537" data-era="war" data-year="2026" data-period="war November 2026" data-i="537">
+          </div><div class="tl-item era-now tl-context" id="tl-548" data-era="war" data-year="2026" data-period="war November 2026" data-i="548">
             <div class="tl-date">8 November 2026</div>
             <div class="tl-text">President Herzog gives Gadi Eisenkot the mandate to form a government: 67 recommendations including 19 from the Arab-led lists</div>
             <div class="tl-note">Netanyahu received 46; deadline 6 December (§4.5).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-538" data-era="war" data-year="2026" data-period="war November 2026" data-i="538">
+          </div><div class="tl-item era-now tl-context" id="tl-549" data-era="war" data-year="2026" data-period="war November 2026" data-i="549">
             <div class="tl-date">9 November 2026</div>
             <div class="tl-text">The Board of Peace says Israel's response to the Gaza flood is 'insufficient' and calls on it to authorise winterisation supplies</div>
             <div class="tl-note">Netanyahu replies on 10 November that 'Hamas alone is responsible' (§6.12).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-539" data-era="war" data-year="2026" data-period="war November 2026" data-i="539">
+          </div><div class="tl-item era-now tl-record" id="tl-550" data-era="war" data-year="2026" data-period="war November 2026" data-i="550">
+            <div class="tl-date">10 Nov 2026</div>
+            <div class="tl-text">Israeli strike on a displacement shelter in Zeitoun kills Fadi Rajab and his 13-year-old son; at least seven killed in Gaza that day (§6.7)</div>
+            
+          </div><div class="tl-item era-now tl-context" id="tl-551" data-era="war" data-year="2026" data-period="war November 2026" data-i="551">
             <div class="tl-date">10 November 2026</div>
             <div class="tl-text">The 26th Knesset is sworn in; an Israeli strike on a Zeitoun shelter kills Fadi Rajab and his son Abubakr, 13</div>
             <div class="tl-note">At least seven killed in Gaza that day (§4.5, §6.7).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-540" data-era="war" data-year="2026" data-period="war November 2026" data-i="540">
+          </div><div class="tl-item era-now tl-context" id="tl-552" data-era="war" data-year="2026" data-period="war November 2026" data-i="552">
             <div class="tl-date">11 November 2026</div>
             <div class="tl-text">Gal Gadot, David Ellison and Jeffrey Katzenberg present Skydance co-CEO Ynon Kreiz with the Simon Wiesenthal Center's Humanitarian Award; Kreiz thanks Skydance for a 'bold stand for Israel and the Jewish people'</div>
             <div class="tl-note">Two days after the DC Studios change; no account of the dinner mentions DC Studios (§15.12).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-541" data-era="war" data-year="2026" data-period="war November 2026" data-i="541">
+          </div><div class="tl-item era-now tl-record" id="tl-553" data-era="war" data-year="2026" data-period="war November 2026" data-i="553">
+            <div class="tl-date">12 Nov 2026</div>
+            <div class="tl-text">Israeli strike on the surgical wing of Nasser Medical Complex, Khan Younis, kills six, including a surgeon and a 13-year-old patient; the Israeli military says it targeted a Hamas commander (§6.7)</div>
+            
+          </div><div class="tl-item era-now tl-context" id="tl-554" data-era="war" data-year="2026" data-period="war November 2026" data-i="554">
             <div class="tl-date">12 November 2026</div>
             <div class="tl-text">Israeli strike on the surgical wing of Nasser Hospital, Khan Younis, kills six including surgeon Dr Rizk Abu Shaira and a 13-year-old boy</div>
             <div class="tl-note">IDF says it targeted a Hamas brigade commander and that the second floor was a headquarters (§6.7).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-542" data-era="war" data-year="2026" data-period="war November 2026" data-i="542">
+          </div><div class="tl-item era-now tl-context" id="tl-555" data-era="war" data-year="2026" data-period="war November 2026" data-i="555">
             <div class="tl-date">12 November 2026</div>
             <div class="tl-text">European Citizens' Initiative to suspend the EU-Israel Association Agreement is submitted to the Commission with 1,117,104 validated signatures</div>
             <div class="tl-note">Commission reply due 12 May 2027 (§15.3).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-543" data-era="war" data-year="2026" data-period="war November 2026" data-i="543">
+          </div><div class="tl-item era-now tl-context" id="tl-556" data-era="war" data-year="2026" data-period="war November 2026" data-i="556">
             <div class="tl-date">13 November 2026</div>
             <div class="tl-text">Israel bars Al-Haq director Shawan Jabarin from travelling to the ICC Assembly of States Parties</div>
             <div class="tl-note">Human Rights Watch calls it an escalation of a campaign against Palestinian rights groups (§15.13).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-544" data-era="war" data-year="2026" data-period="war November 2026" data-i="544">
+          </div><div class="tl-item era-now tl-context" id="tl-557" data-era="war" data-year="2026" data-period="war November 2026" data-i="557">
             <div class="tl-date">13 November 2026</div>
             <div class="tl-text">Channel 4 News publishes FOI files on UK arms export licences to Israel: 55 licences worth about £492 million remain in July 2026, led by combat-aircraft licences</div>
             <div class="tl-note">The government says it has suspended or refused over 80 licences and that the files are a partial view (§13.3B).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-545" data-era="war" data-year="2026" data-period="war November 2026" data-i="545">
+          </div><div class="tl-item era-now tl-context" id="tl-558" data-era="war" data-year="2026" data-period="war November 2026" data-i="558">
             <div class="tl-date">14 November 2026</div>
             <div class="tl-text">Israel kills the Hamas Rafah Brigade commander Samir Abu Younis in Khan Younis; Katz: the offensive 'will continue until Gaza is demilitarized and there is no Hamas'</div>
             <div class="tl-note">At least 1,643 killed since the ceasefire on Al Jazeera's count (§6.7).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-546" data-era="war" data-year="2026" data-period="war November 2026" data-i="546">
+          </div><div class="tl-item era-now tl-record" id="tl-559" data-era="war" data-year="2026" data-period="war November 2026" data-i="559">
+            <div class="tl-date">16 Nov 2026</div>
+            <div class="tl-text">Settlers fire live ammunition at Ein a-Duyuk a-Tahta; a Palestinian woman, Fadda Fuhaidat, is killed (§9.7)</div>
+            
+          </div><div class="tl-item era-now tl-context" id="tl-560" data-era="war" data-year="2026" data-period="war November 2026" data-i="560">
             <div class="tl-date">16 November 2026</div>
             <div class="tl-text">Policy Exchange publishes 'Genocide: the use and abuse of a term', arguing against a looser test of genocidal intent</div>
             <div class="tl-note">Forewords by Dmytro Kuleba and Aharon Barak; GB News headlines it as Britain and the Irish famine (§6.13).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-547" data-era="war" data-year="2026" data-period="war November 2026" data-i="547">
+          </div><div class="tl-item era-now tl-context" id="tl-561" data-era="war" data-year="2026" data-period="war November 2026" data-i="561">
             <div class="tl-date">16-17 November 2026</div>
             <div class="tl-text">Settlers shoot dead a Palestinian woman and wound ten in Ein a-Duyuk a-Tahta, Jericho, where they occupied eight homes on 4 November</div>
             <div class="tl-note">The army says its account follows an attack on Israelis on 16 November (§9.7).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-548" data-era="war" data-year="2026" data-period="war November 2026" data-i="548">
+          </div><div class="tl-item era-now tl-context" id="tl-562" data-era="war" data-year="2026" data-period="war November 2026" data-i="562">
             <div class="tl-date">17 November 2026</div>
             <div class="tl-text">The UK freezes the assets of eight Israeli construction firms building in settlements, and of Tzav 9, ahead of the E1 bidding deadline; the Board of Peace tells the Security Council the ceasefire cannot be sustained if it 'delivers nothing visible'</div>
             <div class="tl-note">(§9.7, §6.7).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-549" data-era="war" data-year="2026" data-period="war November 2026" data-i="549">
+          </div><div class="tl-item era-now tl-context" id="tl-563" data-era="war" data-year="2026" data-period="war November 2026" data-i="563">
             <div class="tl-date">17 November 2026</div>
             <div class="tl-text">Britain Owes Palestine panel at Trinity College, Oxford: the 400-page petition of September 2025 remains unanswered by the UK government</div>
             <div class="tl-note">Danny Friedman KC: ministers must give reasons for refusal (§1.1).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-550" data-era="war" data-year="2026" data-period="war November 2026" data-i="550">
+          </div><div class="tl-item era-now tl-context" id="tl-564" data-era="war" data-year="2026" data-period="war November 2026" data-i="564">
             <div class="tl-date">18 November 2026</div>
             <div class="tl-text">Israeli tanks advance in central Gaza in the first broad ground operation since the ceasefire; the Eisenkot bloc declares replacing Netanyahu its top priority</div>
             <div class="tl-note">Ministry count since the ceasefire: 1,658 killed (§6.7, §4.5).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-551" data-era="war" data-year="2026" data-period="war November 2026" data-i="551">
+          </div><div class="tl-item era-now tl-context" id="tl-565" data-era="war" data-year="2026" data-period="war November 2026" data-i="565">
             <div class="tl-date">18 November 2026</div>
             <div class="tl-text">Defence Minister Katz says Israel will hold its security zones in Gaza, southern Lebanon and southern Syria indefinitely</div>
             <div class="tl-note">Reported paraphrase; no full quotation available (§8.6).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-552" data-era="war" data-year="2026" data-period="war November 2026" data-i="552">
+          </div><div class="tl-item era-now tl-context" id="tl-566" data-era="war" data-year="2026" data-period="war November 2026" data-i="566">
             <div class="tl-date">19 November 2026</div>
             <div class="tl-text">The ICJ finds Myanmar responsible for genocide against the Rohingya, the first time it has held a State to have committed genocide</div>
             <div class="tl-note">Nine votes to six; intent held to be the only reasonable inference; counter-insurgency explanation rejected. Does not decide South Africa v. Israel (§6.13).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-553" data-era="war" data-year="2026" data-period="war November 2026" data-i="553">
+          </div><div class="tl-item era-now tl-context" id="tl-567" data-era="war" data-year="2026" data-period="war November 2026" data-i="567">
             <div class="tl-date">19 November 2026</div>
             <div class="tl-text">UN General Assembly Third Committee adopts the annual resolution on Palestinian self-determination, 162 for, 8 against, 8 abstaining</div>
             <div class="tl-note">Against: US, Israel, Argentina, Paraguay, Micronesia, Nauru, Papua New Guinea, Palau (§15.1D).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-554" data-era="war" data-year="2026" data-period="war November 2026" data-i="554">
+          </div><div class="tl-item era-now tl-context" id="tl-568" data-era="war" data-year="2026" data-period="war November 2026" data-i="568">
             <div class="tl-date">19 November 2026</div>
             <div class="tl-text">Trump, Xi and Putin's Shenzhen declaration calls for limits on the ICC's jurisdiction; UN Human Rights Committee adopts General Comment No. 38 on freedom of association</div>
             <div class="tl-note">Ammori says the General Comment strengthens her Supreme Court case (§15.5, §13.9A).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-555" data-era="war" data-year="2026" data-period="war November 2026" data-i="555">
+          </div><div class="tl-item era-now tl-record" id="tl-569" data-era="war" data-year="2026" data-period="war November 2026" data-i="569">
+            <div class="tl-date">20 Nov 2026</div>
+            <div class="tl-text">An Israeli settlement guard kills Hamza Abdo, 42, near Dura al-Qara; Gaza civil defence reports six killed in strikes (§9.7; §6.7)</div>
+            
+          </div><div class="tl-item era-now tl-context" id="tl-570" data-era="war" data-year="2026" data-period="war November 2026" data-i="570">
             <div class="tl-date">20 November 2026</div>
             <div class="tl-text">Board of Peace adviser Josh Gruenbaum says the Board will hand Gaza back to the UN if Israeli intransigence continues</div>
             <div class="tl-note">Israeli strikes kill six in Gaza the same day (§6.7).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-556" data-era="war" data-year="2026" data-period="war November 2026" data-i="556">
+          </div><div class="tl-item era-now tl-context" id="tl-571" data-era="war" data-year="2026" data-period="war November 2026" data-i="571">
             <div class="tl-date">20 November 2026</div>
             <div class="tl-text">A settlement guard shoots dead a Palestinian man, Hamza Abdo, near Dura al-Qara north-east of Ramallah</div>
             <div class="tl-note">No army or police account available (§9.7).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-557" data-era="war" data-year="2026" data-period="war November 2026" data-i="557">
+          </div><div class="tl-item era-now tl-context" id="tl-572" data-era="war" data-year="2026" data-period="war November 2026" data-i="572">
             <div class="tl-date">26 November 2026</div>
             <div class="tl-text">Costa Rica bars the UN Special Rapporteur Francesca Albanese at San José airport, citing an undisclosed “international alert due to links to terrorist acts”</div>
             <div class="tl-note">The High Commissioner says he is “deeply concerned”; she flies to Mexico on 28 November (§15.13B).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-558" data-era="war" data-year="2026" data-period="war November 2026" data-i="558">
+          </div><div class="tl-item era-now tl-context" id="tl-573" data-era="war" data-year="2026" data-period="war November 2026" data-i="573">
             <div class="tl-date">27 November 2026</div>
             <div class="tl-text">NBC is reported to withdraw an IMEU Policy Project advertisement against US military aid to Israel after objections from Jewish and pro-Israel organisations</div>
             <div class="tl-note">Reported by Variety, The Hollywood Reporter and Deadline from unnamed sources; the spot aired once, on 25 November (§15.9D).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-559" data-era="war" data-year="2026" data-period="war November 2026" data-i="559">
+          </div><div class="tl-item era-now tl-context" id="tl-574" data-era="war" data-year="2026" data-period="war November 2026" data-i="574">
             <div class="tl-date">29 November 2026</div>
             <div class="tl-text">Spain’s snap election returns the People’s Party as the largest party; Pedro Sánchez leaves office</div>
             <div class="tl-note">No government formed at 2 December; recognition of Palestine and the arms embargo remain in force (§19.8).</div>
-          </div><h3 class="tl-period" data-period="war December 2026">December 2026</h3><div class="tl-item era-now tl-record" id="tl-560" data-era="war" data-year="2026" data-period="war December 2026" data-i="560">
+          </div><h3 class="tl-period" data-period="war December 2026">December 2026</h3><div class="tl-item era-now tl-record" id="tl-575" data-era="war" data-year="2026" data-period="war December 2026" data-i="575">
             <div class="tl-date">1 Dec 2026</div>
             <div class="tl-text">Qadri Samara transferred to death row before any conviction, first Palestinian held under the new death penalty law (§4.4)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-561" data-era="war" data-year="2026" data-period="war December 2026" data-i="561">
+          </div><div class="tl-item era-now tl-record" id="tl-576" data-era="war" data-year="2026" data-period="war December 2026" data-i="576">
             <div class="tl-date">1 Dec 2026</div>
             <div class="tl-text">B'Tselem report: Israel has destroyed or damaged 98% of Gaza's schools; 19,200 school-age children killed; 327 children killed during the ceasefire (The Guardian)</div>
             
-          </div><div class="tl-item era-now tl-context" id="tl-562" data-era="war" data-year="2026" data-period="war December 2026" data-i="562">
+          </div><div class="tl-item era-now tl-context" id="tl-577" data-era="war" data-year="2026" data-period="war December 2026" data-i="577">
             <div class="tl-date">1 December 2026</div>
             <div class="tl-text">The UN human rights office reports “reasonable grounds to believe” that Israel committed war crimes in Lebanon, and that its conduct may have amounted to crimes against humanity</div>
             <div class="tl-note">Hezbollah’s attacks on northern Israel are also found to be war crimes; Israel rejects the report (§8.6A).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-563" data-era="war" data-year="2026" data-period="war December 2026" data-i="563">
+          </div><div class="tl-item era-now tl-context" id="tl-578" data-era="war" data-year="2026" data-period="war December 2026" data-i="578">
             <div class="tl-date">1 December 2026</div>
             <div class="tl-text">Two churches and a monastery are attacked in the West Bank (Taybeh, Aboud, Saint Chariton); Italy’s Prime Minister calls them “acts of terrorism”</div>
             <div class="tl-note">Attribution to settlers rests on residents and church officials; no arrests reported (§9.8).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-564" data-era="war" data-year="2026" data-period="war December 2026" data-i="564">
+          </div><div class="tl-item era-now tl-context" id="tl-579" data-era="war" data-year="2026" data-period="war December 2026" data-i="579">
             <div class="tl-date">1 December 2026</div>
             <div class="tl-text">B’Tselem reports that Israel has destroyed or damaged 98% of Gaza’s schools and killed 19,200 school-age children</div>
             <div class="tl-note">IDF: it targets terrorist infrastructure, not the education system; relayed by The Guardian (§6.18).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-565" data-era="war" data-year="2026" data-period="war December 2026" data-i="565">
+          </div><div class="tl-item era-now tl-context" id="tl-580" data-era="war" data-year="2026" data-period="war December 2026" data-i="580">
             <div class="tl-date">2 December 2026</div>
             <div class="tl-text">The BBC board announces an independent review of its coverage of Israel, Gaza, the West Bank and southern Lebanon, the fourth of its thematic reviews, to cover the two years from just before 7 October 2023</div>
             <div class="tl-note">The Guardian, 2 December 2026; the government's antisemitism adviser Lord Mann had opened a separate inquiry into the BBC the week before; no findings published (§15.9E).</div>
-          </div><div class="tl-item era-now tl-record" id="tl-566" data-era="war" data-year="2026" data-period="war December 2026" data-i="566">
+          </div><div class="tl-item era-now tl-record" id="tl-581" data-era="war" data-year="2026" data-period="war December 2026" data-i="581">
             <div class="tl-date">7 Dec 2026</div>
             <div class="tl-text">UN General Assembly adopts UNRWA resolution 148-11-20 (against: Israel, US, Argentina), welcoming mandate to June 2029 and deploring Israeli restrictions (UN News)</div>
             
-          </div><div class="tl-item era-now tl-context" id="tl-567" data-era="war" data-year="2026" data-period="war December 2026" data-i="567">
+          </div><div class="tl-item era-now tl-context" id="tl-582" data-era="war" data-year="2026" data-period="war December 2026" data-i="582">
             <div class="tl-date">7 December 2026</div>
             <div class="tl-text">The UN General Assembly adopts a resolution reaffirming support for UNRWA by 148 votes to 11 (20 abstentions), deploring Israeli restrictions on the agency</div>
             <div class="tl-note">Against: Israel, the United States and Argentina; the text welcomes the mandate extension to 30 June 2029 and cites ~400 UNRWA staff killed in Gaza (UN News; §15.12I).</div>
-          </div><div class="tl-item era-now tl-record" id="tl-568" data-era="war" data-year="2026" data-period="war December 2026" data-i="568">
+          </div><div class="tl-item era-now tl-record" id="tl-583" data-era="war" data-year="2026" data-period="war December 2026" data-i="583">
             <div class="tl-date">8 Dec 2026</div>
             <div class="tl-text">AIDA report "Conditional survival" on aid as an instrument of control; MSF: 18,500 Gaza patients need medical evacuation</div>
             
-          </div><div class="tl-item era-now tl-context" id="tl-569" data-era="war" data-year="2026" data-period="war December 2026" data-i="569">
+          </div><div class="tl-item era-now tl-context" id="tl-584" data-era="war" data-year="2026" data-period="war December 2026" data-i="584">
             <div class="tl-date">8 December 2026</div>
             <div class="tl-text">Campaign group alleges at least 67 UK-origin arms shipments breached Belgian restrictions on transfers to Israel; Belgian minister raises a possible criminal investigation</div>
             <div class="tl-note">Allegation from People’s Embargo for Palestine reported by The National and Anadolu; not verified by any authority in the sources seen (§13.3C).</div>
-          </div><div class="tl-item era-now tl-record" id="tl-570" data-era="war" data-year="2026" data-period="war December 2026" data-i="570">
+          </div><div class="tl-item era-now tl-record" id="tl-585" data-era="war" data-year="2026" data-period="war December 2026" data-i="585">
             <div class="tl-date">9 Dec 2026</div>
             <div class="tl-text">UN General Assembly adopts resolution on safety of humanitarian personnel 168-3-3 (against: Argentina, Israel, US); coalition agreement of the Eisenkot government published (22 pages; no Palestinian state, settlement a "fundamental Zionist value"; "nationalistic crime" to be eradicated)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-571" data-era="war" data-year="2026" data-period="war December 2026" data-i="571">
+          </div><div class="tl-item era-now tl-record" id="tl-586" data-era="war" data-year="2026" data-period="war December 2026" data-i="586">
             <div class="tl-date">9 Dec 2026</div>
             <div class="tl-text">RSF: 35 journalists killed worldwide in 12 months, lowest in 20 years, a 49% fall it attributes largely to the drop in Gaza; Israeli military responsible for seven deaths in Palestine and Lebanon in 2026</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-572" data-era="war" data-year="2026" data-period="war December 2026" data-i="572">
+          </div><div class="tl-item era-now tl-record" id="tl-587" data-era="war" data-year="2026" data-period="war December 2026" data-i="587">
             <div class="tl-date">9 Dec 2026</div>
             <div class="tl-text">Sanders, Welch, Balint and Jayapal at the Capitol screening of NAZA: Jayapal, "We have to cut off all the funding" (§14.1A; Arab News, citing The Guardian)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-573" data-era="war" data-year="2026" data-period="war December 2026" data-i="573">
+          </div><div class="tl-item era-now tl-record" id="tl-588" data-era="war" data-year="2026" data-period="war December 2026" data-i="588">
             <div class="tl-date">9-11 Dec 2026</div>
             <div class="tl-text">UN rights chief Türk: Gaza ceasefire exists "in name only"; UNRWA: more than 228,000 affected by flooding, 1.4 million in tents (Anadolu/MEMO/TRT)</div>
             
-          </div><div class="tl-item era-now tl-context" id="tl-574" data-era="war" data-year="2026" data-period="war December 2026" data-i="574">
+          </div><div class="tl-item era-now tl-context" id="tl-589" data-era="war" data-year="2026" data-period="war December 2026" data-i="589">
             <div class="tl-date">9 December 2026</div>
             <div class="tl-text">UN human rights chief Volker Türk says the Gaza ceasefire exists “in name only”, citing daily strikes, repeated displacement and constrained humanitarian access; 1.4 million people in flooded tents</div>
             <div class="tl-note">Reported by Middle East Monitor / Anadolu; UNRWA says more than 228,000 people were affected by flooding (§6.14).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-575" data-era="war" data-year="2026" data-period="war December 2026" data-i="575">
+          </div><div class="tl-item era-now tl-context" id="tl-590" data-era="war" data-year="2026" data-period="war December 2026" data-i="590">
             <div class="tl-date">9 December 2026</div>
             <div class="tl-text">The Eisenkot coalition agreement is published: no Palestinian state, settlement called a “fundamental Zionist value”, but civilian control of the West Bank returned to the military and the Settlements Administration abolished</div>
             <div class="tl-note">22-page document summarised by Times of Israel and Le Monde; it is political, not legally binding (§4.5).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-576" data-era="war" data-year="2026" data-period="war December 2026" data-i="576">
+          </div><div class="tl-item era-now tl-context" id="tl-591" data-era="war" data-year="2026" data-period="war December 2026" data-i="591">
             <div class="tl-date">9 December 2026</div>
             <div class="tl-text">The UN General Assembly adopts the resolution on the safety of humanitarian personnel 168-3-3; Argentina, Israel and the United States vote against</div>
             <div class="tl-note">UN Meetings Coverage GA/12816, A/81/L.32; at least 602 aid workers killed in Gaza since October 2023 per The Cradle count (§15.12I).</div>
-          </div><div class="tl-item era-now tl-record" id="tl-577" data-era="war" data-year="2026" data-period="war December 2026" data-i="577">
+          </div><div class="tl-item era-now tl-record" id="tl-592" data-era="war" data-year="2026" data-period="war December 2026" data-i="592">
             <div class="tl-date">10 Dec 2026</div>
             <div class="tl-text">Knesset approves Eisenkot government 58-50 (11 abstentions), ending Netanyahu's premiership; Navi Pillay receives Nobel Peace Prize and defends UN Commission's Gaza genocide finding</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-578" data-era="war" data-year="2026" data-period="war December 2026" data-i="578">
+          </div><div class="tl-item era-now tl-record" id="tl-593" data-era="war" data-year="2026" data-period="war December 2026" data-i="593">
             <div class="tl-date">10 Dec 2026</div>
             <div class="tl-text">Ben-Gvir and Smotrich leave office; Yair Golan takes over National Security (§10.8)</div>
             
-          </div><div class="tl-item era-now tl-context" id="tl-579" data-era="war" data-year="2026" data-period="war December 2026" data-i="579">
+          </div><div class="tl-item era-now tl-context" id="tl-594" data-era="war" data-year="2026" data-period="war December 2026" data-i="594">
             <div class="tl-date">10 December 2026</div>
             <div class="tl-text">The Knesset approves Gadi Eisenkot’s government 58-50 with 11 abstentions, ending Netanyahu’s premiership</div>
             <div class="tl-note">Vote count carried by BBC, Al Jazeera, Guardian and Ynet; Netanyahu calls for protests against the “leftist” government (§4.5).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-580" data-era="war" data-year="2026" data-period="war December 2026" data-i="580">
+          </div><div class="tl-item era-now tl-context" id="tl-595" data-era="war" data-year="2026" data-period="war December 2026" data-i="595">
             <div class="tl-date">10 December 2026</div>
             <div class="tl-text">Navi Pillay receives the Nobel Peace Prize and says she “stands by” the UN Commission of Inquiry’s finding of genocide in Gaza</div>
             <div class="tl-note">Israel’s Foreign Ministry calls the award “a shameful betrayal”; the ICC warrants for Netanyahu and Gallant (21 November 2024) remain active (§15.12I).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-581" data-era="war" data-year="2026" data-period="war December 2026" data-i="581">
+          </div><div class="tl-item era-now tl-context" id="tl-596" data-era="war" data-year="2026" data-period="war December 2026" data-i="596">
             <div class="tl-date">10 December 2026</div>
             <div class="tl-text">Itamar Ben-Gvir and Bezalel Smotrich leave office as the Eisenkot government takes power; Yair Golan becomes National Security Minister</div>
             <div class="tl-note">Ben-Gvir leaves a note warning his successor against easing prison conditions; Anadolu factbox sets out the detention record (§10.8).</div>
-          </div><div class="tl-item era-now tl-record" id="tl-582" data-era="war" data-year="2026" data-period="war December 2026" data-i="582">
+          </div><div class="tl-item era-now tl-record" id="tl-597" data-era="war" data-year="2026" data-period="war December 2026" data-i="597">
             <div class="tl-date">11 Dec 2026</div>
             <div class="tl-text">Defence Minister Lieberman reinstates administrative detention for Jewish settler suspects (ended Nov 2024); Israeli data: ~1,200 settler attacks Jan-Nov 2026, highest in 5 years; BBC removes 110 names from its list of journalists killed in Gaza (179 to 69)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-583" data-era="war" data-year="2026" data-period="war December 2026" data-i="583">
+          </div><div class="tl-item era-now tl-record" id="tl-598" data-era="war" data-year="2026" data-period="war December 2026" data-i="598">
             <div class="tl-date">11 Dec 2026</div>
             <div class="tl-text">Amnesty International: states must pressure new Israeli government to end state-driven settler violence; records attacks on three churches on 1 Dec and 94% non-indictment rate (Yesh Din)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-584" data-era="war" data-year="2026" data-period="war December 2026" data-i="584">
+          </div><div class="tl-item era-now tl-record" id="tl-599" data-era="war" data-year="2026" data-period="war December 2026" data-i="599">
             <div class="tl-date">11 Dec 2026</div>
             <div class="tl-text">Mira Yahya Abdel Hadi, 6, dies of injuries from an Israeli drone strike on a tent sheltering displaced people in Khan Younis (Anadolu-sourced reports; §6.14C)</div>
             
-          </div><div class="tl-item era-now tl-context" id="tl-585" data-era="war" data-year="2026" data-period="war December 2026" data-i="585">
+          </div><div class="tl-item era-now tl-context" id="tl-600" data-era="war" data-year="2026" data-period="war December 2026" data-i="600">
             <div class="tl-date">11 December 2026</div>
             <div class="tl-text">Amnesty International urges states to pressure the new Israeli government to end state-driven settler violence, citing attacks on three churches on 1 December and a 94% non-indictment rate</div>
             <div class="tl-note">Eisenkot called the church attacks “acts of terrorism” on X; Amnesty says isolated arrests offer “little promise for real justice” (§9.9).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-586" data-era="war" data-year="2026" data-period="war December 2026" data-i="586">
+          </div><div class="tl-item era-now tl-context" id="tl-601" data-era="war" data-year="2026" data-period="war December 2026" data-i="601">
             <div class="tl-date">11 December 2026</div>
             <div class="tl-text">Defence Minister Lieberman reinstates administrative detention for Jewish settler suspects in the West Bank</div>
             <div class="tl-note">Israel Katz had ended its use against Jewish Israelis in November 2024; Israeli security data record about 1,200 settler attacks January-November 2026, the highest in five years (§4.5).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-587" data-era="war" data-year="2026" data-period="war December 2026" data-i="587">
+          </div><div class="tl-item era-now tl-context" id="tl-602" data-era="war" data-year="2026" data-period="war December 2026" data-i="602">
             <div class="tl-date">11 December 2026</div>
             <div class="tl-text">The BBC removes 110 names from its list of journalists killed in Gaza, cutting it from 179 to 69, after a Telegraph investigation</div>
             <div class="tl-note">BBC editor’s note dated 26 November: individuals “engaged in activities unrelated to journalistic work”; the Telegraph’s characterisation of those removed as terrorists is its own (§6.16).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-588" data-era="war" data-year="2026" data-period="war December 2026" data-i="588">
+          </div><div class="tl-item era-now tl-context" id="tl-603" data-era="war" data-year="2026" data-period="war December 2026" data-i="603">
             <div class="tl-date">11 December 2026</div>
             <div class="tl-text">Former Prime Minister Ehud Olmert tells The Guardian that Israel is “perceived to be in charge of genocide”, and urges Eisenkot to stop settler terror, halt E1 and plan an Egypt-led Gaza force</div>
             <div class="tl-note">Guardian First Edition interview; ITV News separately reports his view that Gaza conditions are “unacceptable” (Part VI, §9).</div>
-          </div><div class="tl-item era-now tl-record" id="tl-589" data-era="war" data-year="2026" data-period="war December 2026" data-i="589">
+          </div><div class="tl-item era-now tl-record" id="tl-604" data-era="war" data-year="2026" data-period="war December 2026" data-i="604">
             <div class="tl-date">12 Dec 2026</div>
             <div class="tl-text">Gaza death toll reaches 74,883 killed, 176,526 injured; post-ceasefire toll 1,763 killed, 6,385 injured (Gaza MoH via Middle East Eye)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-590" data-era="war" data-year="2026" data-period="war December 2026" data-i="590">
+          </div><div class="tl-item era-now tl-record" id="tl-605" data-era="war" data-year="2026" data-period="war December 2026" data-i="605">
             <div class="tl-date">12 Dec 2026</div>
             <div class="tl-text">AfD co-leader Alice Weidel (German TV) calls the Allied bombing of German civilians "the crime against humanity" and the Holocaust "the greatest"; days after the AfD took the Saxony-Anhalt state government on 8 Dec (§13.4A; The Telegraph, London Loves Business)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-591" data-era="war" data-year="2026" data-period="war December 2026" data-i="591">
+          </div><div class="tl-item era-now tl-record" id="tl-606" data-era="war" data-year="2026" data-period="war December 2026" data-i="606">
             <div class="tl-date">12 Dec 2026</div>
             <div class="tl-text">Pro-Netanyahu rally on Kaplan Street blocks Tel Aviv's Ayalon Highway for about five hours; "Death to Arabs" chanted, Arab motorists attacked; 30-32 arrested; Interior Security Minister Golan: "a red line" (§4.5A; Ynet, AP/Reuters via ABC)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-592" data-era="war" data-year="2026" data-period="war December 2026" data-i="592">
+          </div><div class="tl-item era-now tl-record" id="tl-607" data-era="war" data-year="2026" data-period="war December 2026" data-i="607">
             <div class="tl-date">12-13 Dec 2026</div>
             <div class="tl-text">Israeli strike in al-Mawasi kills pregnant Rawya Abu Musa and husband; baby delivered alive at Nasser Hospital, critical (BBC, AP via The National); President Herzog tells BBC's Kuenssberg "They are all terrorists, in the last few days" (The National, Jewish News)</div>
             
-          </div><div class="tl-item era-now tl-context" id="tl-593" data-era="war" data-year="2026" data-period="war December 2026" data-i="593">
+          </div><div class="tl-item era-now tl-context" id="tl-608" data-era="war" data-year="2026" data-period="war December 2026" data-i="608">
             <div class="tl-date">12 December 2026</div>
             <div class="tl-text">Reports that up to 500 troops from Morocco, Kosovo and Albania will deploy to Gaza within 60 days as the International Stabilisation Force</div>
             <div class="tl-note">Announced by the US force commander, Maj. Gen. Jasper Jeffers, per DW and The Intercept; base to be set up first in the Rafah area (§6.15).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-594" data-era="war" data-year="2026" data-period="war December 2026" data-i="594">
+          </div><div class="tl-item era-now tl-context" id="tl-609" data-era="war" data-year="2026" data-period="war December 2026" data-i="609">
             <div class="tl-date">12 December 2026</div>
             <div class="tl-text">Army Radio reports that PM Eisenkot has ordered the “assassination policy” in Gaza to continue without per-operation political approval</div>
             <div class="tl-note">Reported by TRT World and Anadolu citing Army Radio; IDF says it killed eight Qassam members in 24 hours (§6.14).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-595" data-era="war" data-year="2026" data-period="war December 2026" data-i="595">
+          </div><div class="tl-item era-now tl-context" id="tl-610" data-era="war" data-year="2026" data-period="war December 2026" data-i="610">
             <div class="tl-date">12 December 2026</div>
             <div class="tl-text">The Wall and Settlement Resistance Commission publishes a three-year dataset: 62,916 attacks by forces and settlers in the West Bank to 30 September 2026</div>
             <div class="tl-note">Palestinian Authority body, published by WAFA; counts a wider class of events than OCHA (§9.10).</div>
-          </div><div class="tl-item era-now tl-record" id="tl-596" data-era="war" data-year="2026" data-period="war December 2026" data-i="596">
+          </div><div class="tl-item era-now tl-record" id="tl-611" data-era="war" data-year="2026" data-period="war December 2026" data-i="611">
             <div class="tl-date">13 Dec 2026</div>
             <div class="tl-text">New Foreign Minister Yair Lapid announces Israel will reopen its Dublin embassy (closed December 2024) and return its ambassador to Madrid: "You don't boycott problems; you solve them. All boycott policies end today" and Israel will "fight for Israel's international standing"; he calls the Netanyahu government's record "catastrophic", Irish and Spanish criticism "outright lies", and says Israel will keep fighting Hamas and no Palestinian state is coming in the near term; Ireland welcomes it cautiously and says it must be matched on the ground (Irish Times, BBC, Fakti.bg; The Telegraph) - assessed in §4.5B as reputational repair, not a change of conduct</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-597" data-era="war" data-year="2026" data-period="war December 2026" data-i="597">
+          </div><div class="tl-item era-now tl-record" id="tl-612" data-era="war" data-year="2026" data-period="war December 2026" data-i="612">
             <div class="tl-date">13 Dec 2026</div>
             <div class="tl-text">Herzog interviewed on BBC Sunday with Laura Kuenssberg; MP Adnan Hussain writes to BBC Director General Matt Brittin demanding an explanation, citing the UN Commission's finding that Herzog incited genocide (§6.14A)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-598" data-era="war" data-year="2026" data-period="war December 2026" data-i="598">
+          </div><div class="tl-item era-now tl-record" id="tl-613" data-era="war" data-year="2026" data-period="war December 2026" data-i="613">
             <div class="tl-date">13 Dec 2026</div>
             <div class="tl-text">Ghazal al-Louh, 6 or 7 (reports differ), shot dead east of Deir al-Balah, dies at al-Aqsa Martyrs Hospital (Arab News, Drop Site; §6.14C)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-599" data-era="war" data-year="2026" data-period="war December 2026" data-i="599">
+          </div><div class="tl-item era-now tl-record" id="tl-614" data-era="war" data-year="2026" data-period="war December 2026" data-i="614">
             <div class="tl-date">13 Dec 2026</div>
             <div class="tl-text">Foreign Minister Lapid at handover ceremony: "Children shouldn't die in adults' wars"; ministers who say starving civilians is permissible, or call for an atomic bomb on Gaza, "will be fired" (Ynet; §4.5B)</div>
             
-          </div><div class="tl-item era-now tl-context" id="tl-600" data-era="war" data-year="2026" data-period="war December 2026" data-i="600">
+          </div><div class="tl-item era-now tl-context" id="tl-615" data-era="war" data-year="2026" data-period="war December 2026" data-i="615">
             <div class="tl-date">13 December 2026</div>
             <div class="tl-text">A Telegraph column presents the new Israeli government as showing its “fanatics the door”, calling violent settlers “a rounding error”</div>
             <div class="tl-note">Set against Israeli security data (about 1,200 incidents Jan-Nov 2026), Amnesty’s findings and the omission of Gaza (§22.3).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-601" data-era="war" data-year="2026" data-period="war December 2026" data-i="601">
+          </div><div class="tl-item era-now tl-context" id="tl-616" data-era="war" data-year="2026" data-period="war December 2026" data-i="616">
             <div class="tl-date">13 December 2026</div>
             <div class="tl-text">New Foreign Minister Yair Lapid announces Israel will reopen its Dublin embassy (closed December 2024) and return its ambassador to Madrid: “All boycott policies end today”; Ireland welcomes it cautiously</div>
             <div class="tl-note">Irish Times, BBC, Fakti.bg; The Telegraph. Framed as a fight against “outright lies”, with no change on Gaza, a Palestinian state or a date; assessed in §4.5B as reputational repair, not a change of conduct.</div>
-          </div><div class="tl-item era-now tl-record" id="tl-602" data-era="war" data-year="2026" data-period="war December 2026" data-i="602">
+          </div><div class="tl-item era-now tl-record" id="tl-617" data-era="war" data-year="2026" data-period="war December 2026" data-i="617">
             <div class="tl-date">14 Dec 2026</div>
             <div class="tl-text">Opposition Leader Netanyahu tells Likud faction that Jerusalem could get a "Muslim mayor" as a result of the new government's reliance on Arab parties; "Moshe Lion will be the first victim" (Israel National News; §4.5C)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-603" data-era="war" data-year="2026" data-period="war December 2026" data-i="603">
+          </div><div class="tl-item era-now tl-record" id="tl-618" data-era="war" data-year="2026" data-period="war December 2026" data-i="618">
             <div class="tl-date">14 Dec 2026</div>
             <div class="tl-text">Eisenkot asks Commission President von der Leyen to shelve EU sanctions; Kallas: new government a "chance for a change"; settlement-trade ban expected to be "parked" (Irish Times; §15.12J)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-604" data-era="war" data-year="2026" data-period="war December 2026" data-i="604">
+          </div><div class="tl-item era-now tl-record" id="tl-619" data-era="war" data-year="2026" data-period="war December 2026" data-i="619">
             <div class="tl-date">14 Dec 2026</div>
             <div class="tl-text">Germany's 7 December submission to the ICJ (Nicaragua v. Germany) calls the Myanmar judgment's "duty to prevent" holding a "clearcut departure" from precedent (The Guardian; §6.13)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-605" data-era="war" data-year="2026" data-period="war December 2026" data-i="605">
+          </div><div class="tl-item era-now tl-record" id="tl-620" data-era="war" data-year="2026" data-period="war December 2026" data-i="620">
             <div class="tl-date">15 Dec 2026</div>
             <div class="tl-text">Lapid receives Kallas in Jerusalem, acknowledges conditions in Gaza "horrific and unbearable", rejects the apartheid charge (Anadolu/Ynet; §15.12J)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-606" data-era="war" data-year="2026" data-period="war December 2026" data-i="606">
+          </div><div class="tl-item era-now tl-record" id="tl-621" data-era="war" data-year="2026" data-period="war December 2026" data-i="621">
             <div class="tl-date">15 Dec 2026</div>
             <div class="tl-text">EHRC takes no further action "at this stage" against the Green Party over the "Zionism is racism" motion, citing the party's assurances on its practical effects and status, and asks it to clarify the motion publicly (Jewish News, BBC, The Guardian, Middle East Eye, Novara Media; §21.10)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-607" data-era="war" data-year="2026" data-period="war December 2026" data-i="607">
+          </div><div class="tl-item era-now tl-record" id="tl-622" data-era="war" data-year="2026" data-period="war December 2026" data-i="622">
             <div class="tl-date">15 Dec 2026</div>
             <div class="tl-text">Westminster Hall debate on the Genocide Convention duty: MPs accuse the Government of "moral cowardice" and "legal complicity" (Lara Bird, SNP); minister Kirsty McNeill reported to accept the duty arises on a "material risk" with no prior legal determination (The National; Great Reporter; §13.3E)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-608" data-era="war" data-year="2026" data-period="war December 2026" data-i="608">
+          </div><div class="tl-item era-now tl-record" id="tl-623" data-era="war" data-year="2026" data-period="war December 2026" data-i="623">
             <div class="tl-date">15 Dec 2026</div>
             <div class="tl-text">Human Rights Watch: Israeli conduct along the "Yellow Line" forces all eight humanitarian organisations it interviewed to suspend or reduce operations; OCHA: restrictions cover 65 per cent of Gaza (HRW, 15 December; §6.14B)</div>
             
-          </div><div class="tl-item era-now tl-context" id="tl-609" data-era="war" data-year="2026" data-period="war December 2026" data-i="609">
+          </div><div class="tl-item era-now tl-context" id="tl-624" data-era="war" data-year="2026" data-period="war December 2026" data-i="624">
             <div class="tl-date">15 December 2026</div>
             <div class="tl-text">Right-wing protest at the Chords Bridge, Jerusalem: Arab bus driver, woman driver and delivery worker attacked to chants of “Death to Arabs”; water cannon; four arrests</div>
             <div class="tl-note">JNS, The Jerusalem Post, NBC, BBC, DW, Ynet; police say a riot, a special investigative team set up (§4.5D).</div>
-          </div><div class="tl-item era-now tl-record" id="tl-610" data-era="war" data-year="2026" data-period="war December 2026" data-i="610">
+          </div><div class="tl-item era-now tl-record" id="tl-625" data-era="war" data-year="2026" data-period="war December 2026" data-i="625">
             <div class="tl-date">16 Dec 2026</div>
             <div class="tl-text">Right-wing rioters block and attack a bus driven by Rami Nassar, an Arab driver, at Kiryat Ata junction, chanting "Death to Arabs"; 10 later 18 arrested; Public Security Minister Golan calls it "Jewish terrorism" (Middle East Monitor; The Times of Israel; Haaretz; Ynet; §4.5F)</div>
             
-          </div><div class="tl-item era-now tl-context" id="tl-611" data-era="war" data-year="2026" data-period="war December 2026" data-i="611">
+          </div><div class="tl-item era-now tl-context" id="tl-626" data-era="war" data-year="2026" data-period="war December 2026" data-i="626">
             <div class="tl-date">16 December 2026</div>
             <div class="tl-text">Prime Minister Eisenkot says the Jerusalem incidents “cross a red line” and pledges the government will protect “Jews and Arabs alike”; Ynet reports further attacks and 10 arrests in the north</div>
             <div class="tl-note">JNS, The Jerusalem Post, BBC, NBC, DW, Ynet; the Telegraph headline “‘Death to Arabs’ protests spread through Jerusalem” is qualified in §4.5D.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-612" data-era="war" data-year="2026" data-period="war December 2026" data-i="612">
+          </div><div class="tl-item era-now tl-context" id="tl-627" data-era="war" data-year="2026" data-period="war December 2026" data-i="627">
             <div class="tl-date">16 December 2026</div>
             <div class="tl-text">Israeli artillery shell strikes UNDOF Position 12A on Mount Hermon, Syria: four Nepalese UN peacekeepers killed, 12 to 15 wounded; Israel calls it an inadvertent strike and opens an inquiry</div>
             <div class="tl-note">BBC, Al Jazeera, Sky News, CNN, The Times of Israel; the shell's purpose and the toll's first reporting (two, then four) are set out in §8.3A.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-613" data-era="war" data-year="2026" data-period="war December 2026" data-i="613">
+          </div><div class="tl-item era-now tl-context" id="tl-628" data-era="war" data-year="2026" data-period="war December 2026" data-i="628">
             <div class="tl-date">16 December 2026</div>
             <div class="tl-text">Israeli artillery kills four Nepalese UN peacekeepers at UNDOF position 12A; NewsCord's analysis finds accident language in 43 of 113 headlines and says the BBC News at Ten led with Israel's version (the bulletin was not obtained)</div>
             <div class="tl-note">BBC News, Al Jazeera, CNN, Sky News, Times of Israel (§8.3A, §15.9E).</div>
-          </div><div class="tl-item era-now tl-context" id="tl-614" data-era="war" data-year="2026" data-period="war December 2026" data-i="614">
+          </div><div class="tl-item era-now tl-context" id="tl-629" data-era="war" data-year="2026" data-period="war December 2026" data-i="629">
             <div class="tl-date">16 December 2026</div>
             <div class="tl-text">Civil Administration Higher Planning Council advances plans for about 3,100 settlement housing units, the first such approval under the Eisenkot government (Peace Now: 3,104; Defence Ministry: 3,028); Defence Minister Lieberman welcomes it: "We are committed to strengthening the settlements"</div>
             <div class="tl-note">Peace Now's release and plan table; Middle East Monitor, The Guardian, Reuters, Times of Israel headlines; the count differs between sources (§9.11).</div>
-          </div><div class="tl-item era-now tl-record" id="tl-615" data-era="war" data-year="2026" data-period="war December 2026" data-i="615">
+          </div><div class="tl-item era-now tl-record" id="tl-630" data-era="war" data-year="2026" data-period="war December 2026" data-i="630">
             <div class="tl-date">17 Dec 2026</div>
             <div class="tl-text">Netanyahu condemns violence at anti-government protests; Haaretz headline: none of the 18 arrested over the northern riots is suspected of the assaults on Arabs (The Times of Israel; i24NEWS; Haaretz; §4.5F)</div>
             
-          </div><div class="tl-item era-now tl-context" id="tl-616" data-era="war" data-year="2026" data-period="war December 2026" data-i="616">
+          </div><div class="tl-item era-now tl-context" id="tl-631" data-era="war" data-year="2026" data-period="war December 2026" data-i="631">
             <div class="tl-date">17 December 2026</div>
             <div class="tl-text">Human Rights Watch: Israeli forces are killing and wounding children near Gaza's "Yellow Line"; at least three children killed near it since the new government took office on 10 December; UNICEF: nearly half of the 340 children killed since the ceasefire died near the line</div>
             <div class="tl-note">HRW, 17 December 2026 (read in full); the UNICEF figure is as HRW cites it; HRW could not verify the source of the fire in one killing (§6.14B).</div>
-          </div><div class="tl-item era-now tl-record" id="tl-617" data-era="war" data-year="2026" data-period="war December 2026" data-i="617">
+          </div><div class="tl-item era-now tl-record" id="tl-632" data-era="war" data-year="2026" data-period="war December 2026" data-i="632">
             <div class="tl-date">18 Dec 2026</div>
             <div class="tl-text">Circulated claim that Cumberbatch and Ruffalo are "absent" from Disney's Avengers: Doomsday cast list: list omission dates from March 2025, before the Wembley concert; no studio statement links it to politics (Disney+; CNA; ComicBookMovie.com; §15.12M)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-618" data-era="war" data-year="2026" data-period="war December 2026" data-i="618">
+          </div><div class="tl-item era-now tl-record" id="tl-633" data-era="war" data-year="2026" data-period="war December 2026" data-i="633">
             <div class="tl-date">19 Dec 2026</div>
             <div class="tl-text">Largest and most violent rally yet against the Eisenkot government (Kaplan Street and the Ayalon Highway, Tel Aviv), called by Netanyahu: "Death to Arabs" chants and attacks on Arab drivers; 43 officers hurt, 45 arrested; Golan calls it "Netanyahu's intifada" (BBC; Al Jazeera; The Times of Israel; Channel 4 News; §4.5G)</div>
             
-          </div><div class="tl-item era-now tl-record" id="tl-619" data-era="war" data-year="2026" data-period="war December 2026" data-i="619">
+          </div><div class="tl-item era-now tl-record" id="tl-634" data-era="war" data-year="2026" data-period="war December 2026" data-i="634">
             <div class="tl-date">20 Dec 2026</div>
             <div class="tl-text">Jerusalem, about 03:30: a crowd looking for Arab drivers surrounds a taxi and lets it pass after the pregnant passenger shouts that she is Jewish (The Times of Israel; Jerusalem Post; dashcam via Eli Kowaz; §4.5H)</div>
             
-          </div><div class="tl-item era-now tl-context" id="tl-620" data-era="war" data-year="2026" data-period="war December 2026" data-i="620">
+          </div><div class="tl-item era-now tl-context" id="tl-635" data-era="war" data-year="2026" data-period="war December 2026" data-i="635">
             <div class="tl-date">21 December 2026</div>
             <div class="tl-text">Netanyahu says he ordered preparations on 9 December for a major strike on Iran and that Eisenkot and Liberman cancelled it; Eisenkot and his party deny it</div>
             <div class="tl-note">JTA/SA Jewish Report, IBTimes UK, Ynetnews, 21-22 December 2026; contested (§4.5K). Walla separately reports a Netanyahu team to bring down the government.</div>
-          </div><div class="tl-item era-now tl-context" id="tl-621" data-era="war" data-year="2026" data-period="war December 2026" data-i="621">
+          </div><div class="tl-item era-now tl-context" id="tl-636" data-era="war" data-year="2026" data-period="war December 2026" data-i="636">
             <div class="tl-date">22 December 2026</div>
             <div class="tl-text">Trump meets Eisenkot at Mar-a-Lago and says there is no immediate plan for military action against Iran; he earlier told Axios Netanyahu is trying to sabotage the new government</div>
             <div class="tl-note">The Media Line and Sydney Morning Herald, 23 December 2026 (§4.5K).</div>
-          </div><div class="tl-item era-now tl-record" id="tl-622" data-era="war" data-year="2026" data-period="war December 2026" data-i="622">
+          </div><div class="tl-item era-now tl-record" id="tl-637" data-era="war" data-year="2026" data-period="war December 2026" data-i="637">
             <div class="tl-date">23 Dec 2026</div>
             <div class="tl-text">Burnham and Eisenkot hold their first call: a "more constructive" UK-Israel relationship and security cooperation, with Gaza's "dire humanitarian situation" raised and no condition or measure stated (No 10; §13.3F)</div>
             
@@ -2883,13 +2943,13 @@
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-flag">
-      <img class="flag-ps" src="../assets/flag-palestine.svg?v=279" alt="Flag of Palestine" loading="lazy" decoding="async">
+      <img class="flag-ps" src="../assets/flag-palestine.svg?v=280" alt="Flag of Palestine" loading="lazy" decoding="async">
       <span class="flag-rule"></span>
     </div>
     <p><strong>Source document:</strong> the report in full — a forensic academic survey applying identical
             evidentiary standards to all actors. Every heading, paragraph, list and table it contains is
             reproduced in the <a href="../index.html#/evidence">Evidence</a> section without omission.</p>
-    <p class="muted" id="footer-stats">349,946 words · 36 parts · 290 sections · 16 tables · 623 chronology entries · 163 documented statements · 909 linked sources · 101 bibliography entries. Casualty time-series: <a href="https://data.techforpalestine.org/" target="_blank" rel="noopener">Tech For Palestine</a> (public domain), 2023-10 – 2026-12.</p>
+    <p class="muted" id="footer-stats">350,629 words · 36 parts · 290 sections · 16 tables · 638 chronology entries · 163 documented statements · 909 linked sources · 101 bibliography entries. Casualty time-series: <a href="https://data.techforpalestine.org/" target="_blank" rel="noopener">Tech For Palestine</a> (public domain), 2023-10 – 2026-12.</p>
     <!-- A record meant to be used in an argument has to be citable in one.
          Filled in by app.js with the route on screen and the date of the data
          it is showing, so a citation copied from here names the version the
