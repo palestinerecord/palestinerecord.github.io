@@ -621,8 +621,7 @@ def h7():
     # The Hansard debates are 10 MB of raw text that stay on the workstation (they are
     # not in the site repository), so the counts the test needs are saved beside the
     # other external data by the full run and read back when the debates are absent,
-    # which is how the nightly refresh runs it. H7 is not one of the published tests;
-    # it is computed so that the false discovery rate is controlled across all of them.
+    # which is how the nightly refresh runs it. 
     snapshot = HERE / "external" / "h7-counts.json"
     files = sorted(glob.glob(str(RAW / "hansard" / "*.json")))
     if files:
@@ -1004,10 +1003,10 @@ def h16():
 
 # ---------------------------------------------------------------- readings
 
-# The tests the dashboard publishes, chosen by the editor.
-PUBLISHED = ["H1b", "H2a", "H2b", "H2c", "H3a", "H3b", "H3c", "H4a", "H4b", "H6a", "H6b", "H8b",
-             "H9a", "H9b", "H10a", "H10b", "H11a", "H11c", "H13", "H14a", "H14b", "H15a", "H15b", "H16a", "H16c",
-             "H17a", "H17b", "H18"]
+# The tests the dashboard publishes: every one that was computed, whichever way it fell.
+PUBLISHED = ["H1a", "H1b", "H2a", "H2b", "H2c", "H3a", "H3b", "H3c", "H4a", "H4b", "H5", "H6a", "H6b", "H7", "H8a", "H8b",
+             "H9a", "H9b", "H10a", "H10b", "H11a", "H11b", "H11c", "H12", "H13", "H14a", "H14b", "H15a", "H15b",
+             "H16a", "H16b", "H16c", "H17a", "H17b", "H18"]
 
 GROUPS = {
     "H1": "Who is killed: age and sex against the population",
@@ -1143,6 +1142,13 @@ def readings():
                   f"{e['value']} times the rate (95% CI {iv(e)}).{verdict}")
     e = T["H18"]["effect"]; s = T["H18"]["statistic"]
     out["H18"] = (f"Women and children are {pct(s['share_now'])} of the identified dead in this war, against {pct(s['share_2014'])} of those killed in 2014: {e['value']} times the share (95% CI {iv(e)}).")
+    eh, d = T["H11b"]["effect"], T["H11b"]["descriptive"]
+    out["H11b"] = (f"In the three months after the crossings were closed in June 2026, the typical food price was {eh['value']:.2f} times that of the three months before "
+                   f"(95% CI {iv(eh, 3)}). No rise can be detected. Prices were about {d['index_before']:.1f} times their pre-war level before the closure and {d['index_after']:.1f} times after it.")
+    eh, st, lag = T["H12"]["effect"], T["H12"]["statistic"], T["H12"]["sensitivity"][0]
+    out["H12"] = (f"Across {st['months']} months, more aid trucks went with lower food prices in the same month, but not clearly enough to rule out chance "
+                  f"(elasticity {eh['value']:.2f}, 95% CI {iv(eh, 3)}). Using the previous month's trucks the link is clearer ({lag['value']:.2f}, 95% CI {iv(lag, 3)}); "
+                  "that was a secondary check, on a short series, and does not show cause.")
     for t_ in TESTS:
         t_["reading"] = out.get(t_["id"], t_.get("reading", ""))
 
@@ -1187,7 +1193,7 @@ def build_primer(T):
             {"head": "Null hypothesis", "text": "The \"nothing is going on\" answer, for example: the ICJ order did not change the daily death rate. It is presumed true until the data make it hard to believe."},
             {"head": "p-value", "text": "How likely data this extreme would be if the null were true. Under 0.05 (5%) rejects the null. It is not the chance the claim is true, and it says nothing about size."},
             {"head": "Effect and interval", "text": "The size of the difference, often a ratio: 1 is no change, 2 is doubled, 0.5 is halved. The 95% interval is the range that chance variation in the data allows; if it includes 1, no change is still possible. It does not include the errors a source can carry (changed definitions, missing days, undercounts), which a sensitivity analysis or a caveat on the entry addresses. A one-sided test gives a one-sided bound, labelled as such."},
-            {"head": "Many tests", "text": "Some tests pass by luck, so each p-value is also adjusted across every test run, including the few not shown on this page and listed under Method (Benjamini-Hochberg, 5%). Both are shown."},
+            {"head": "Many tests", "text": "Some tests pass by luck, so each p-value is also adjusted across every test run, all of which are shown on this page (Benjamini-Hochberg, 5%). Both are shown."},
             {"head": "\"Not rejected\"", "text": "This does not prove the null. It means no change was detected; check the interval for what was ruled out."},
         ],
         "example": f"First ICJ order, 26 January 2024: the rate afterwards was {e3['value']:.3f} times the rate before (95% interval {e3['ci'][0]:.2f} to {e3['ci'][1]:.2f}, adjusted p {T['H3a']['p_adjusted']:.2f}). No detectable change, so the null is not rejected.",
@@ -1450,6 +1456,13 @@ def main():
     h18(people)
     DEPARTURES.append({"test": "H17, H18", "text": "Not pre-registered. Added on 25 December 2026, after the data had been seen, and labelled exploratory. They are included in the false discovery correction. The robustness checks added to H3, H4, H11, H13, H14 and H16 on the same date are sensitivity analyses and change no primary result."})
     robustness()
+    caveats = {
+        "H1a": "Rejecting this null does not show that the killing was targeted at combatants. An excess of men can also come from where men are and what they do (rescue, fetching food and water), and the list covers only the identified dead. H1b tests whether the dead are confined to men of fighting age.",
+        "H5": "A falling share does not show why it fell: changes in the fighting and in how the Ministry compiled its child total can both move it.",
+    }
+    for t in TESTS:
+        if t["id"] in caveats:
+            t["caveat"] = (t.get("caveat", "") + " " + caveats[t["id"]]).strip()
     corr = [t for t in TESTS if t.get("p") is not None]
     rej, padj, _, _ = multipletests([t["p"] for t in corr], alpha=0.05, method="fdr_bh")
     for t, r, q in zip(corr, rej, padj):
@@ -1517,17 +1530,18 @@ def main():
         + (f", adjusted p {qtxt(t_['p_adjusted'])}" if t_.get("p_adjusted") is not None else "")
         for t_ in hidden)
     n_measures = sum(1 for t_ in shown if t_.get("p") is None)
+    not_shown = (f"The other {len(corr) - len(shown_p)} were run and are not shown, so the correction covers them and their results are listed here: {hidden_txt}."
+                 if hidden else "Every test that was run is shown.")
     correction_site = (f"p-values are adjusted for the false discovery rate (Benjamini-Hochberg, 5%) across all {len(corr)} tests with a p-value that were run in the analysis. "
                        f"{len(shown_p)} of them are shown on this page, beside {n_measures} descriptive measures that carry no p-value and are outside the correction. "
-                       f"The other {len(corr) - len(shown_p)} were run and are not shown, so the correction covers them and their results are listed here: {hidden_txt}."
-                       + stricter)
+                       + not_shown + stricter)
     site = {
         "meta": {
             "title": "Statistical tests on the record",
             "description": "Hypothesis tests on the data this dashboard publishes: whether the identified dead are confined to men of fighting age, "
                            "whether killing continued through the ceasefires, whether the ICJ orders changed the daily death rate, the West Bank before and after "
                            "7 October 2023, the integrity of the Ministry of Health named list, recognition of Palestine against governments calling it genocide, the West Bank since the October 2025 ceasefire, "
-                           "and women and children among the dead against 2014.",
+                           "women and children among the dead against 2014, the share of children over time, party and the word genocide in the Commons, sanctions, and food prices against aid trucks.",
             "generated": out["meta"]["generated"],
             "data_to": out["meta"]["data_to"],
             "correction": correction_site,

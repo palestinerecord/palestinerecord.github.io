@@ -32,8 +32,8 @@
      that has to run before first paint. Neither widens the set of origins
      script may be fetched from, which is the part that matters here. -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://cdn.jsdelivr.net https://data.techforpalestine.org https://api.postcodes.io; worker-src 'self' blob:; base-uri 'self'; form-action 'none'; object-src 'none'">
-<link rel="icon" href="../assets/favicon.svg?v=275" type="image/svg+xml">
-<link rel="apple-touch-icon" href="../assets/flag-palestine.svg?v=275">
+<link rel="icon" href="../assets/favicon.svg?v=276" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/flag-palestine.svg?v=276">
 <style>.snapshot-note { max-width: 1280px; margin: 0 auto 28px; padding: 16px 20px;
   border: 1px solid rgba(217,164,65,.35); border-left: 3px solid #d9a441;
   border-radius: 12px; background: rgba(217,164,65,.07); font-size: 14px; line-height: 1.6; }
@@ -66,8 +66,8 @@
 <meta name="twitter:title" content="Tests — the record, put to statistical test · The Documented Record">
 <meta name="twitter:description" content="Hypothesis tests on the data this site publishes: the named list of the dead, who is killed, the ceasefires, the ICJ orders and the West Bank, each with its effect size and confidence interval.">
 <meta name="twitter:image" content="https://palestinerecord.github.io/assets/og/tests.png">
-<link rel="preload" href="../css/style.css?v=275" as="style">
-<link rel="stylesheet" href="../css/style.css?v=275">
+<link rel="preload" href="../css/style.css?v=276" as="style">
+<link rel="stylesheet" href="../css/style.css?v=276">
 <!-- Before the stylesheet paints anything: a reader who chose the light theme
      should not be shown the dark one first. Inline and synchronous by
      necessity; a deferred script runs too late to prevent the flash. -->
@@ -82,7 +82,7 @@
 <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
 <!-- The first screen is painted from this one file; the request should be in
      flight while the parser is still in the head. -->
-<link rel="preload" href="../data/headline.json?v=275" as="fetch" type="application/json" crossorigin="" fetchpriority="high">
+<link rel="preload" href="../data/headline.json?v=276" as="fetch" type="application/json" crossorigin="" fetchpriority="high">
 
 
 
@@ -261,7 +261,7 @@
 
 <header class="topbar">
   <a class="brand" href="../index.html#/overview">
-    <img class="brand-mark flag-ps" src="../assets/flag-palestine.svg?v=275" alt="Flag of Palestine">
+    <img class="brand-mark flag-ps" src="../assets/flag-palestine.svg?v=276" alt="Flag of Palestine">
     <span class="brand-text">
       <strong>The Documented Record</strong>
       <em>Israel &amp; the Occupied Territories · 1917–2026</em>
@@ -325,7 +325,7 @@
       <h3>Start here: what a hypothesis test is</h3>
       <p class="test-reading">A hypothesis test asks whether a pattern in the numbers is real or could be luck. It does not prove a claim directly; it asks whether the data would be too surprising if nothing were going on.</p>
       <dl class="test-facts test-method">
-        <dt>Null hypothesis</dt><dd>The "nothing is going on" answer, for example: the ICJ order did not change the daily death rate. It is presumed true until the data make it hard to believe.</dd><dt>p-value</dt><dd>How likely data this extreme would be if the null were true. Under 0.05 (5%) rejects the null. It is not the chance the claim is true, and it says nothing about size.</dd><dt>Effect and interval</dt><dd>The size of the difference, often a ratio: 1 is no change, 2 is doubled, 0.5 is halved. The 95% interval is the range that chance variation in the data allows; if it includes 1, no change is still possible. It does not include the errors a source can carry (changed definitions, missing days, undercounts), which a sensitivity analysis or a caveat on the entry addresses. A one-sided test gives a one-sided bound, labelled as such.</dd><dt>Many tests</dt><dd>Some tests pass by luck, so each p-value is also adjusted across every test run, including the few not shown on this page and listed under Method (Benjamini-Hochberg, 5%). Both are shown.</dd><dt>"Not rejected"</dt><dd>This does not prove the null. It means no change was detected; check the interval for what was ruled out.</dd>
+        <dt>Null hypothesis</dt><dd>The "nothing is going on" answer, for example: the ICJ order did not change the daily death rate. It is presumed true until the data make it hard to believe.</dd><dt>p-value</dt><dd>How likely data this extreme would be if the null were true. Under 0.05 (5%) rejects the null. It is not the chance the claim is true, and it says nothing about size.</dd><dt>Effect and interval</dt><dd>The size of the difference, often a ratio: 1 is no change, 2 is doubled, 0.5 is halved. The 95% interval is the range that chance variation in the data allows; if it includes 1, no change is still possible. It does not include the errors a source can carry (changed definitions, missing days, undercounts), which a sensitivity analysis or a caveat on the entry addresses. A one-sided test gives a one-sided bound, labelled as such.</dd><dt>Many tests</dt><dd>Some tests pass by luck, so each p-value is also adjusted across every test run, all of which are shown on this page (Benjamini-Hochberg, 5%). Both are shown.</dd><dt>"Not rejected"</dt><dd>This does not prove the null. It means no change was detected; check the interval for what was ruled out.</dd>
       </dl>
       <p class="test-reading" style="margin-top:14px"><b>A worked example.</b> First ICJ order, 26 January 2024: the rate afterwards was 1.006 times the rate before (95% interval 0.81 to 1.25, adjusted p 0.99). No detectable change, so the null is not rejected.</p>
     </div>
@@ -349,7 +349,7 @@
     </div>
         <div class="grid c4">
           <div class="stat blue" data-tone="blue">
-      <div class="val" data-count="28">28</div>
+      <div class="val" data-count="35">35</div>
       <div class="lbl">Tests</div>
       <div class="note">each with its null hypothesis, data, effect size and interval</div>
       
@@ -363,7 +363,7 @@
       
     </div>
           <div class="stat red" data-tone="red">
-      <div class="val" data-count="22">22</div>
+      <div class="val" data-count="25">25</div>
       <div class="lbl">Nulls rejected</div>
       <div class="note">after correction for multiple testing</div>
       
@@ -436,7 +436,25 @@
       
     </div>
         
-        <div class="test-list"><article class="card test-card" id="test-H1b">
+        <div class="test-list"><article class="card test-card" id="test-H1a">
+      <div class="test-head">
+        <span class="test-id">H1a</span>
+        <h3>Age and sex of the dead against the population: indiscriminate pattern</h3>
+        <span class="test-result rejected">null rejected</span>
+      </div>
+      <p class="test-reading">The dead are not distributed as the population is (Cramér's V 0.108). Men aged 20 to 59 appear among the dead at 1.5 to 2.3 times their share of the population; women and girls under 60 at 0.5 to 0.8 times theirs, and children under ten of both sexes at 0.5 to 0.6. People aged 75 and over are over-represented in both sexes (1.3 to 2.7).</p>
+      <p class="test-caveat"><b>Read with care.</b> Rejecting this null does not show that the killing was targeted at combatants. An excess of men can also come from where men are and what they do (rescue, fetching food and water), and the list covers only the identified dead. H1b tests whether the dead are confined to men of fighting age.</p>
+      <dl class="test-facts">
+        <dt>Null hypothesis</dt><dd>The identified dead are distributed across sex and age in proportion to the population of Gaza.</dd>
+        <dt>Data</dt><dd>Ministry of Health named list, 74,794 identified dead; PCBS/UNFPA Gaza Strip population 2023 (2,226,544).</dd>
+        <dt>Test</dt><dd>Chi-square goodness of fit, 34 sex-age cells</dd>
+        <dt>Effect</dt><dd>Cramér's V: <b>0.108</b></dd>
+        <dt>p</dt><dd>&lt; 0.001 · adjusted for false discovery &lt; 0.001</dd>
+        
+        
+        <dt>Report</dt><dd>§6.1</dd>
+      </dl>
+    </article><article class="card test-card" id="test-H1b">
       <div class="test-head">
         <span class="test-id">H1b</span>
         <h3>Age and sex of the dead: pattern confined to men aged 18-59</h3>
@@ -659,6 +677,32 @@
     </article></div>
       </section><section class="section">
         <div class="section-head">
+      <div class="eyebrow">H5</div>
+      <h2>Children as a share of the dead</h2>
+      
+    </div>
+        
+        <div class="test-list"><article class="card test-card" id="test-H5">
+      <div class="test-head">
+        <span class="test-id">H5</span>
+        <h3>The share of children among the dead over time</h3>
+        <span class="test-result rejected">null rejected</span>
+      </div>
+      <p class="test-reading">The share of children among the dead fell over the war: the odds that a person killed was a child fell by a factor of 0.497 a year (95% CI 0.406 to 0.609). The fall holds when the period after November 2024, when the Ministry rarely updated its child total, is excluded (0.423 a year). Children were about two in five of the dead in the first months and about one in four by late 2024. The share fell; the number of children killed kept rising.</p>
+      <p class="test-caveat"><b>Read with care.</b> A falling share does not show why it fell: changes in the fighting and in how the Ministry compiled its child total can both move it.</p>
+      <dl class="test-facts">
+        <dt>Null hypothesis</dt><dd>The share of children among those killed in Gaza did not change over time.</dd>
+        <dt>Data</dt><dd>Ministry of Health cumulative totals on the 119 days a new child total was published (Tech For Palestine), 08 Oct 2023 to 07 Oct 2026; 114 intervals.</dd>
+        <dt>Test</dt><dd>Quasi-binomial regression of the child share in each interval on time (interval midpoint), weighted by deaths</dd>
+        <dt>Effect</dt><dd>Odds ratio per year: <b>0.497</b> (95% CI 0.406 to 0.609)</dd>
+        <dt>p</dt><dd>&lt; 0.001 · adjusted for false discovery &lt; 0.001</dd>
+        <dt>Sensitivity</dt><dd><ul><li>With a break at May 2024: 0.903 (95% CI 0.626 to 1.30), p 0.587</li><li>Intervals ending by 30 November 2024 only, before the child total was updated rarely: 0.423 (95% CI 0.260 to 0.688), p &lt; 0.001</li></ul></dd>
+        
+        <dt>Report</dt><dd>§6.1</dd>
+      </dl>
+    </article></div>
+      </section><section class="section">
+        <div class="section-head">
       <div class="eyebrow">H6</div>
       <h2>Is the named list internally consistent?</h2>
       
@@ -720,12 +764,56 @@
     </article></div>
       </section><section class="section">
         <div class="section-head">
+      <div class="eyebrow">H7</div>
+      <h2>Parliament and the word genocide</h2>
+      
+    </div>
+        
+        <div class="test-list"><article class="card test-card" id="test-H7">
+      <div class="test-head">
+        <span class="test-id">H7</span>
+        <h3>Party and the word "genocide" in Commons debates on Gaza</h3>
+        <span class="test-result muted">null not rejected</span>
+      </div>
+      <p class="test-reading">Share of speaking members who used the word: Labour 23% (60 of 257); Conservative 16% (14 of 85); Liberal Democrat 25% (15 of 60); Labour (Co-op) 22% (7 of 32); Independent 40% (4 of 10); Other parties and independents 41% (14 of 34). The differences are not significant once the false discovery rate is controlled (adjusted p = 0.098; unadjusted 0.083), and Labour and Conservative members do not differ significantly (Fisher p = 0.22). Using the word includes rejecting it.</p>
+      
+      <dl class="test-facts">
+        <dt>Null hypothesis</dt><dd>Among sitting members who spoke in these debates, use of the word is independent of party.</dd>
+        <dt>Data</dt><dd>Full Hansard text of 191 Commons and Westminster Hall debates since 7 October 2023; 478 sitting members spoke.</dd>
+        <dt>Test</dt><dd>Chi-square test of independence across parties with at least 10 speakers, others pooled; Fisher's exact test, Labour against Conservative</dd>
+        <dt>Effect</dt><dd>Cramér's V: <b>0.143</b></dd>
+        <dt>p</dt><dd>0.083 · adjusted for false discovery 0.098</dd>
+        
+        
+        <dt>Report</dt><dd>§13.3A</dd>
+      </dl>
+    </article></div>
+      </section><section class="section">
+        <div class="section-head">
       <div class="eyebrow">H8</div>
       <h2>What states have done</h2>
       
     </div>
         
-        <div class="test-list"><article class="card test-card" id="test-H8b">
+        <div class="test-list"><article class="card test-card" id="test-H8a">
+      <div class="test-head">
+        <span class="test-id">H8a</span>
+        <h3>Recognition of Palestine and sanctions</h3>
+        <span class="test-result rejected">null rejected</span>
+      </div>
+      <p class="test-reading">States that recognise Palestine are less likely, not more, to impose one of the recorded sanctions: 20 of 157 recognising states against 13 of 36 that do not (odds ratio 0.26). The recorded measures are European and other Western ones. Several of the states taking them, among them Germany, Italy and the Netherlands, do not recognise Palestine, while most recognising states are in Africa, Asia and Latin America and have taken none of these measures. The association reflects region, and the test cannot separate the two.</p>
+      <p class="test-caveat"><b>Read with care.</b> The association reflects region: the recorded measures are mostly European and Western, and the test cannot separate recognition from region.</p>
+      <dl class="test-facts">
+        <dt>Null hypothesis</dt><dd>Whether a UN member state imposes a recorded sanction is independent of whether it recognises Palestine.</dd>
+        <dt>Data</dt><dd>World positions dataset, 193 UN member states.</dd>
+        <dt>Test</dt><dd>Fisher's exact test</dd>
+        <dt>Effect</dt><dd>Odds ratio: <b>0.260</b> (95% CI 0.113 to 0.590)</dd>
+        <dt>p</dt><dd>0.002 · adjusted for false discovery 0.003</dd>
+        
+        
+        <dt>Report</dt><dd>§15.4</dd>
+      </dl>
+    </article><article class="card test-card" id="test-H8b">
       <div class="test-head">
         <span class="test-id">H8b</span>
         <h3>Recognition of Palestine and calling it genocide</h3>
@@ -874,6 +962,24 @@
         <dt>Sources</dt><dd><ul><li><a href="https://data.humdata.org/dataset/state-of-palestine-price-of-basic-commodities-in-gaza" rel="noopener">State of Palestine: Prices of Basic Commodities in Gaza</a> — Palestinian Central Bureau of Statistics (HDX), updated 13 September 2026</li></ul></dd>
         <dt>Report</dt><dd>§6.3</dd>
       </dl>
+    </article><article class="card test-card" id="test-H11b">
+      <div class="test-head">
+        <span class="test-id">H11b</span>
+        <h3>The closure of the crossings in June 2026 and food prices in Gaza</h3>
+        <span class="test-result muted">null not rejected</span>
+      </div>
+      <p class="test-reading">In the three months after the crossings were closed in June 2026, the typical food price was 0.94 times that of the three months before (95% CI 0.788 to 1.13). No rise can be detected. Prices were about 2.1 times their pre-war level before the closure and 2.0 times after it.</p>
+      
+      <dl class="test-facts">
+        <dt>Null hypothesis</dt><dd>Food prices in the three months after the crossings were closed (June-August 2026) were the same as in the three months before (March-May 2026).</dd>
+        <dt>Data</dt><dd>PCBS monthly prices in Gaza of 32 food items with a complete series (COICOP division 01), November 2023 to August 2026.</dd>
+        <dt>Test</dt><dd>Regression of log price on a period indicator with item fixed effects, errors clustered by item</dd>
+        <dt>Effect</dt><dd>Price ratio, after against before: <b>0.944</b> (95% CI 0.788 to 1.13)</dd>
+        <dt>p</dt><dd>0.535 · adjusted for false discovery 0.571</dd>
+        <dt>Sensitivity</dt><dd><ul><li>Exact permutation of the six monthly index values (smallest possible p is 0.1): 0.944, p 0.300</li></ul></dd>
+        <dt>Sources</dt><dd><ul><li><a href="https://data.humdata.org/dataset/state-of-palestine-price-of-basic-commodities-in-gaza" rel="noopener">State of Palestine: Prices of Basic Commodities in Gaza</a> — Palestinian Central Bureau of Statistics (HDX), updated 13 September 2026</li></ul></dd>
+        <dt>Report</dt><dd>§6.3</dd>
+      </dl>
     </article><article class="card test-card" id="test-H11c">
       <div class="test-head">
         <span class="test-id">H11c</span>
@@ -890,6 +996,32 @@
         <dt>p</dt><dd>&lt; 0.001 · adjusted for false discovery &lt; 0.001</dd>
         <dt>Sensitivity</dt><dd><ul><li>Original t-test, months treated as independent: 3.16 (95% CI 2.60 to 3.85), p &lt; 0.001</li></ul></dd>
         
+        <dt>Report</dt><dd>§6.3</dd>
+      </dl>
+    </article></div>
+      </section><section class="section">
+        <div class="section-head">
+      <div class="eyebrow">H12</div>
+      <h2>Aid trucks and food prices</h2>
+      
+    </div>
+        
+        <div class="test-list"><article class="card test-card" id="test-H12">
+      <div class="test-head">
+        <span class="test-id">H12</span>
+        <h3>Aid trucks entering Gaza and food prices</h3>
+        <span class="test-result muted">null not rejected</span>
+      </div>
+      <p class="test-reading">Across 14 months, more aid trucks went with lower food prices in the same month, but not clearly enough to rule out chance (elasticity -0.39, 95% CI -0.827 to 0.0417). Using the previous month's trucks the link is clearer (-0.62, 95% CI -0.894 to -0.35); that was a secondary check, on a short series, and does not show cause.</p>
+      
+      <dl class="test-facts">
+        <dt>Null hypothesis</dt><dd>Food prices in Gaza do not vary with the number of aid trucks entering.</dd>
+        <dt>Data</dt><dd>UNRWA supply tracking of trucks entering Gaza (HDX), 2023-11 to 2024-12, 14 whole months; PCBS food price index as H11.</dd>
+        <dt>Test</dt><dd>Regression of the log food price index on log monthly trucks, Newey-West errors (lag 2)</dd>
+        <dt>Effect</dt><dd>Elasticity: % change in food prices per 1% more trucks: <b>-0.392</b> (95% CI -0.827 to 0.0417)</dd>
+        <dt>p</dt><dd>0.076 · adjusted for false discovery 0.094</dd>
+        <dt>Sensitivity</dt><dd><ul><li>Trucks in the previous month: -0.622 (95% CI -0.894 to -0.350), p &lt; 0.001</li></ul></dd>
+        <dt>Sources</dt><dd><ul><li><a href="https://data.humdata.org/dataset/state-of-palestine-gaza-aid-truck-data" rel="noopener">State of Palestine: Gaza Supplies and Dispatch Tracking</a> — UNRWA (HDX), 21 October 2023 to 16 January 2025</li></ul></dd>
         <dt>Report</dt><dd>§6.3</dd>
       </dl>
     </article></div>
@@ -1083,6 +1215,24 @@
         <dt>Sources</dt><dd><ul><li><a href="https://www.btselem.org/press_releases/20090909" rel="noopener">Fatality figures</a> — B'Tselem, </li></ul></dd>
         <dt>Report</dt><dd>§10</dd>
       </dl>
+    </article><article class="card test-card" id="test-H16b">
+      <div class="test-head">
+        <span class="test-id">H16b</span>
+        <h3>Palestinians killed who took no part in hostilities: Pillar of Defense, 2012</h3>
+        <span class="test-result muted">null not rejected</span>
+      </div>
+      <p class="test-reading">Of those killed whose status B'Tselem could determine, 56% took no part in the hostilities (one-sided 95% lower bound 49%).</p>
+      
+      <dl class="test-facts">
+        <dt>Null hypothesis</dt><dd>No more than half of the Palestinians killed by Israeli forces, of those whose status B'Tselem could determine, took no part in the hostilities.</dd>
+        <dt>Data</dt><dd>B'Tselem: 87 took no part, 69 took part, 11 undetermined (left out).</dd>
+        <dt>Test</dt><dd>Exact binomial test against one half (one-sided)</dd>
+        <dt>Effect</dt><dd>Share who took no part in hostilities: <b>0.558</b> (one-sided 95% lower bound 0.489)</dd>
+        <dt>p</dt><dd>0.087 · adjusted for false discovery 0.099</dd>
+        
+        
+        <dt>Report</dt><dd>§10</dd>
+      </dl>
     </article><article class="card test-card" id="test-H16c">
       <div class="test-head">
         <span class="test-id">H16c</span>
@@ -1182,7 +1332,7 @@
     </div>
         <div class="card test-card">
           <dl class="test-facts test-method">
-            <dt>Tests</dt><dd>Counts are modelled as negative binomial, after a likelihood-ratio test rejected the Poisson model in every series where it was applied. Time series use Newey-West standard errors with a lag of seven days. Rates are compared with the exact conditional test for two Poisson rates. Two-by-two tables use Fisher's exact test.</dd><dt>Multiple testing</dt><dd>p-values are adjusted for the false discovery rate (Benjamini-Hochberg, 5%) across all 32 tests with a p-value that were run in the analysis. 25 of them are shown on this page, beside 3 descriptive measures that carry no p-value and are outside the correction. The other 7 were run and are not shown, so the correction covers them and their results are listed here: H1a (Age and sex of the dead against the population: indiscriminate pattern) null rejected, adjusted p &lt; 0.001; H5 (The share of children among the dead over time) null rejected, adjusted p &lt; 0.001; H7 (Party and the word "genocide" in Commons debates on Gaza) null not rejected, adjusted p 0.0538; H8a (Recognition of Palestine and sanctions) null rejected, adjusted p 0.00289; H11b (The closure of the crossings in June 2026 and food prices in Gaza) null not rejected, adjusted p 0.571; H12 (Aid trucks entering Gaza and food prices) null not rejected, adjusted p 0.0906; H16b (Palestinians killed who took no part in hostilities: Pillar of Defense, 2012) null not rejected, adjusted p 0.099. As a check, 25 of the 25 rejections also survive the stricter Holm correction for any false positive at all, and 25 survive Benjamini-Yekutieli, which allows for tests that depend on one another. Both raw and adjusted p-values are reported.</dd><dt>Caution</dt><dd>A change in a series at a dated event is an association, not proof that the event caused it. Tests on the named list inherit any bias in who has been identified, and the intervals cover sampling variation only, not the changes of source, missing days and undercounts the entries describe.</dd><dt>What the tests are not</dt><dd>A test of a ceasefire or a court order measures whether the death rate changed around a date, not why. A test on the named list measures the list as published, not the deaths it does not contain: the 174 counted dead who have not been identified, and the dead still under the rubble, are outside it.</dd><dt>What the intervals cover</dt><dd>A confidence interval describes sampling variation: how much the estimate would move if the same process were observed again. It does not cover the errors a source can carry: a changed definition, a missing day, an undercount, or the comparison of figures collected differently. Where a test depends on one of those, its entry says so, and a sensitivity analysis or a caveat states what survives it. A one-sided test gives a one-sided bound, labelled as a lower or an upper bound and not as a two-sided interval.</dd><dt>Windows</dt><dd>Each test uses the latest data its source publishes, so the windows end on different dates. The daily-series tests (H2, H3) run to 24 December 2026 and the named list (H6) is checked to the same date; the food-price tests (H11) end with the August 2026 PCBS release; the satellite measure (H15) ends at the latest UNOSAT assessment, 16 June 2026, which is why the ceasefire count of destroyed buildings stops four months before the death-rate test; detention and journalists (H13, H14) are at 30 June 2026; and the settler, Area C and earlier-war tests (H9, H10, H16) use the fixed periods their sources report. Tests with different end dates are not comparable with one another.</dd><dt>Limits</dt><dd>The tests are only as good as the data. The Ministry of Health's daily series changed source during the war (to the Government Media Office from 11 November 2023, and back), carries days on which no report was issued, and, from 2025, separates new killings from bodies recovered only on some days. The named list covers the identified dead only. The population baseline is the PCBS projection for 2023, before the war. Where a test depends on one of these weaknesses, its entry says so, and a sensitivity analysis tests whether the result survives it.</dd>
+            <dt>Tests</dt><dd>Counts are modelled as negative binomial, after a likelihood-ratio test rejected the Poisson model in every series where it was applied. Time series use Newey-West standard errors with a lag of seven days. Rates are compared with the exact conditional test for two Poisson rates. Two-by-two tables use Fisher's exact test.</dd><dt>Multiple testing</dt><dd>p-values are adjusted for the false discovery rate (Benjamini-Hochberg, 5%) across all 32 tests with a p-value that were run in the analysis. 32 of them are shown on this page, beside 3 descriptive measures that carry no p-value and are outside the correction. Every test that was run is shown. As a check, 25 of the 25 rejections also survive the stricter Holm correction for any false positive at all, and 25 survive Benjamini-Yekutieli, which allows for tests that depend on one another. Both raw and adjusted p-values are reported.</dd><dt>Caution</dt><dd>A change in a series at a dated event is an association, not proof that the event caused it. Tests on the named list inherit any bias in who has been identified, and the intervals cover sampling variation only, not the changes of source, missing days and undercounts the entries describe.</dd><dt>What the tests are not</dt><dd>A test of a ceasefire or a court order measures whether the death rate changed around a date, not why. A test on the named list measures the list as published, not the deaths it does not contain: the 174 counted dead who have not been identified, and the dead still under the rubble, are outside it.</dd><dt>What the intervals cover</dt><dd>A confidence interval describes sampling variation: how much the estimate would move if the same process were observed again. It does not cover the errors a source can carry: a changed definition, a missing day, an undercount, or the comparison of figures collected differently. Where a test depends on one of those, its entry says so, and a sensitivity analysis or a caveat states what survives it. A one-sided test gives a one-sided bound, labelled as a lower or an upper bound and not as a two-sided interval.</dd><dt>Windows</dt><dd>Each test uses the latest data its source publishes, so the windows end on different dates. The daily-series tests (H2, H3) run to 24 December 2026 and the named list (H6) is checked to the same date; the food-price tests (H11) end with the August 2026 PCBS release; the satellite measure (H15) ends at the latest UNOSAT assessment, 16 June 2026, which is why the ceasefire count of destroyed buildings stops four months before the death-rate test; detention and journalists (H13, H14) are at 30 June 2026; and the settler, Area C and earlier-war tests (H9, H10, H16) use the fixed periods their sources report. Tests with different end dates are not comparable with one another.</dd><dt>Limits</dt><dd>The tests are only as good as the data. The Ministry of Health's daily series changed source during the war (to the Government Media Office from 11 November 2023, and back), carries days on which no report was issued, and, from 2025, separates new killings from bodies recovered only on some days. The named list covers the identified dead only. The population baseline is the PCBS projection for 2023, before the war. Where a test depends on one of these weaknesses, its entry says so, and a sensitivity analysis tests whether the result survives it.</dd>
           </dl>
         </div>
         <p class="chart-note" style="margin-top:18px"><a href="../data/tests.json">data/tests.json</a> · recomputed from the live feeds every night; this version was generated 2026-12-25 from data to 2026-12-24. The script is <a href="../analysis/run_tests.py">analysis/run_tests.py</a>.</p>
@@ -1192,7 +1342,7 @@
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-flag">
-      <img class="flag-ps" src="../assets/flag-palestine.svg?v=275" alt="Flag of Palestine" loading="lazy" decoding="async">
+      <img class="flag-ps" src="../assets/flag-palestine.svg?v=276" alt="Flag of Palestine" loading="lazy" decoding="async">
       <span class="flag-rule"></span>
     </div>
     <p><strong>Source document:</strong> the report in full — a forensic academic survey applying identical
