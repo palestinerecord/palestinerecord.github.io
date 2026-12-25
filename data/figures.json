@@ -59,6 +59,13 @@
    "series": "west_bank.cumulative_settler_attacks"
   },
   {
+   "label": "Settler attacks in 2026",
+   "value": 2650,
+   "note": "More than; to mid-December 2026, the highest annual total on record",
+   "source": "OCHA, via UN spokesperson, 23 December 2026",
+   "ref": "§9.13"
+  },
+  {
    "label": "Settlers in occupied territory",
    "value": 700000,
    "note": "West Bank and East Jerusalem",

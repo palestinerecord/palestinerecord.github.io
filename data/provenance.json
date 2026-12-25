@@ -44,7 +44,7 @@
     "id": "un",
     "label": "United Nations bodies",
     "sources": 22,
-    "claims": 125
+    "claims": 126
    },
    {
     "id": "international-court",
@@ -91,8 +91,8 @@
   ]
  },
  "summary": {
-  "claims": 598,
-  "attributed": 496,
+  "claims": 599,
+  "attributed": 497,
   "unattributed": 102,
   "sources": 127,
   "origins": 14,
@@ -108,7 +108,7 @@
     "palestinian-ngo"
    ],
    "note": "The commonest objection to this record is that the casualty figures come from the Gaza Ministry of Health. This removes the ministry, the Palestinian Central Bureau of Statistics, WAFA and every Palestinian human rights organisation.",
-   "stands": 466,
+   "stands": 467,
    "falls": 30,
    "share": 94.0
   },
@@ -122,7 +122,7 @@
     "israeli-media"
    ],
    "note": "The mirror objection, that Israeli critics of the state are unrepresentative. This removes B'Tselem, Yesh Din, Breaking the Silence, Haaretz, the Israeli courts and the military’s own statements.",
-   "stands": 416,
+   "stands": 417,
    "falls": 80,
    "share": 83.9
   },
@@ -134,8 +134,8 @@
    ],
    "note": "The objection that UN bodies are institutionally hostile. This removes OCHA, UNRWA, the WHO, the Commission of Inquiry, the Special Rapporteurs and the IPC.",
    "stands": 428,
-   "falls": 68,
-   "share": 86.3
+   "falls": 69,
+   "share": 86.1
   },
   {
    "id": "no-ngo",
@@ -146,9 +146,9 @@
     "israeli-ngo"
    ],
    "note": "The objection that the NGO sector campaigns rather than reports. This removes Amnesty, Human Rights Watch and every organisation of that kind on any side.",
-   "stands": 392,
+   "stands": 393,
    "falls": 104,
-   "share": 79.0
+   "share": 79.1
   },
   {
    "id": "israeli-western-only",
@@ -162,8 +162,8 @@
    ],
    "note": "The hardest test the record can be put to: nothing Palestinian, nothing from the UN, nothing from an NGO. What is left is the Israeli state, the Israeli press, Israeli human rights organisations, Western states, Western courts, Western universities and the Western press.",
    "stands": 295,
-   "falls": 201,
-   "share": 59.5
+   "falls": 202,
+   "share": 59.4
   }
  ],
  "sources": [
@@ -181,7 +181,7 @@
    "kind": "un",
    "origin": "un",
    "origin_label": "United Nations bodies",
-   "claims": 43
+   "claims": 44
   },
   {
    "id": "times-of-israel",
@@ -1187,7 +1187,7 @@
  "files": [
   {
    "file": "figures.json",
-   "claims": 70
+   "claims": 71
   },
   {
    "file": "statements.json",
@@ -1329,6 +1329,20 @@
   {
    "file": "figures.json",
    "path": "headline[6]",
+   "label": "Settler attacks in 2026",
+   "value": 2650,
+   "numeric": true,
+   "ref": "§9.13",
+   "date": "",
+   "source_text": "OCHA, via UN spokesperson, 23 December 2026",
+   "sources": [
+    "ocha"
+   ],
+   "id": "figures-settler-attacks-in-2026"
+  },
+  {
+   "file": "figures.json",
+   "path": "headline[7]",
    "label": "Settlers in occupied territory",
    "value": 700000,
    "numeric": true,
@@ -1342,7 +1356,7 @@
   },
   {
    "file": "figures.json",
-   "path": "headline[7]",
+   "path": "headline[8]",
    "label": "States recognising Palestine",
    "value": 157,
    "numeric": true,
