@@ -3,15 +3,23 @@
   <title>The Documented Record — revisions</title>
   <subtitle>Every dated change to the record, in the words of the record itself. Figures move because the bodies that count them publish again; findings are added as courts and commissions make them.</subtitle>
   <id>tag:palestinerecord.github.io,2026:feed</id>
-  <updated>2026-12-25T00:00:00Z</updated>
+  <updated>2026-12-26T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://palestinerecord.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
   <author><name>Dr. Usman Kayani</name></author>
   <rights>The record cites its sources; each source carries its own terms.</rights>
   <generator uri="https://palestinerecord.github.io/">prerender.py</generator>
   <entry>
+    <title>added §21.15 on the conflation of Jewish identity with the Israeli state in both directions, with Molly Crabapple's position from her own in</title>
+    <id>tag:palestinerecord.github.io,2026-12-26:revision-0</id>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <published>2026-12-26T00:00:00Z</published>
+    <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
+    <content type="text">added §21.15 on the conflation of Jewish identity with the Israeli state in both directions, with Molly Crabapple's position from her own interview, and on Hebrew statements set against an English denial, with Israel's position.</content>
+  </entry>
+  <entry>
     <title>added §9.12, the Border Police photograph with Siham Tantash in Beit Hanina and the police response, and §9.13, OCHA's record settler-attack</title>
-    <id>tag:palestinerecord.github.io,2026-12-25:revision-0</id>
+    <id>tag:palestinerecord.github.io,2026-12-25:revision-1</id>
     <updated>2026-12-25T00:00:00Z</updated>
     <published>2026-12-25T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -19,7 +27,7 @@
   </entry>
   <entry>
     <title>added to Part VI the Christmas Eve strike beside the Holy Family Church in Gaza City, with the Israeli military's account.</title>
-    <id>tag:palestinerecord.github.io,2026-12-25:revision-1</id>
+    <id>tag:palestinerecord.github.io,2026-12-25:revision-2</id>
     <updated>2026-12-25T00:00:00Z</updated>
     <published>2026-12-25T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -27,7 +35,7 @@
   </entry>
   <entry>
     <title>added to §10.7 the Commission chair's figures on child malnutrition deaths and amputations.</title>
-    <id>tag:palestinerecord.github.io,2026-12-25:revision-2</id>
+    <id>tag:palestinerecord.github.io,2026-12-25:revision-3</id>
     <updated>2026-12-25T00:00:00Z</updated>
     <published>2026-12-25T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -35,7 +43,7 @@
   </entry>
   <entry>
     <title>maintenance.</title>
-    <id>tag:palestinerecord.github.io,2026-12-25:revision-3</id>
+    <id>tag:palestinerecord.github.io,2026-12-25:revision-4</id>
     <updated>2026-12-25T00:00:00Z</updated>
     <published>2026-12-25T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -43,7 +51,7 @@
   </entry>
   <entry>
     <title>Added a defence lawyer's account of prisoner abuse (§10.3C), a treating doctor's account of what children said (§10.7C), Vanessa Redgrave's </title>
-    <id>tag:palestinerecord.github.io,2026-12-24:revision-4</id>
+    <id>tag:palestinerecord.github.io,2026-12-24:revision-5</id>
     <updated>2026-12-24T00:00:00Z</updated>
     <published>2026-12-24T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -51,7 +59,7 @@
   </entry>
   <entry>
     <title>added §10.3D, Mosab Abu Toha's account of his detention and the "prisoner"/"hostage" question, with the dispute over his earlier posts.</title>
-    <id>tag:palestinerecord.github.io,2026-12-24:revision-5</id>
+    <id>tag:palestinerecord.github.io,2026-12-24:revision-6</id>
     <updated>2026-12-24T00:00:00Z</updated>
     <published>2026-12-24T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -59,7 +67,7 @@
   </entry>
   <entry>
     <title>added §13.3F, the first Burnham-Eisenkot call measured against British conduct, with the counter-argument and the limits of the complicity c</title>
-    <id>tag:palestinerecord.github.io,2026-12-24:revision-6</id>
+    <id>tag:palestinerecord.github.io,2026-12-24:revision-7</id>
     <updated>2026-12-24T00:00:00Z</updated>
     <published>2026-12-24T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -67,7 +75,7 @@
   </entry>
   <entry>
     <title>added to §23.3 Omer Bartov's remarks on Zionism as state ideology (New Yorker Radio Hour clip).</title>
-    <id>tag:palestinerecord.github.io,2026-12-24:revision-7</id>
+    <id>tag:palestinerecord.github.io,2026-12-24:revision-8</id>
     <updated>2026-12-24T00:00:00Z</updated>
     <published>2026-12-24T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -75,7 +83,7 @@
   </entry>
   <entry>
     <title>added §18.11, Hamas and the Jews: the 1988 Covenant and the 2017 document.</title>
-    <id>tag:palestinerecord.github.io,2026-12-24:revision-8</id>
+    <id>tag:palestinerecord.github.io,2026-12-24:revision-9</id>
     <updated>2026-12-24T00:00:00Z</updated>
     <published>2026-12-24T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -83,7 +91,7 @@
   </entry>
   <entry>
     <title>added to §19.9 the Barak birthday letter with a signed map of Israel, and Deepak Chopra's 2017 invitation to Epstein to visit Israel.</title>
-    <id>tag:palestinerecord.github.io,2026-12-24:revision-9</id>
+    <id>tag:palestinerecord.github.io,2026-12-24:revision-10</id>
     <updated>2026-12-24T00:00:00Z</updated>
     <published>2026-12-24T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -91,7 +99,7 @@
   </entry>
   <entry>
     <title>Added §4.5K: Walla's report of a Netanyahu team to bring down the government, the disputed Iran strike order of 9 December, and the Eisenkot</title>
-    <id>tag:palestinerecord.github.io,2026-12-23:revision-10</id>
+    <id>tag:palestinerecord.github.io,2026-12-23:revision-11</id>
     <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-12-23T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -99,7 +107,7 @@
   </entry>
   <entry>
     <title>§18.6 adds Novara Media's charge that the BBC omitted the Hannibal Directive, the BBC's reply, and NewsCord's October 2026 count of 32 outle</title>
-    <id>tag:palestinerecord.github.io,2026-12-23:revision-11</id>
+    <id>tag:palestinerecord.github.io,2026-12-23:revision-12</id>
     <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-12-23T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -107,7 +115,7 @@
   </entry>
   <entry>
     <title>Rebuttal 28 added, on a post on X stating that Jews can live in peace only when Islam has been eradicated: the historical record of Jewish l</title>
-    <id>tag:palestinerecord.github.io,2026-12-23:revision-12</id>
+    <id>tag:palestinerecord.github.io,2026-12-23:revision-13</id>
     <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-12-23T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -115,7 +123,7 @@
   </entry>
   <entry>
     <title>§3.5D adds the Guardian's Tel Aviv voter interview of 24 October 2026 (an unnamed woman calling for Gaza to be carpet bombed and its people </title>
-    <id>tag:palestinerecord.github.io,2026-12-23:revision-13</id>
+    <id>tag:palestinerecord.github.io,2026-12-23:revision-14</id>
     <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-12-23T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -123,7 +131,7 @@
   </entry>
   <entry>
     <title>§15.9F added on the 23 May 2025 strike that killed nine of Dr Alaa al-Najjar's children, Dr Tanya Haj Hassan's BBC interview, and the BBC's </title>
-    <id>tag:palestinerecord.github.io,2026-12-23:revision-14</id>
+    <id>tag:palestinerecord.github.io,2026-12-23:revision-15</id>
     <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-12-23T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -131,7 +139,7 @@
   </entry>
   <entry>
     <title>§4.3 adds Hebron's Old City (Area H2): B'Tselem's account of movement restrictions, settler and security-force violence and the exodus of re</title>
-    <id>tag:palestinerecord.github.io,2026-12-23:revision-15</id>
+    <id>tag:palestinerecord.github.io,2026-12-23:revision-16</id>
     <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-12-23T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -139,7 +147,7 @@
   </entry>
   <entry>
     <title>§14.3A adds B'Tselem Executive Director Yuli Novak's first-person account of apartheid and genocide (Zeteo, 15 January 2026).</title>
-    <id>tag:palestinerecord.github.io,2026-12-23:revision-16</id>
+    <id>tag:palestinerecord.github.io,2026-12-23:revision-17</id>
     <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-12-23T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -147,7 +155,7 @@
   </entry>
   <entry>
     <title>§13.9D adds Hackney Council's removal of Cllr Brenda Puech's keffiyeh portrait after a UK Lawyers for Israel complaint, and her claim for ju</title>
-    <id>tag:palestinerecord.github.io,2026-12-23:revision-17</id>
+    <id>tag:palestinerecord.github.io,2026-12-23:revision-18</id>
     <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-12-23T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -155,7 +163,7 @@
   </entry>
   <entry>
     <title>§18.6 adds the "stand down" question raised by Charlie Kirk in October 2023, with no evidence found of any such order, and notes the state c</title>
-    <id>tag:palestinerecord.github.io,2026-12-23:revision-18</id>
+    <id>tag:palestinerecord.github.io,2026-12-23:revision-19</id>
     <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-12-23T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -163,7 +171,7 @@
   </entry>
   <entry>
     <title>§23.3 adds Benjamin Moser's Zeteo interview (20 October 2026) rejecting the "many Zionisms" argument, with the counter-position.</title>
-    <id>tag:palestinerecord.github.io,2026-12-23:revision-19</id>
+    <id>tag:palestinerecord.github.io,2026-12-23:revision-20</id>
     <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-12-23T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -171,7 +179,7 @@
   </entry>
   <entry>
     <title>§23.3 now states the record's finding on Zionism as realised, with its evidence and its scope.</title>
-    <id>tag:palestinerecord.github.io,2026-12-23:revision-20</id>
+    <id>tag:palestinerecord.github.io,2026-12-23:revision-21</id>
     <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-12-23T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -179,7 +187,7 @@
   </entry>
   <entry>
     <title>§23.3's finding now states that Zionism as realised is racism in the ICERD sense, as argued at §21.12.</title>
-    <id>tag:palestinerecord.github.io,2026-12-23:revision-21</id>
+    <id>tag:palestinerecord.github.io,2026-12-23:revision-22</id>
     <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-12-23T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -187,7 +195,7 @@
   </entry>
   <entry>
     <title>§1.0 adds Herzl's "Palestine or Argentine?" passage, checked against the text, with Benjamin Moser's observation on it.</title>
-    <id>tag:palestinerecord.github.io,2026-12-23:revision-22</id>
+    <id>tag:palestinerecord.github.io,2026-12-23:revision-23</id>
     <updated>2026-12-23T00:00:00Z</updated>
     <published>2026-12-23T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -195,7 +203,7 @@
   </entry>
   <entry>
     <title>Withdrawal as the precondition for reconstruction (Part III, §3.2): General Assembly resolution ES-10/24 and its expired twelve-month period</title>
-    <id>tag:palestinerecord.github.io,2026-12-22:revision-23</id>
+    <id>tag:palestinerecord.github.io,2026-12-22:revision-24</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <published>2026-12-22T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -203,7 +211,7 @@
   </entry>
   <entry>
     <title>Added §4.5I from an Owen Jones video: the Gilad and Shiffer article in Ynetnews and the Bergman article in Yedioth Ahronoth warning of civil</title>
-    <id>tag:palestinerecord.github.io,2026-12-22:revision-24</id>
+    <id>tag:palestinerecord.github.io,2026-12-22:revision-25</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <published>2026-12-22T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -211,7 +219,7 @@
   </entry>
   <entry>
     <title>Added §4.5J, an Al Jazeera report of a Tel Aviv classroom argument about Palestinian prisoners and Arabs (single outlet, not independently c</title>
-    <id>tag:palestinerecord.github.io,2026-12-22:revision-25</id>
+    <id>tag:palestinerecord.github.io,2026-12-22:revision-26</id>
     <updated>2026-12-22T00:00:00Z</updated>
     <published>2026-12-22T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -219,7 +227,7 @@
   </entry>
   <entry>
     <title>A circulated claim that West Bank churches "remained intact during 1,000 years of Muslim rule" and were burned down in "70 years of Jewish r</title>
-    <id>tag:palestinerecord.github.io,2026-12-03:revision-26</id>
+    <id>tag:palestinerecord.github.io,2026-12-03:revision-27</id>
     <updated>2026-12-03T00:00:00Z</updated>
     <published>2026-12-03T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -227,7 +235,7 @@
   </entry>
   <entry>
     <title>Gadi Eisenkot's reported statements on a Palestinian state, settlements, settler violence and the Dahiya Doctrine, set against the Zeteo art</title>
-    <id>tag:palestinerecord.github.io,2026-12-03:revision-27</id>
+    <id>tag:palestinerecord.github.io,2026-12-03:revision-28</id>
     <updated>2026-12-03T00:00:00Z</updated>
     <published>2026-12-03T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -235,7 +243,7 @@
   </entry>
   <entry>
     <title>MSF's statement of 1 December 2026 urging Israel to lift the blockade and the second winter storm of 2 December (Channel 4 News, MSF, Al Jaz</title>
-    <id>tag:palestinerecord.github.io,2026-12-03:revision-28</id>
+    <id>tag:palestinerecord.github.io,2026-12-03:revision-29</id>
     <updated>2026-12-03T00:00:00Z</updated>
     <published>2026-12-03T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -243,7 +251,7 @@
   </entry>
   <entry>
     <title>Defence Minister Katz's allegation that Iran is developing chemical-warhead missiles (24 November and 3 December 2026), with Iran's denial, </title>
-    <id>tag:palestinerecord.github.io,2026-12-03:revision-29</id>
+    <id>tag:palestinerecord.github.io,2026-12-03:revision-30</id>
     <updated>2026-12-03T00:00:00Z</updated>
     <published>2026-12-03T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -251,7 +259,7 @@
   </entry>
   <entry>
     <title>The IHRA definition in English schools: the Bell review of 21 October 2026 and the government's acceptance of all 27 recommendations, includ</title>
-    <id>tag:palestinerecord.github.io,2026-12-02:revision-30</id>
+    <id>tag:palestinerecord.github.io,2026-12-02:revision-31</id>
     <updated>2026-12-02T00:00:00Z</updated>
     <published>2026-12-02T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
@@ -259,7 +267,7 @@
   </entry>
   <entry>
     <title>Current edition.</title>
-    <id>tag:palestinerecord.github.io,2026-10-14:revision-31</id>
+    <id>tag:palestinerecord.github.io,2026-10-14:revision-32</id>
     <updated>2026-10-14T00:00:00Z</updated>
     <published>2026-10-14T00:00:00Z</published>
     <link rel="alternate" type="text/html" href="https://palestinerecord.github.io/#/changelog"/>
