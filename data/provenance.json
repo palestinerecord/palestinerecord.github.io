@@ -74,13 +74,13 @@
     "id": "media",
     "label": "International press",
     "sources": 22,
-    "claims": 106
+    "claims": 107
    },
    {
     "id": "data-project",
     "label": "Open datasets and derived figures",
     "sources": 4,
-    "claims": 64
+    "claims": 65
    },
    {
     "id": "archive",
@@ -91,13 +91,13 @@
   ]
  },
  "summary": {
-  "claims": 600,
-  "attributed": 498,
+  "claims": 601,
+  "attributed": 499,
   "unattributed": 102,
   "sources": 127,
   "origins": 14,
-  "multi_source": 194,
-  "independent": 161
+  "multi_source": 195,
+  "independent": 162
  },
  "switches": [
   {
@@ -108,7 +108,7 @@
     "palestinian-ngo"
    ],
    "note": "The commonest objection to this record is that the casualty figures come from the Gaza Ministry of Health. This removes the ministry, the Palestinian Central Bureau of Statistics, WAFA and every Palestinian human rights organisation.",
-   "stands": 468,
+   "stands": 469,
    "falls": 30,
    "share": 94.0
   },
@@ -122,9 +122,9 @@
     "israeli-media"
    ],
    "note": "The mirror objection, that Israeli critics of the state are unrepresentative. This removes B'Tselem, Yesh Din, Breaking the Silence, Haaretz, the Israeli courts and the military’s own statements.",
-   "stands": 418,
+   "stands": 419,
    "falls": 80,
-   "share": 83.9
+   "share": 84.0
   },
   {
    "id": "no-un",
@@ -133,9 +133,9 @@
     "un"
    ],
    "note": "The objection that UN bodies are institutionally hostile. This removes OCHA, UNRWA, the WHO, the Commission of Inquiry, the Special Rapporteurs and the IPC.",
-   "stands": 429,
+   "stands": 430,
    "falls": 69,
-   "share": 86.1
+   "share": 86.2
   },
   {
    "id": "no-ngo",
@@ -146,9 +146,9 @@
     "israeli-ngo"
    ],
    "note": "The objection that the NGO sector campaigns rather than reports. This removes Amnesty, Human Rights Watch and every organisation of that kind on any side.",
-   "stands": 394,
+   "stands": 395,
    "falls": 104,
-   "share": 79.1
+   "share": 79.2
   },
   {
    "id": "israeli-western-only",
@@ -161,9 +161,9 @@
     "data-project"
    ],
    "note": "The hardest test the record can be put to: nothing Palestinian, nothing from the UN, nothing from an NGO. What is left is the Israeli state, the Israeli press, Israeli human rights organisations, Western states, Western courts, Western universities and the Western press.",
-   "stands": 296,
+   "stands": 297,
    "falls": 202,
-   "share": 59.4
+   "share": 59.5
   }
  ],
  "sources": [
@@ -205,7 +205,7 @@
    "kind": "derived",
    "origin": "data-project",
    "origin_label": "Open datasets and derived figures",
-   "claims": 30
+   "claims": 31
   },
   {
    "id": "aljazeera",
@@ -504,6 +504,14 @@
    "claims": 6
   },
   {
+   "id": "ap",
+   "name": "Associated Press",
+   "kind": "press",
+   "origin": "media",
+   "origin_label": "International press",
+   "claims": 5
+  },
+  {
    "id": "costs-of-war",
    "name": "Brown University Costs of War",
    "kind": "research",
@@ -574,14 +582,6 @@
    "origin": "palestinian-official",
    "origin_label": "Palestinian official bodies",
    "claims": 5
-  },
-  {
-   "id": "ap",
-   "name": "Associated Press",
-   "kind": "press",
-   "origin": "media",
-   "origin_label": "International press",
-   "claims": 4
   },
   {
    "id": "morris",
@@ -1191,7 +1191,7 @@
   },
   {
    "file": "statements.json",
-   "claims": 164
+   "claims": 165
   },
   {
    "file": "elements.json",
@@ -4683,6 +4683,21 @@
     "site-derived"
    ],
    "id": "statements-nissim-vaturi-2"
+  },
+  {
+   "file": "statements.json",
+   "path": "items[164]",
+   "label": "Bezalel Smotrich",
+   "value": "We are standing stable here in Israel. We're going to be here forever. We will never establish a Palestinian state here.",
+   "numeric": false,
+   "ref": "",
+   "date": "19 January 2026",
+   "source_text": "AP, 20 January 2026 (Report §9.14).",
+   "sources": [
+    "ap",
+    "site-derived"
+   ],
+   "id": "statements-bezalel-smotrich-13"
   },
   {
    "file": "elements.json",

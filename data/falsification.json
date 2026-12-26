@@ -5,15 +5,15 @@
   "source": "data/provenance.json; data/statements.json",
   "repo": "palestinerecord/palestinerecord.github.io",
   "label": "challenge",
-  "entries": 541,
+  "entries": 542,
   "kinds": {
    "figure": 143,
-   "statement": 164,
+   "statement": 165,
    "record": 234
   },
   "single_origin": 385,
   "exposed": 234,
-  "claims": 600
+  "claims": 601
  },
  "conditions": [
   {
@@ -284,6 +284,10 @@
    "name": "World Health Organization",
    "origin": "un"
   },
+  "ap": {
+   "name": "Associated Press",
+   "origin": "media"
+  },
   "costs-of-war": {
    "name": "Brown University Costs of War",
    "origin": "academic"
@@ -319,10 +323,6 @@
   "wafa": {
    "name": "WAFA (Palestinian news agency)",
    "origin": "palestinian-official"
-  },
-  "ap": {
-   "name": "Associated Press",
-   "origin": "media"
   },
   "morris": {
    "name": "Benny Morris and the Israeli New Historians",
@@ -634,7 +634,7 @@
     "palestinian-ngo"
    ],
    "note": "The commonest objection to this record is that the casualty figures come from the Gaza Ministry of Health. This removes the ministry, the Palestinian Central Bureau of Statistics, WAFA and every Palestinian human rights organisation.",
-   "stands": 468,
+   "stands": 469,
    "falls": 30,
    "share": 94.0
   },
@@ -648,9 +648,9 @@
     "israeli-media"
    ],
    "note": "The mirror objection, that Israeli critics of the state are unrepresentative. This removes B'Tselem, Yesh Din, Breaking the Silence, Haaretz, the Israeli courts and the military’s own statements.",
-   "stands": 418,
+   "stands": 419,
    "falls": 80,
-   "share": 83.9
+   "share": 84.0
   },
   {
    "id": "no-un",
@@ -659,9 +659,9 @@
     "un"
    ],
    "note": "The objection that UN bodies are institutionally hostile. This removes OCHA, UNRWA, the WHO, the Commission of Inquiry, the Special Rapporteurs and the IPC.",
-   "stands": 429,
+   "stands": 430,
    "falls": 69,
-   "share": 86.1
+   "share": 86.2
   },
   {
    "id": "no-ngo",
@@ -672,9 +672,9 @@
     "israeli-ngo"
    ],
    "note": "The objection that the NGO sector campaigns rather than reports. This removes Amnesty, Human Rights Watch and every organisation of that kind on any side.",
-   "stands": 394,
+   "stands": 395,
    "falls": 104,
-   "share": 79.1
+   "share": 79.2
   },
   {
    "id": "israeli-western-only",
@@ -687,9 +687,9 @@
     "data-project"
    ],
    "note": "The hardest test the record can be put to: nothing Palestinian, nothing from the UN, nothing from an NGO. What is left is the Israeli state, the Israeli press, Israeli human rights organisations, Western states, Western courts, Western universities and the Western press.",
-   "stands": 296,
+   "stands": 297,
    "falls": 202,
-   "share": 59.4
+   "share": 59.5
   }
  ],
  "entries": [
@@ -8920,6 +8920,25 @@
    "date": "11 November 2024",
    "attribution": "UN Commission of Inquiry, A/81/430; The Times of Israel; Al-Monitor; Haaretz, 12 November 2024 (§6.2).",
    "statement": 154
+  },
+  {
+   "id": "statements-bezalel-smotrich-13",
+   "claim": "Bezalel Smotrich",
+   "kind": "statement",
+   "file": "statements.json",
+   "sources": [
+    "ap",
+    "site-derived"
+   ],
+   "origins": [
+    "data-project",
+    "media"
+   ],
+   "independence": 2,
+   "falls": [],
+   "date": "19 January 2026",
+   "attribution": "AP, 20 January 2026 (Report §9.14).",
+   "statement": 164
   },
   {
    "id": "statements-central-conference-of-american-rabbis",
