@@ -46,6 +46,7 @@ CLASSES = [
     ('accountability', 'The accountability machinery', 'Judges, prosecutors and mandate holders who pursued the case — and who were sanctioned by a permanent member of the Security Council for doing so.'),
     ('armed-group', 'Palestinian armed groups', 'Those against whom the same court sought warrants for the crimes of 7 October, held to the same standard and listed in the same place.'),
     ('dissent', 'Israeli and Jewish dissent', 'Former prime ministers, former security chiefs, historians and writers who put the finding on the record from inside the community it is said to injure.'),
+    ('civilian', 'Israelis speaking outside government and command', 'People quoted for what they said in a private or teaching capacity. They did not speak for the state or the army, and their words are not counted as either.'),
     ('historic', 'The founding record', 'Figures of the movement and of the state before 2023, quoted because the pattern they describe is the one the report documents continuing.'),
 ]
 
@@ -90,6 +91,7 @@ ORG_SPEAKERS = {
 # The class of every person who speaks in the statements file. The office in the
 # ledger is taken from the statement itself, so only the classification is here.
 PERSON_CLASS = {
+    'lt-col-udi-ben-hamo': 'civilian',
     'benjamin-netanyahu': 'government',
     'isaac-herzog': 'government',
     'itamar-ben-gvir': 'government',

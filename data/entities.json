@@ -3,7 +3,7 @@
   "title": "The accountability ledger",
   "note": "Persons and companies named in the record, with what a court, a government or a shareholder has actually done about them. Statements are joined from the statements file, the sections are found in the report itself, and the sanctions are the measures on the world-positions file. Nothing on this page is asserted that is not already somewhere else on this site.",
   "source": "report-final.md; data/statements.json; data/world-positions.json; Rome Statute of the International Criminal Court, Articles 86, 89(1) and 127(1)",
-  "persons": 89,
+  "persons": 90,
   "companies": 15,
   "warrants": 3,
   "sanctioned": 10,
@@ -46,6 +46,11 @@
    "note": "Former prime ministers, former security chiefs, historians and writers who put the finding on the record from inside the community it is said to injure."
   },
   {
+   "id": "civilian",
+   "label": "Israelis speaking outside government and command",
+   "note": "People quoted for what they said in a private or teaching capacity. They did not speak for the state or the army, and their words are not counted as either."
+  },
+  {
    "id": "historic",
    "label": "The founding record",
    "note": "Figures of the movement and of the state before 2023, quoted because the pattern they describe is the one the report documents continuing."
@@ -73,6 +78,12 @@
      "id": "187-prior-intelligence-knowledge-the-jericho-wall-document-and-the-surveillance-",
      "title": "18.7 Prior Intelligence Knowledge: The \"Jericho Wall\" Document and the Surveillance Failure",
      "part": "PART XVIII - HAMAS'S OCTOBER 7, 2023 WAR CRIMES: THE DOCUMENTED RECORD AND LEGAL FRAMEWORK",
+     "n": 37
+    },
+    {
+     "id": "45-the-disqualification-of-every-arab-list-from-the-2026-knesset-election-23-24-",
+     "title": "4.5 The Disqualification of Every Arab List from the 2026 Knesset Election (23-24 September 2026)",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
      "n": 36
     },
     {
@@ -80,12 +91,6 @@
      "title": "19.6 The Flydubai Flight and RAF Fairford: The Claim of a \"False Flag\" Tested Against the Record (27 September - 2 October 2026)",
      "part": "PART XIX - COMPLEXITY, COUNTER-EVIDENCE, AND ANALYTICAL LIMITATIONS",
      "n": 19
-    },
-    {
-     "id": "45-the-disqualification-of-every-arab-list-from-the-2026-knesset-election-23-24-",
-     "title": "4.5 The Disqualification of Every Arab List from the 2026 Knesset Election (23-24 September 2026)",
-     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
-     "n": 18
     },
     {
      "id": "111-israel-funded-hamas",
@@ -106,55 +111,55 @@
      "n": 12
     },
     {
+     "id": "614-the-ceasefire-in-name-only-gaza-5-12-december-2026",
+     "title": "6.14 The \"Ceasefire in Name Only\": Gaza, 5-12 December 2026",
+     "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
+     "n": 10
+    },
+    {
+     "id": "45a-the-kaplan-street-and-ayalon-highway-protest-12-13-december-2026-death-to-ar",
+     "title": "4.5A The Kaplan Street and Ayalon Highway Protest (12-13 December 2026): \"Death to Arabs\" Against the New Government",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
+     "n": 9
+    },
+    {
+     "id": "45c-the-opposition-leader-on-a-muslim-mayor-for-jerusalem-14-december-2026",
+     "title": "4.5C The Opposition Leader on a \"Muslim Mayor\" for Jerusalem (14 December 2026)",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
+     "n": 8
+    },
+    {
+     "id": "45g-the-saturday-rally-in-tel-aviv-19-20-december-2026-death-to-arabs-the-larges",
+     "title": "4.5G The Saturday Rally in Tel Aviv (19-20 December 2026): \"Death to Arabs\", the Largest and Most Violent Protest Yet, and the \"Intifada\" Exchange",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
+     "n": 8
+    },
+    {
+     "id": "225-make-it-make-sense-an-owen-jones-video-on-the-new-defence-minister-and-the-m",
+     "title": "22.5 \"Make It Make Sense\": An Owen Jones Video on the New Defence Minister and the \"Moderate\" Label (15-16 December 2026)",
+     "part": "PART XXII - THE UNITED KINGDOM CONTEXT: ANTI-MUSLIM HATE, THE MEDIA HIERARCHY OF SUFFERING, AND THE WEAPONISATION OF TRAGEDY",
+     "n": 7
+    },
+    {
+     "id": "45d-the-jerusalem-protest-at-the-chords-bridge-15-december-2026-and-the-prime-mi",
+     "title": "4.5D The Jerusalem Protest at the Chords Bridge (15 December 2026) and the Prime Minister's Response (16 December 2026): \"Death to Arabs\" Again, and a Spread to the North",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
+     "n": 7
+    },
+    {
      "id": "93-the-annexation-drive",
      "title": "9.3 The Annexation Drive",
      "part": "PART IX - THE WEST BANK GENOCIDE AND OPERATION \"IRON WALL\"",
      "n": 7
     },
     {
-     "id": "186-the-hannibal-directive-israel-killed-its-own-citizens-on-october-7",
-     "title": "18.6 The Hannibal Directive: Israel Killed Its Own Citizens on October 7",
-     "part": "PART XVIII - HAMAS'S OCTOBER 7, 2023 WAR CRIMES: THE DOCUMENTED RECORD AND LEGAL FRAMEWORK",
-     "n": 5
-    },
-    {
-     "id": "136-the-maga-isolationist-fracture-israels-growing-strategic-liability-within-th",
-     "title": "13.6 The MAGA-Isolationist Fracture: Israel's Growing Strategic Liability Within the US Right",
-     "part": "PART XIII - WESTERN COMPLICITY",
-     "n": 4
-    },
-    {
-     "id": "1511a-netanyahus-own-account-of-the-mechanism-i-can-paint-you-as-a-monster",
-     "title": "15.11A Netanyahu's Own Account of the Mechanism: \"I Can Paint You as a Monster\"",
-     "part": "PART XV - THE INTERNATIONAL VERDICT",
-     "n": 4
-    },
-    {
      "id": "1513-the-architecture-of-non-accountability-press-exclusion-and-sanctions-on-the",
      "title": "15.13 The Architecture of Non-Accountability: Press Exclusion and Sanctions on the Court",
      "part": "PART XV - THE INTERNATIONAL VERDICT",
-     "n": 4
-    },
-    {
-     "id": "153-sanctions-on-israeli-officials",
-     "title": "15.3 Sanctions on Israeli Officials",
-     "part": "PART XV - THE INTERNATIONAL VERDICT",
-     "n": 4
-    },
-    {
-     "id": "153e-the-eighty-first-general-assembly-what-was-said-from-the-podium-22-septembe",
-     "title": "15.3E The Eighty-First General Assembly: What Was Said From the Podium (22 September 2026)",
-     "part": "PART XV - THE INTERNATIONAL VERDICT",
-     "n": 4
-    },
-    {
-     "id": "2111-testimony-and-documents-on-the-use-of-antisemitism-accusations-against-crit",
-     "title": "21.11 Testimony and Documents on the Use of Antisemitism Accusations Against Critics of Israel",
-     "part": "PART XXI - THE WEAPONISATION OF ANTISEMITISM: ETYMOLOGY, THE IHRA DEFINITION, AND THE CONFLATION TRAP",
-     "n": 4
+     "n": 6
     }
    ],
-   "sections": 154,
+   "sections": 199,
    "warrant": {
     "court": "International Criminal Court, Pre-Trial Chamber I",
     "date": "21 November 2024",
@@ -188,6 +193,12 @@
      "n": 5
     },
     {
+     "id": "1513-the-architecture-of-non-accountability-press-exclusion-and-sanctions-on-the",
+     "title": "15.13 The Architecture of Non-Accountability: Press Exclusion and Sanctions on the Court",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 4
+    },
+    {
      "id": "62-the-specific-intent-dolus-specialis---documented-statements-by-israeli-offici",
      "title": "6.2 The Specific Intent (Dolus Specialis) - Documented Statements by Israeli Officials",
      "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
@@ -206,8 +217,8 @@
      "n": 2
     },
     {
-     "id": "1513-the-architecture-of-non-accountability-press-exclusion-and-sanctions-on-the",
-     "title": "15.13 The Architecture of Non-Accountability: Press Exclusion and Sanctions on the Court",
+     "id": "1512i-the-international-frame-7-12-december-2026-pillays-nobel-speech-the-icc-wa",
+     "title": "15.12I The International Frame, 7-12 December 2026: Pillay's Nobel Speech, the ICC Warrants After Netanyahu's Fall, and the UNRWA Mandate",
      "part": "PART XV - THE INTERNATIONAL VERDICT",
      "n": 2
     },
@@ -224,6 +235,12 @@
      "n": 1
     },
     {
+     "id": "2115-state-and-people-conflation-in-both-directions-and-the-claim-that-israel-sp",
+     "title": "21.15 State and People: Conflation in Both Directions, and the Claim That Israel Speaks Differently in Hebrew (26 December 2026)",
+     "part": "PART XXI - THE WEAPONISATION OF ANTISEMITISM: ETYMOLOGY, THE IHRA DEFINITION, AND THE CONFLATION TRAP",
+     "n": 1
+    },
+    {
      "id": "63-the-material-acts-of-genocide",
      "title": "6.3 The Material Acts of Genocide",
      "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
@@ -236,7 +253,7 @@
      "n": 1
     }
    ],
-   "sections": 28,
+   "sections": 33,
    "warrant": {
     "court": "International Criminal Court, Pre-Trial Chamber I",
     "date": "21 November 2024",
@@ -287,11 +304,18 @@
     80,
     83,
     100,
+    164,
     109,
     115,
     150
    ],
    "mentions": [
+    {
+     "id": "45-the-disqualification-of-every-arab-list-from-the-2026-knesset-election-23-24-",
+     "title": "4.5 The Disqualification of Every Arab List from the 2026 Knesset Election (23-24 September 2026)",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
+     "n": 10
+    },
     {
      "id": "111-israel-funded-hamas",
      "title": "11.1 Israel Funded Hamas",
@@ -341,9 +365,9 @@
      "n": 2
     },
     {
-     "id": "45-the-disqualification-of-every-arab-list-from-the-2026-knesset-election-23-24-",
-     "title": "4.5 The Disqualification of Every Arab List from the 2026 Knesset Election (23-24 September 2026)",
-     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
+     "id": "610-the-30-july-2026-disarmament-agreement-and-its-immediate-rejection",
+     "title": "6.10 The 30 July 2026 Disarmament Agreement and Its Immediate Rejection",
+     "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
      "n": 2
     },
     {
@@ -359,25 +383,19 @@
      "n": 2
     },
     {
-     "id": "2110-the-green-party-motion-on-zionism-4-october-2026-and-the-polling-on-attitud",
-     "title": "21.10 The Green Party Motion on Zionism (4 October 2026) and the Polling on Attitudes by Party",
-     "part": "PART XXI - THE WEAPONISATION OF ANTISEMITISM: ETYMOLOGY, THE IHRA DEFINITION, AND THE CONFLATION TRAP",
-     "n": 1
-    },
-    {
-     "id": "242a-the-witnesses-israeli-jewish-and-international",
-     "title": "24.2A The Witnesses: Israeli, Jewish, and International",
-     "part": "PART XXIV - THE \"TERRORIST STATE\" DESIGNATION: THE CASE, THE STANDARD, AND THE OBJECTION",
-     "n": 1
-    },
-    {
-     "id": "93-the-annexation-drive",
-     "title": "9.3 The Annexation Drive",
+     "id": "914-beit-sahour-the-yatziv-shdema-settlement-and-the-christian-presence-november",
+     "title": "9.14 Beit Sahour: the Yatziv (Shdema) Settlement and the Christian Presence (November 2025 - December 2026)",
      "part": "PART IX - THE WEST BANK GENOCIDE AND OPERATION \"IRON WALL\"",
+     "n": 2
+    },
+    {
+     "id": "108-the-end-of-the-ben-gvir-ministry-the-detention-record-as-summarised-at-his-d",
+     "title": "10.8 The End of the Ben-Gvir Ministry: The Detention Record as Summarised at His Departure (10-11 December 2026)",
+     "part": "PART X - DETENTION, TORTURE, AND SDE TEIMAN",
      "n": 1
     }
    ],
-   "sections": 34,
+   "sections": 44,
    "warrant": null,
    "sanctions": [
     {
@@ -429,7 +447,13 @@
      "id": "45-the-disqualification-of-every-arab-list-from-the-2026-knesset-election-23-24-",
      "title": "4.5 The Disqualification of Every Arab List from the 2026 Knesset Election (23-24 September 2026)",
      "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
-     "n": 8
+     "n": 13
+    },
+    {
+     "id": "44-the-death-penalty-for-terrorists-law-30-march-2026---capital-punishment-along",
+     "title": "4.4 The Death Penalty for Terrorists Law (30 March 2026) - Capital Punishment Along the Racial Line",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
+     "n": 7
     },
     {
      "id": "104a-ben-gvirs-ai-generated-slaughterhouse-video-of-palestinian-prisoners-31-aug",
@@ -444,6 +468,12 @@
      "n": 6
     },
     {
+     "id": "108-the-end-of-the-ben-gvir-ministry-the-detention-record-as-summarised-at-his-d",
+     "title": "10.8 The End of the Ben-Gvir Ministry: The Detention Record as Summarised at His Departure (10-11 December 2026)",
+     "part": "PART X - DETENTION, TORTURE, AND SDE TEIMAN",
+     "n": 5
+    },
+    {
      "id": "153-sanctions-on-israeli-officials",
      "title": "15.3 Sanctions on Israeli Officials",
      "part": "PART XV - THE INTERNATIONAL VERDICT",
@@ -456,15 +486,27 @@
      "n": 4
     },
     {
-     "id": "44-the-death-penalty-for-terrorists-law-30-march-2026---capital-punishment-along",
-     "title": "4.4 The Death Penalty for Terrorists Law (30 March 2026) - Capital Punishment Along the Racial Line",
-     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
-     "n": 4
-    },
-    {
      "id": "35-east-jerusalem-and-al-aqsa-the-collapse-of-the-status-quo-2026",
      "title": "3.5 East Jerusalem and Al-Aqsa: The Collapse of the Status Quo (2026)",
      "part": "PART III - THE 58-YEAR ILLEGAL OCCUPATION (1967–2026)",
+     "n": 3
+    },
+    {
+     "id": "35d-what-jewish-israelis-tell-pollsters-about-arab-citizens-and-palestinians-201",
+     "title": "3.5D What Jewish Israelis Tell Pollsters About Arab Citizens and Palestinians (2012-2025)",
+     "part": "PART III - THE 58-YEAR ILLEGAL OCCUPATION (1967–2026)",
+     "n": 3
+    },
+    {
+     "id": "45a-the-kaplan-street-and-ayalon-highway-protest-12-13-december-2026-death-to-ar",
+     "title": "4.5A The Kaplan Street and Ayalon Highway Protest (12-13 December 2026): \"Death to Arabs\" Against the New Government",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
+     "n": 3
+    },
+    {
+     "id": "610-the-30-july-2026-disarmament-agreement-and-its-immediate-rejection",
+     "title": "6.10 The 30 July 2026 Disarmament Agreement and Its Immediate Rejection",
+     "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
      "n": 3
     },
     {
@@ -480,37 +522,13 @@
      "n": 3
     },
     {
-     "id": "141c-the-states-response---the-venice-prize-the-threat-to-revoke-the-filmmakers-",
-     "title": "14.1C The State's Response - The Venice Prize, the Threat to Revoke the Filmmakers' Citizenship, and the IDF's Rebuttal",
-     "part": "PART XIV - VOICES FROM WITHIN ISRAEL AND THE HOLOCAUST SURVIVOR COMMUNITY",
-     "n": 2
-    },
-    {
-     "id": "1513-the-architecture-of-non-accountability-press-exclusion-and-sanctions-on-the",
-     "title": "15.13 The Architecture of Non-Accountability: Press Exclusion and Sanctions on the Court",
-     "part": "PART XV - THE INTERNATIONAL VERDICT",
-     "n": 2
-    },
-    {
-     "id": "2110-the-green-party-motion-on-zionism-4-october-2026-and-the-polling-on-attitud",
-     "title": "21.10 The Green Party Motion on Zionism (4 October 2026) and the Polling on Attitudes by Party",
-     "part": "PART XXI - THE WEAPONISATION OF ANTISEMITISM: ETYMOLOGY, THE IHRA DEFINITION, AND THE CONFLATION TRAP",
-     "n": 2
-    },
-    {
-     "id": "62-the-specific-intent-dolus-specialis---documented-statements-by-israeli-offici",
-     "title": "6.2 The Specific Intent (Dolus Specialis) - Documented Statements by Israeli Officials",
-     "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
-     "n": 2
-    },
-    {
-     "id": "63a-the-rafah-humanitarian-city-plan-july-2025-and-the-israeli-legal-revolt-agai",
-     "title": "6.3A The Rafah \"Humanitarian City\" Plan (July 2025) and the Israeli Legal Revolt Against It",
-     "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
+     "id": "103c-a-defence-lawyers-account-of-visiting-prisoners-trt-world-22-november-2025",
+     "title": "10.3C A Defence Lawyer's Account of Visiting Prisoners (TRT World, 22 November 2025)",
+     "part": "PART X - DETENTION, TORTURE, AND SDE TEIMAN",
      "n": 2
     }
    ],
-   "sections": 51,
+   "sections": 65,
    "warrant": null,
    "sanctions": [
     {
@@ -566,7 +584,7 @@
      "id": "1513-the-architecture-of-non-accountability-press-exclusion-and-sanctions-on-the",
      "title": "15.13 The Architecture of Non-Accountability: Press Exclusion and Sanctions on the Court",
      "part": "PART XV - THE INTERNATIONAL VERDICT",
-     "n": 5
+     "n": 7
     },
     {
      "id": "194-casualty-figures---methodology-challenges-and-independent-corroboration",
@@ -575,10 +593,28 @@
      "n": 5
     },
     {
+     "id": "1513b-a-special-rapporteur-held-at-an-airport-costa-rica-and-francesca-albanese-",
+     "title": "15.13B A Special Rapporteur Held at an Airport: Costa Rica and Francesca Albanese (26-28 November 2026)",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 4
+    },
+    {
      "id": "151b-gaza-genocide-a-collective-crime---the-special-rapporteur-on-third-state-co",
      "title": "15.1B \"Gaza Genocide: A Collective Crime\" - The Special Rapporteur on Third-State Complicity (20 October 2025)",
      "part": "PART XV - THE INTERNATIONAL VERDICT",
      "n": 4
+    },
+    {
+     "id": "610-the-30-july-2026-disarmament-agreement-and-its-immediate-rejection",
+     "title": "6.10 The 30 July 2026 Disarmament Agreement and Its Immediate Rejection",
+     "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
+     "n": 4
+    },
+    {
+     "id": "1512j-the-eu-reset-with-the-eisenkot-government-and-the-shelving-of-sanctions-13",
+     "title": "15.12J The EU \"Reset\" with the Eisenkot Government and the Shelving of Sanctions (13-15 December 2026)",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 3
     },
     {
      "id": "103a-ketziot-prison-the-killing-of-thaer-abu-asab-and-guards-own-whatsapp-messag",
@@ -611,13 +647,19 @@
      "n": 2
     },
     {
+     "id": "32-icj-advisory-opinions---the-definitive-legal-findings",
+     "title": "3.2 ICJ Advisory Opinions - The Definitive Legal Findings",
+     "part": "PART III - THE 58-YEAR ILLEGAL OCCUPATION (1967–2026)",
+     "n": 2
+    },
+    {
      "id": "58-the-systematic-use-of-palestinian-civilians-as-human-shields",
      "title": "5.8 The Systematic Use of Palestinian Civilians as Human Shields",
      "part": "PART V - THE PATTERN OF WAR CRIMES: A 75-YEAR RECORD",
      "n": 2
     }
    ],
-   "sections": 26,
+   "sections": 41,
    "warrant": null,
    "sanctions": [
     {
@@ -645,7 +687,7 @@
      "id": "1513-the-architecture-of-non-accountability-press-exclusion-and-sanctions-on-the",
      "title": "15.13 The Architecture of Non-Accountability: Press Exclusion and Sanctions on the Court",
      "part": "PART XV - THE INTERNATIONAL VERDICT",
-     "n": 4
+     "n": 5
     },
     {
      "id": "155-icc-arrest-warrant---effective-travel-restrictions",
@@ -660,7 +702,7 @@
      "n": 1
     }
    ],
-   "sections": 9,
+   "sections": 10,
    "warrant": null,
    "sanctions": [
     {
@@ -889,9 +931,27 @@
    ],
    "mentions": [
     {
+     "id": "22a-tantura-22-23-may-1948-the-massacre-allegation-the-katz-libel-suit-the-2022-",
+     "title": "2.2A Tantura (22-23 May 1948): The Massacre Allegation, the Katz Libel Suit, the 2022 Film and the 2023 Graves Study",
+     "part": "PART II - THE NAKBA: PLAN DALET, THE MASSACRES, AND THE MANUFACTURED REFUGEE CRISIS",
+     "n": 9
+    },
+    {
+     "id": "614b-the-yellow-line-human-rights-watch-on-aid-access-15-december-2026-and-on-th",
+     "title": "6.14B The Yellow Line: Human Rights Watch on Aid Access (15 December 2026) and on the Killing and Wounding of Children (17 December 2026), and the Toll at 15 December",
+     "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
+     "n": 4
+    },
+    {
      "id": "63a-the-rafah-humanitarian-city-plan-july-2025-and-the-israeli-legal-revolt-agai",
      "title": "6.3A The Rafah \"Humanitarian City\" Plan (July 2025) and the Israeli Legal Revolt Against It",
      "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
+     "n": 4
+    },
+    {
+     "id": "86-the-2026-usisrael-war-on-iran",
+     "title": "8.6 The 2026 US–Israel War on Iran",
+     "part": "PART VIII - REGIONAL AGGRESSION: SYRIA, YEMEN, IRAN",
      "n": 4
     },
     {
@@ -925,37 +985,104 @@
      "n": 2
     },
     {
+     "id": "223-a-telegraph-column-on-the-new-israeli-government-13-december-2026-what-it-sa",
+     "title": "22.3 A Telegraph Column on the New Israeli Government (13 December 2026): What It Says, and What the Record Shows",
+     "part": "PART XXII - THE UNITED KINGDOM CONTEXT: ANTI-MUSLIM HATE, THE MEDIA HIERARCHY OF SUFFERING, AND THE WEAPONISATION OF TRAGEDY",
+     "n": 2
+    },
+    {
+     "id": "225-make-it-make-sense-an-owen-jones-video-on-the-new-defence-minister-and-the-m",
+     "title": "22.5 \"Make It Make Sense\": An Owen Jones Video on the New Defence Minister and the \"Moderate\" Label (15-16 December 2026)",
+     "part": "PART XXII - THE UNITED KINGDOM CONTEXT: ANTI-MUSLIM HATE, THE MEDIA HIERARCHY OF SUFFERING, AND THE WEAPONISATION OF TRAGEDY",
+     "n": 2
+    },
+    {
      "id": "242a-the-witnesses-israeli-jewish-and-international",
      "title": "24.2A The Witnesses: Israeli, Jewish, and International",
      "part": "PART XXIV - THE \"TERRORIST STATE\" DESIGNATION: THE CASE, THE STANDARD, AND THE OBJECTION",
      "n": 2
     },
     {
-     "id": "610-the-30-july-2026-disarmament-agreement-and-its-immediate-rejection",
-     "title": "6.10 The 30 July 2026 Disarmament Agreement and Its Immediate Rejection",
+     "id": "44-the-death-penalty-for-terrorists-law-30-march-2026---capital-punishment-along",
+     "title": "4.4 The Death Penalty for Terrorists Law (30 March 2026) - Capital Punishment Along the Racial Line",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
+     "n": 2
+    },
+    {
+     "id": "45-the-disqualification-of-every-arab-list-from-the-2026-knesset-election-23-24-",
+     "title": "4.5 The Disqualification of Every Arab List from the 2026 Knesset Election (23-24 September 2026)",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
+     "n": 2
+    }
+   ],
+   "sections": 46,
+   "warrant": null,
+   "sanctions": []
+  },
+  {
+   "id": "avigdor-lieberman",
+   "name": "Avigdor Lieberman",
+   "role": "Leader of Yisrael Beiteinu; opposition member of the Knesset on this date; Defence Minister from 10 December 2026",
+   "class": "government",
+   "tier": "Legislature",
+   "statements": [
+    161,
+    159,
+    23,
+    160,
+    162
+   ],
+   "mentions": [
+    {
+     "id": "45-the-disqualification-of-every-arab-list-from-the-2026-knesset-election-23-24-",
+     "title": "4.5 The Disqualification of Every Arab List from the 2026 Knesset Election (23-24 September 2026)",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
+     "n": 3
+    },
+    {
+     "id": "225-make-it-make-sense-an-owen-jones-video-on-the-new-defence-minister-and-the-m",
+     "title": "22.5 \"Make It Make Sense\": An Owen Jones Video on the New Defence Minister and the \"Moderate\" Label (15-16 December 2026)",
+     "part": "PART XXII - THE UNITED KINGDOM CONTEXT: ANTI-MUSLIM HATE, THE MEDIA HIERARCHY OF SUFFERING, AND THE WEAPONISATION OF TRAGEDY",
+     "n": 2
+    },
+    {
+     "id": "141e-naza-free-to-watch-the-guardians-post-of-15-december-2026-the-no-innocent-p",
+     "title": "14.1E NAZA Free to Watch: The Guardian's Post of 15 December 2026, the \"No Innocent People in Gaza\" Subtitle, and the Anonymity Question",
+     "part": "PART XIV - VOICES FROM WITHIN ISRAEL AND THE HOLOCAUST SURVIVOR COMMUNITY",
+     "n": 1
+    },
+    {
+     "id": "187-prior-intelligence-knowledge-the-jericho-wall-document-and-the-surveillance-",
+     "title": "18.7 Prior Intelligence Knowledge: The \"Jericho Wall\" Document and the Surveillance Failure",
+     "part": "PART XVIII - HAMAS'S OCTOBER 7, 2023 WAR CRIMES: THE DOCUMENTED RECORD AND LEGAL FRAMEWORK",
+     "n": 1
+    },
+    {
+     "id": "226-the-owen-jones-facebook-post-and-the-full-too-moderate-article-15-17-decembe",
+     "title": "22.6 The Owen Jones Facebook Post and the Full \"Too Moderate\" Article (15-17 December 2026): Lieberman's Record, Claim by Claim",
+     "part": "PART XXII - THE UNITED KINGDOM CONTEXT: ANTI-MUSLIM HATE, THE MEDIA HIERARCHY OF SUFFERING, AND THE WEAPONISATION OF TRAGEDY",
+     "n": 1
+    },
+    {
+     "id": "45d-the-jerusalem-protest-at-the-chords-bridge-15-december-2026-and-the-prime-mi",
+     "title": "4.5D The Jerusalem Protest at the Chords Bridge (15 December 2026) and the Prime Minister's Response (16 December 2026): \"Death to Arabs\" Again, and a Spread to the North",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
+     "n": 1
+    },
+    {
+     "id": "62-the-specific-intent-dolus-specialis---documented-statements-by-israeli-offici",
+     "title": "6.2 The Specific Intent (Dolus Specialis) - Documented Statements by Israeli Officials",
      "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
-     "n": 2
+     "n": 1
     },
     {
-     "id": "67-the-gaza-ceasefire-october-2025-and-post-ceasefire-conduct",
-     "title": "6.7 The Gaza Ceasefire (October 2025) and Post-Ceasefire Conduct",
-     "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
-     "n": 2
-    },
-    {
-     "id": "96-hebron-the-operation-of-23-october-2026-the-west-bank-closure-and-the-record-",
-     "title": "9.6 Hebron: The Operation of 23 October 2026, the West Bank Closure and the Record Month of Settler Attacks",
-     "part": "PART IX - THE WEST BANK GENOCIDE AND OPERATION \"IRON WALL\"",
-     "n": 2
-    },
-    {
-     "id": "97-jericho-the-end-of-the-hebron-operation-and-the-record-month-2-15-november-20",
-     "title": "9.7 Jericho, the End of the Hebron Operation and the Record Month (2-15 November 2026)",
+     "id": "911-the-first-settlement-approvals-under-the-eisenkot-government-16-december-202",
+     "title": "9.11 The First Settlement Approvals Under the Eisenkot Government (16 December 2026)",
      "part": "PART IX - THE WEST BANK GENOCIDE AND OPERATION \"IRON WALL\"",
      "n": 1
     }
    ],
-   "sections": 28,
+   "sections": 11,
    "warrant": null,
    "sanctions": []
   },
@@ -972,6 +1099,12 @@
     135
    ],
    "mentions": [
+    {
+     "id": "614-the-ceasefire-in-name-only-gaza-5-12-december-2026",
+     "title": "6.14 The \"Ceasefire in Name Only\": Gaza, 5-12 December 2026",
+     "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
+     "n": 12
+    },
     {
      "id": "242a-the-witnesses-israeli-jewish-and-international",
      "title": "24.2A The Witnesses: Israeli, Jewish, and International",
@@ -991,7 +1124,7 @@
      "n": 3
     }
    ],
-   "sections": 12,
+   "sections": 24,
    "warrant": null,
    "sanctions": []
   },
@@ -1032,6 +1165,12 @@
      "n": 1
     },
     {
+     "id": "133f-the-first-burnham-eisenkot-call-23-december-2026-the-words-measured-against",
+     "title": "13.3F The First Burnham-Eisenkot Call (23 December 2026): the Words Measured Against the Conduct",
+     "part": "PART XIII - WESTERN COMPLICITY",
+     "n": 1
+    },
+    {
      "id": "1510-british-public-opinion-the-gap-between-the-public-and-its-government",
      "title": "15.10 British Public Opinion: The Gap Between the Public and Its Government",
      "part": "PART XV - THE INTERNATIONAL VERDICT",
@@ -1062,7 +1201,7 @@
      "n": 1
     }
    ],
-   "sections": 14,
+   "sections": 15,
    "warrant": null,
    "sanctions": []
   },
@@ -1090,6 +1229,12 @@
      "n": 3
     },
     {
+     "id": "45k-the-opposition-leaders-campaign-to-bring-down-the-government-and-the-dispute",
+     "title": "4.5K The Opposition Leader's Campaign to Bring Down the Government, and the Disputed Iran Strike Order (19-22 December 2026)",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
+     "n": 3
+    },
+    {
      "id": "107b-the-commissions-fifth-report-to-the-general-assembly-genocidal-acts-after-t",
      "title": "10.7B The Commission's Fifth Report to the General Assembly: Genocidal Acts After the Ceasefire and Crimes Against Humanity in the West Bank (A/81/430, 26 October 2026)",
      "part": "PART X - DETENTION, TORTURE, AND SDE TEIMAN",
@@ -1102,13 +1247,19 @@
      "n": 2
     },
     {
+     "id": "83a-the-israeli-shell-that-killed-four-un-peacekeepers-at-undof-position-12a-mou",
+     "title": "8.3A The Israeli Shell That Killed Four UN Peacekeepers at UNDOF Position 12A, Mount Hermon (16 December 2026)",
+     "part": "PART VIII - REGIONAL AGGRESSION: SYRIA, YEMEN, IRAN",
+     "n": 2
+    },
+    {
      "id": "57-the-institutional-response-to-documented-war-crimes-evidence-suppression-over",
      "title": "5.7 The Institutional Response to Documented War Crimes: Evidence Suppression Over Accountability",
      "part": "PART V - THE PATTERN OF WAR CRIMES: A 75-YEAR RECORD",
      "n": 1
     }
    ],
-   "sections": 13,
+   "sections": 18,
    "warrant": null,
    "sanctions": []
   },
@@ -1308,6 +1459,21 @@
    "sanctions": []
   },
   {
+   "id": "nissim-vaturi",
+   "name": "Nissim Vaturi",
+   "role": "Deputy Speaker of the Knesset (Likud)",
+   "class": "government",
+   "tier": "Legislature",
+   "statements": [
+    33,
+    163
+   ],
+   "mentions": [],
+   "sections": 0,
+   "warrant": null,
+   "sanctions": []
+  },
+  {
    "id": "tally-gotliv",
    "name": "Tally Gotliv",
    "role": "Member of Knesset (Likud)",
@@ -1319,6 +1485,105 @@
    ],
    "mentions": [],
    "sections": 0,
+   "warrant": null,
+   "sanctions": []
+  },
+  {
+   "id": "maj-gen-gadi-eisenkot",
+   "name": "Maj. Gen. Gadi Eisenkot",
+   "role": "IDF Northern Command (later Chief of the General Staff)",
+   "class": "military",
+   "tier": "Military",
+   "statements": [
+    16
+   ],
+   "mentions": [
+    {
+     "id": "45-the-disqualification-of-every-arab-list-from-the-2026-knesset-election-23-24-",
+     "title": "4.5 The Disqualification of Every Arab List from the 2026 Knesset Election (23-24 September 2026)",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
+     "n": 36
+    },
+    {
+     "id": "614c-slaughtering-six-year-old-girls-owen-jones-on-the-first-week-of-the-eisenko",
+     "title": "6.14C \"Slaughtering Six-Year-Old Girls\": Owen Jones on the First Week of the Eisenkot Government (*The Guardian*, 17 December 2026), Checked Against the Reports of the Two Killings",
+     "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
+     "n": 15
+    },
+    {
+     "id": "614-the-ceasefire-in-name-only-gaza-5-12-december-2026",
+     "title": "6.14 The \"Ceasefire in Name Only\": Gaza, 5-12 December 2026",
+     "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
+     "n": 12
+    },
+    {
+     "id": "187-prior-intelligence-knowledge-the-jericho-wall-document-and-the-surveillance-",
+     "title": "18.7 Prior Intelligence Knowledge: The \"Jericho Wall\" Document and the Surveillance Failure",
+     "part": "PART XVIII - HAMAS'S OCTOBER 7, 2023 WAR CRIMES: THE DOCUMENTED RECORD AND LEGAL FRAMEWORK",
+     "n": 8
+    },
+    {
+     "id": "45d-the-jerusalem-protest-at-the-chords-bridge-15-december-2026-and-the-prime-mi",
+     "title": "4.5D The Jerusalem Protest at the Chords Bridge (15 December 2026) and the Prime Minister's Response (16 December 2026): \"Death to Arabs\" Again, and a Spread to the North",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
+     "n": 7
+    },
+    {
+     "id": "45k-the-opposition-leaders-campaign-to-bring-down-the-government-and-the-dispute",
+     "title": "4.5K The Opposition Leader's Campaign to Bring Down the Government, and the Disputed Iran Strike Order (19-22 December 2026)",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
+     "n": 7
+    },
+    {
+     "id": "225-make-it-make-sense-an-owen-jones-video-on-the-new-defence-minister-and-the-m",
+     "title": "22.5 \"Make It Make Sense\": An Owen Jones Video on the New Defence Minister and the \"Moderate\" Label (15-16 December 2026)",
+     "part": "PART XXII - THE UNITED KINGDOM CONTEXT: ANTI-MUSLIM HATE, THE MEDIA HIERARCHY OF SUFFERING, AND THE WEAPONISATION OF TRAGEDY",
+     "n": 5
+    },
+    {
+     "id": "45g-the-saturday-rally-in-tel-aviv-19-20-december-2026-death-to-arabs-the-larges",
+     "title": "4.5G The Saturday Rally in Tel Aviv (19-20 December 2026): \"Death to Arabs\", the Largest and Most Violent Protest Yet, and the \"Intifada\" Exchange",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
+     "n": 5
+    },
+    {
+     "id": "614a-the-herzog-interview-on-the-bbc-the-complaint-to-the-director-general-13-14",
+     "title": "6.14A The Herzog Interview on the BBC: The Complaint to the Director General (13-14 December 2026)",
+     "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
+     "n": 5
+    },
+    {
+     "id": "133f-the-first-burnham-eisenkot-call-23-december-2026-the-words-measured-against",
+     "title": "13.3F The First Burnham-Eisenkot Call (23 December 2026): the Words Measured Against the Conduct",
+     "part": "PART XIII - WESTERN COMPLICITY",
+     "n": 4
+    },
+    {
+     "id": "86-the-2026-usisrael-war-on-iran",
+     "title": "8.6 The 2026 US–Israel War on Iran",
+     "part": "PART VIII - REGIONAL AGGRESSION: SYRIA, YEMEN, IRAN",
+     "n": 4
+    },
+    {
+     "id": "1512j-the-eu-reset-with-the-eisenkot-government-and-the-shelving-of-sanctions-13",
+     "title": "15.12J The EU \"Reset\" with the Eisenkot Government and the Shelving of Sanctions (13-15 December 2026)",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 3
+    },
+    {
+     "id": "45a-the-kaplan-street-and-ayalon-highway-protest-12-13-december-2026-death-to-ar",
+     "title": "4.5A The Kaplan Street and Ayalon Highway Protest (12-13 December 2026): \"Death to Arabs\" Against the New Government",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
+     "n": 3
+    },
+    {
+     "id": "45b-the-new-foreign-minister-reopens-the-dublin-embassy-and-returns-the-ambassad",
+     "title": "4.5B The New Foreign Minister Reopens the Dublin Embassy and Returns the Ambassador to Madrid (13 December 2026): Reputational Repair, Not a Change of Conduct",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
+     "n": 3
+    }
+   ],
+   "sections": 117,
    "warrant": null,
    "sanctions": []
   },
@@ -1345,6 +1610,12 @@
      "n": 9
     },
     {
+     "id": "1513-the-architecture-of-non-accountability-press-exclusion-and-sanctions-on-the",
+     "title": "15.13 The Architecture of Non-Accountability: Press Exclusion and Sanctions on the Court",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 8
+    },
+    {
      "id": "196-the-flydubai-flight-and-raf-fairford-the-claim-of-a-false-flag-tested-agains",
      "title": "19.6 The Flydubai Flight and RAF Fairford: The Claim of a \"False Flag\" Tested Against the Record (27 September - 2 October 2026)",
      "part": "PART XIX - COMPLEXITY, COUNTER-EVIDENCE, AND ANALYTICAL LIMITATIONS",
@@ -1363,9 +1634,9 @@
      "n": 5
     },
     {
-     "id": "1513-the-architecture-of-non-accountability-press-exclusion-and-sanctions-on-the",
-     "title": "15.13 The Architecture of Non-Accountability: Press Exclusion and Sanctions on the Court",
-     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "id": "45-the-disqualification-of-every-arab-list-from-the-2026-knesset-election-23-24-",
+     "title": "4.5 The Disqualification of Every Arab List from the 2026 Knesset Election (23-24 September 2026)",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
      "n": 4
     },
     {
@@ -1387,9 +1658,21 @@
      "n": 3
     },
     {
+     "id": "64a-humanoid-combat-robots-for-gaza-the-reported-talks-between-foundation-future",
+     "title": "6.4A Humanoid Combat Robots for Gaza: the Reported Talks Between Foundation Future Industries and the IDF (November-December 2026)",
+     "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
+     "n": 3
+    },
+    {
      "id": "1310-the-supplier-state-the-united-states-record-behind-the-transfers",
      "title": "13.10 The Supplier State: The United States Record Behind the Transfers",
      "part": "PART XIII - WESTERN COMPLICITY",
+     "n": 2
+    },
+    {
+     "id": "1513b-a-special-rapporteur-held-at-an-airport-costa-rica-and-francesca-albanese-",
+     "title": "15.13B A Special Rapporteur Held at an Airport: Costa Rica and Francesca Albanese (26-28 November 2026)",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
      "n": 2
     },
     {
@@ -1397,78 +1680,9 @@
      "title": "15.2 Arms Embargoes",
      "part": "PART XV - THE INTERNATIONAL VERDICT",
      "n": 2
-    },
-    {
-     "id": "67-the-gaza-ceasefire-october-2025-and-post-ceasefire-conduct",
-     "title": "6.7 The Gaza Ceasefire (October 2025) and Post-Ceasefire Conduct",
-     "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
-     "n": 2
-    },
-    {
-     "id": "132-the-united-states---217-billion",
-     "title": "13.2 The United States - $21.7 Billion",
-     "part": "PART XIII - WESTERN COMPLICITY",
-     "n": 1
-    },
-    {
-     "id": "2110-the-green-party-motion-on-zionism-4-october-2026-and-the-polling-on-attitud",
-     "title": "21.10 The Green Party Motion on Zionism (4 October 2026) and the Polling on Attitudes by Party",
-     "part": "PART XXI - THE WEAPONISATION OF ANTISEMITISM: ETYMOLOGY, THE IHRA DEFINITION, AND THE CONFLATION TRAP",
-     "n": 1
     }
    ],
-   "sections": 59,
-   "warrant": null,
-   "sanctions": []
-  },
-  {
-   "id": "maj-gen-gadi-eisenkot",
-   "name": "Maj. Gen. Gadi Eisenkot",
-   "role": "IDF Northern Command (later Chief of the General Staff)",
-   "class": "military",
-   "tier": "Military",
-   "statements": [
-    16
-   ],
-   "mentions": [
-    {
-     "id": "45-the-disqualification-of-every-arab-list-from-the-2026-knesset-election-23-24-",
-     "title": "4.5 The Disqualification of Every Arab List from the 2026 Knesset Election (23-24 September 2026)",
-     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
-     "n": 17
-    },
-    {
-     "id": "187-prior-intelligence-knowledge-the-jericho-wall-document-and-the-surveillance-",
-     "title": "18.7 Prior Intelligence Knowledge: The \"Jericho Wall\" Document and the Surveillance Failure",
-     "part": "PART XVIII - HAMAS'S OCTOBER 7, 2023 WAR CRIMES: THE DOCUMENTED RECORD AND LEGAL FRAMEWORK",
-     "n": 6
-    },
-    {
-     "id": "73-the-dahiya-doctrine---codified-disproportionality",
-     "title": "7.3 The Dahiya Doctrine - Codified Disproportionality",
-     "part": "PART VII - THE 2024 LEBANON WAR AND THE PAGER MASSACRE",
-     "n": 3
-    },
-    {
-     "id": "196-the-flydubai-flight-and-raf-fairford-the-claim-of-a-false-flag-tested-agains",
-     "title": "19.6 The Flydubai Flight and RAF Fairford: The Claim of a \"False Flag\" Tested Against the Record (27 September - 2 October 2026)",
-     "part": "PART XIX - COMPLEXITY, COUNTER-EVIDENCE, AND ANALYTICAL LIMITATIONS",
-     "n": 2
-    },
-    {
-     "id": "93-the-annexation-drive",
-     "title": "9.3 The Annexation Drive",
-     "part": "PART IX - THE WEST BANK GENOCIDE AND OPERATION \"IRON WALL\"",
-     "n": 2
-    },
-    {
-     "id": "1511-american-public-opinion-the-same-collapse-measured-independently",
-     "title": "15.11 American Public Opinion: The Same Collapse, Measured Independently",
-     "part": "PART XV - THE INTERNATIONAL VERDICT",
-     "n": 1
-    }
-   ],
-   "sections": 31,
+   "sections": 68,
    "warrant": null,
    "sanctions": []
   },
@@ -1483,10 +1697,28 @@
    ],
    "mentions": [
     {
+     "id": "614a-the-herzog-interview-on-the-bbc-the-complaint-to-the-director-general-13-14",
+     "title": "6.14A The Herzog Interview on the BBC: The Complaint to the Director General (13-14 December 2026)",
+     "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
+     "n": 30
+    },
+    {
      "id": "45-the-disqualification-of-every-arab-list-from-the-2026-knesset-election-23-24-",
      "title": "4.5 The Disqualification of Every Arab List from the 2026 Knesset Election (23-24 September 2026)",
      "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
      "n": 8
+    },
+    {
+     "id": "159e-the-bbc-the-charge-of-complicity-the-evidence-for-it-the-reply-and-the-lega",
+     "title": "15.9E The BBC: The Charge of Complicity, the Evidence for It, the Reply, and the Legal Test (to 17 December 2026)",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 5
+    },
+    {
+     "id": "614-the-ceasefire-in-name-only-gaza-5-12-december-2026",
+     "title": "6.14 The \"Ceasefire in Name Only\": Gaza, 5-12 December 2026",
+     "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
+     "n": 5
     },
     {
      "id": "62-the-specific-intent-dolus-specialis---documented-statements-by-israeli-offici",
@@ -1531,7 +1763,7 @@
      "n": 2
     }
    ],
-   "sections": 25,
+   "sections": 65,
    "warrant": null,
    "sanctions": []
   },
@@ -1575,39 +1807,6 @@
    "sanctions": []
   },
   {
-   "id": "jared-kushner",
-   "name": "Jared Kushner",
-   "role": "Senior adviser, first Trump administration (2017–2021); founder, Affinity Partners",
-   "class": "allied",
-   "tier": "Allied adviser",
-   "statements": [
-    62
-   ],
-   "mentions": [
-    {
-     "id": "156-the-board-of-peace---gaza-reconstruction-plan-and-its-contradictions",
-     "title": "15.6 The \"Board of Peace\" - Gaza Reconstruction Plan and Its Contradictions",
-     "part": "PART XV - THE INTERNATIONAL VERDICT",
-     "n": 9
-    },
-    {
-     "id": "610-the-30-july-2026-disarmament-agreement-and-its-immediate-rejection",
-     "title": "6.10 The 30 July 2026 Disarmament Agreement and Its Immediate Rejection",
-     "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
-     "n": 5
-    },
-    {
-     "id": "1512-cultural-figures-and-the-public-response-celebrities-artists-and-the-entert",
-     "title": "15.12 Cultural Figures and the Public Response: Celebrities, Artists and the Entertainment Industry",
-     "part": "PART XV - THE INTERNATIONAL VERDICT",
-     "n": 1
-    }
-   ],
-   "sections": 15,
-   "warrant": null,
-   "sanctions": []
-  },
-  {
    "id": "ed-miliband",
    "name": "Ed Miliband",
    "role": "Secretary of State for Foreign, Commonwealth and Development Affairs, United Kingdom",
@@ -1624,14 +1823,26 @@
      "n": 3
     },
     {
+     "id": "139a-the-palestine-action-proscription-in-the-courts-r-ammori-v-secretary-of-sta",
+     "title": "13.9A The Palestine Action Proscription in the Courts: *R (Ammori) v Secretary of State for the Home Department* (2026)",
+     "part": "PART XIII - WESTERN COMPLICITY",
+     "n": 2
+    },
+    {
+     "id": "614a-the-herzog-interview-on-the-bbc-the-complaint-to-the-director-general-13-14",
+     "title": "6.14A The Herzog Interview on the BBC: The Complaint to the Director General (13-14 December 2026)",
+     "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
+     "n": 2
+    },
+    {
      "id": "133-the-united-kingdom",
      "title": "13.3 The United Kingdom",
      "part": "PART XIII - WESTERN COMPLICITY",
      "n": 1
     },
     {
-     "id": "139a-the-palestine-action-proscription-in-the-courts-r-ammori-v-secretary-of-sta",
-     "title": "13.9A The Palestine Action Proscription in the Courts: *R (Ammori) v Secretary of State for the Home Department* (2026)",
+     "id": "133e-the-westminster-hall-debate-on-the-genocide-convention-duty-15-december-202",
+     "title": "13.3E The Westminster Hall Debate on the Genocide Convention Duty (15 December 2026)",
      "part": "PART XIII - WESTERN COMPLICITY",
      "n": 1
     },
@@ -1684,7 +1895,166 @@
      "n": 1
     }
    ],
-   "sections": 13,
+   "sections": 17,
+   "warrant": null,
+   "sanctions": []
+  },
+  {
+   "id": "jared-kushner",
+   "name": "Jared Kushner",
+   "role": "Senior adviser, first Trump administration (2017–2021); founder, Affinity Partners",
+   "class": "allied",
+   "tier": "Allied adviser",
+   "statements": [
+    62
+   ],
+   "mentions": [
+    {
+     "id": "156-the-board-of-peace---gaza-reconstruction-plan-and-its-contradictions",
+     "title": "15.6 The \"Board of Peace\" - Gaza Reconstruction Plan and Its Contradictions",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 9
+    },
+    {
+     "id": "610-the-30-july-2026-disarmament-agreement-and-its-immediate-rejection",
+     "title": "6.10 The 30 July 2026 Disarmament Agreement and Its Immediate Rejection",
+     "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
+     "n": 5
+    },
+    {
+     "id": "1512-cultural-figures-and-the-public-response-celebrities-artists-and-the-entert",
+     "title": "15.12 Cultural Figures and the Public Response: Celebrities, Artists and the Entertainment Industry",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 1
+    }
+   ],
+   "sections": 15,
+   "warrant": null,
+   "sanctions": []
+  },
+  {
+   "id": "donald-trump",
+   "name": "Donald Trump",
+   "role": "President of the United States",
+   "class": "allied",
+   "tier": "Allied government",
+   "statements": [
+    148
+   ],
+   "mentions": [
+    {
+     "id": "1513-the-architecture-of-non-accountability-press-exclusion-and-sanctions-on-the",
+     "title": "15.13 The Architecture of Non-Accountability: Press Exclusion and Sanctions on the Court",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 3
+    },
+    {
+     "id": "155-icc-arrest-warrant---effective-travel-restrictions",
+     "title": "15.5 ICC Arrest Warrant - Effective Travel Restrictions",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 2
+    },
+    {
+     "id": "196-the-flydubai-flight-and-raf-fairford-the-claim-of-a-false-flag-tested-agains",
+     "title": "19.6 The Flydubai Flight and RAF Fairford: The Claim of a \"False Flag\" Tested Against the Record (27 September - 2 October 2026)",
+     "part": "PART XIX - COMPLEXITY, COUNTER-EVIDENCE, AND ANALYTICAL LIMITATIONS",
+     "n": 2
+    },
+    {
+     "id": "1511-american-public-opinion-the-same-collapse-measured-independently",
+     "title": "15.11 American Public Opinion: The Same Collapse, Measured Independently",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 1
+    },
+    {
+     "id": "1513b-a-special-rapporteur-held-at-an-airport-costa-rica-and-francesca-albanese-",
+     "title": "15.13B A Special Rapporteur Held at an Airport: Costa Rica and Francesca Albanese (26-28 November 2026)",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 1
+    },
+    {
+     "id": "152-arms-embargoes",
+     "title": "15.2 Arms Embargoes",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 1
+    },
+    {
+     "id": "153e-the-eighty-first-general-assembly-what-was-said-from-the-podium-22-septembe",
+     "title": "15.3E The Eighty-First General Assembly: What Was Said From the Podium (22 September 2026)",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 1
+    },
+    {
+     "id": "199-jeffrey-epstein-and-israel-what-the-documents-establish-what-is-alleged-and-",
+     "title": "19.9 Jeffrey Epstein and Israel: What the Documents Establish, What Is Alleged, and What Is Contested (22 December 2026)",
+     "part": "PART XIX - COMPLEXITY, COUNTER-EVIDENCE, AND ANALYTICAL LIMITATIONS",
+     "n": 1
+    }
+   ],
+   "sections": 12,
+   "warrant": null,
+   "sanctions": []
+  },
+  {
+   "id": "yair-lapid",
+   "name": "Yair Lapid",
+   "role": "Leader of the Opposition; Prime Minister of Israel, 2022",
+   "class": "government",
+   "tier": "Former head of government",
+   "statements": [
+    93
+   ],
+   "mentions": [
+    {
+     "id": "45-the-disqualification-of-every-arab-list-from-the-2026-knesset-election-23-24-",
+     "title": "4.5 The Disqualification of Every Arab List from the 2026 Knesset Election (23-24 September 2026)",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
+     "n": 4
+    },
+    {
+     "id": "45b-the-new-foreign-minister-reopens-the-dublin-embassy-and-returns-the-ambassad",
+     "title": "4.5B The New Foreign Minister Reopens the Dublin Embassy and Returns the Ambassador to Madrid (13 December 2026): Reputational Repair, Not a Change of Conduct",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
+     "n": 2
+    },
+    {
+     "id": "1512j-the-eu-reset-with-the-eisenkot-government-and-the-shelving-of-sanctions-13",
+     "title": "15.12J The EU \"Reset\" with the Eisenkot Government and the Shelving of Sanctions (13-15 December 2026)",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 1
+    },
+    {
+     "id": "196-the-flydubai-flight-and-raf-fairford-the-claim-of-a-false-flag-tested-agains",
+     "title": "19.6 The Flydubai Flight and RAF Fairford: The Claim of a \"False Flag\" Tested Against the Record (27 September - 2 October 2026)",
+     "part": "PART XIX - COMPLEXITY, COUNTER-EVIDENCE, AND ANALYTICAL LIMITATIONS",
+     "n": 1
+    },
+    {
+     "id": "45d-the-jerusalem-protest-at-the-chords-bridge-15-december-2026-and-the-prime-mi",
+     "title": "4.5D The Jerusalem Protest at the Chords Bridge (15 December 2026) and the Prime Minister's Response (16 December 2026): \"Death to Arabs\" Again, and a Spread to the North",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
+     "n": 1
+    },
+    {
+     "id": "614b-the-yellow-line-human-rights-watch-on-aid-access-15-december-2026-and-on-th",
+     "title": "6.14B The Yellow Line: Human Rights Watch on Aid Access (15 December 2026) and on the Killing and Wounding of Children (17 December 2026), and the Toll at 15 December",
+     "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
+     "n": 1
+    },
+    {
+     "id": "63a-the-rafah-humanitarian-city-plan-july-2025-and-the-israeli-legal-revolt-agai",
+     "title": "6.3A The Rafah \"Humanitarian City\" Plan (July 2025) and the Israeli Legal Revolt Against It",
+     "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
+     "n": 1
+    },
+    {
+     "id": "83a-the-israeli-shell-that-killed-four-un-peacekeepers-at-undof-position-12a-mou",
+     "title": "8.3A The Israeli Shell That Killed Four UN Peacekeepers at UNDOF Position 12A, Mount Hermon (16 December 2026)",
+     "part": "PART VIII - REGIONAL AGGRESSION: SYRIA, YEMEN, IRAN",
+     "n": 1
+    }
+   ],
+   "sections": 12,
    "warrant": null,
    "sanctions": []
   },
@@ -1722,57 +2092,6 @@
    "sanctions": []
   },
   {
-   "id": "donald-trump",
-   "name": "Donald Trump",
-   "role": "President of the United States",
-   "class": "allied",
-   "tier": "Allied government",
-   "statements": [
-    148
-   ],
-   "mentions": [
-    {
-     "id": "1513-the-architecture-of-non-accountability-press-exclusion-and-sanctions-on-the",
-     "title": "15.13 The Architecture of Non-Accountability: Press Exclusion and Sanctions on the Court",
-     "part": "PART XV - THE INTERNATIONAL VERDICT",
-     "n": 2
-    },
-    {
-     "id": "155-icc-arrest-warrant---effective-travel-restrictions",
-     "title": "15.5 ICC Arrest Warrant - Effective Travel Restrictions",
-     "part": "PART XV - THE INTERNATIONAL VERDICT",
-     "n": 2
-    },
-    {
-     "id": "196-the-flydubai-flight-and-raf-fairford-the-claim-of-a-false-flag-tested-agains",
-     "title": "19.6 The Flydubai Flight and RAF Fairford: The Claim of a \"False Flag\" Tested Against the Record (27 September - 2 October 2026)",
-     "part": "PART XIX - COMPLEXITY, COUNTER-EVIDENCE, AND ANALYTICAL LIMITATIONS",
-     "n": 2
-    },
-    {
-     "id": "1511-american-public-opinion-the-same-collapse-measured-independently",
-     "title": "15.11 American Public Opinion: The Same Collapse, Measured Independently",
-     "part": "PART XV - THE INTERNATIONAL VERDICT",
-     "n": 1
-    },
-    {
-     "id": "152-arms-embargoes",
-     "title": "15.2 Arms Embargoes",
-     "part": "PART XV - THE INTERNATIONAL VERDICT",
-     "n": 1
-    },
-    {
-     "id": "153e-the-eighty-first-general-assembly-what-was-said-from-the-podium-22-septembe",
-     "title": "15.3E The Eighty-First General Assembly: What Was Said From the Podium (22 September 2026)",
-     "part": "PART XV - THE INTERNATIONAL VERDICT",
-     "n": 1
-    }
-   ],
-   "sections": 9,
-   "warrant": null,
-   "sanctions": []
-  },
-  {
    "id": "david-lammy",
    "name": "David Lammy",
    "role": "Foreign Secretary, United Kingdom",
@@ -1789,13 +2108,19 @@
      "n": 4
     },
     {
+     "id": "133e-the-westminster-hall-debate-on-the-genocide-convention-duty-15-december-202",
+     "title": "13.3E The Westminster Hall Debate on the Genocide Convention Duty (15 December 2026)",
+     "part": "PART XIII - WESTERN COMPLICITY",
+     "n": 4
+    },
+    {
      "id": "139-lawfare-against-humanitarian-organisations-the-attempt-to-proscribe-médecins",
      "title": "13.9 Lawfare Against Humanitarian Organisations: The Attempt to Proscribe Médecins Sans Frontières",
      "part": "PART XIII - WESTERN COMPLICITY",
      "n": 2
     }
    ],
-   "sections": 6,
+   "sections": 10,
    "warrant": null,
    "sanctions": []
   },
@@ -1838,9 +2163,15 @@
      "title": "6.11 The Christian Community of Gaza (2023-2026)",
      "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
      "n": 1
+    },
+    {
+     "id": "98-two-churches-and-a-monastery-taybeh-aboud-and-saint-chariton-1-2-december-202",
+     "title": "9.8 Two Churches and a Monastery: Taybeh, Aboud and Saint Chariton (1-2 December 2026)",
+     "part": "PART IX - THE WEST BANK GENOCIDE AND OPERATION \"IRON WALL\"",
+     "n": 1
     }
    ],
-   "sections": 6,
+   "sections": 7,
    "warrant": null,
    "sanctions": []
   },
@@ -1873,10 +2204,76 @@
      "n": 1
     },
     {
+     "id": "22a-tantura-22-23-may-1948-the-massacre-allegation-the-katz-libel-suit-the-2022-",
+     "title": "2.2A Tantura (22-23 May 1948): The Massacre Allegation, the Katz Libel Suit, the 2022 Film and the 2023 Graves Study",
+     "part": "PART II - THE NAKBA: PLAN DALET, THE MASSACRES, AND THE MANUFACTURED REFUGEE CRISIS",
+     "n": 1
+    },
+    {
      "id": "242a-the-witnesses-israeli-jewish-and-international",
      "title": "24.2A The Witnesses: Israeli, Jewish, and International",
      "part": "PART XXIV - THE \"TERRORIST STATE\" DESIGNATION: THE CASE, THE STANDARD, AND THE OBJECTION",
      "n": 1
+    }
+   ],
+   "sections": 6,
+   "warrant": null,
+   "sanctions": []
+  },
+  {
+   "id": "orit-strock",
+   "name": "Orit Strock",
+   "role": "Minister of Settlements and National Projects",
+   "class": "government",
+   "tier": "Cabinet",
+   "statements": [
+    153
+   ],
+   "mentions": [
+    {
+     "id": "107b-the-commissions-fifth-report-to-the-general-assembly-genocidal-acts-after-t",
+     "title": "10.7B The Commission's Fifth Report to the General Assembly: Genocidal Acts After the Ceasefire and Crimes Against Humanity in the West Bank (A/81/430, 26 October 2026)",
+     "part": "PART X - DETENTION, TORTURE, AND SDE TEIMAN",
+     "n": 2
+    },
+    {
+     "id": "610-the-30-july-2026-disarmament-agreement-and-its-immediate-rejection",
+     "title": "6.10 The 30 July 2026 Disarmament Agreement and Its Immediate Rejection",
+     "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
+     "n": 2
+    },
+    {
+     "id": "97-jericho-the-end-of-the-hebron-operation-and-the-record-month-2-15-november-20",
+     "title": "9.7 Jericho, the End of the Hebron Operation and the Record Month (2-15 November 2026)",
+     "part": "PART IX - THE WEST BANK GENOCIDE AND OPERATION \"IRON WALL\"",
+     "n": 2
+    }
+   ],
+   "sections": 6,
+   "warrant": null,
+   "sanctions": []
+  },
+  {
+   "id": "ahad-ha-am-asher-ginsberg",
+   "name": "Ahad Ha'am (Asher Ginsberg)",
+   "role": "Founder of Cultural Zionism",
+   "class": "historic",
+   "tier": "Founder",
+   "statements": [
+    0
+   ],
+   "mentions": [
+    {
+     "id": "10-the-movements-own-self-description-and-jewish-dissent-from-it-before-1917",
+     "title": "1.0 The Movement's Own Self-Description, and Jewish Dissent From It, Before 1917",
+     "part": "PART I - PRE-STATE FOUNDATIONS: THE COLONIAL MANDATE AND ZIONIST PARAMILITARIES (1917–1948)",
+     "n": 3
+    },
+    {
+     "id": "233-jewish-and-israeli-scholars",
+     "title": "23.3 Jewish and Israeli Scholars",
+     "part": "PART XXIII - JEWISH OPPOSITION TO ZIONISM AND TO THE CONDUCT OF THE STATE: THE RELIGIOUS, INTELLECTUAL AND ORGANISATIONAL RECORD",
+     "n": 2
     }
    ],
    "sections": 5,
@@ -2004,26 +2401,32 @@
    "sanctions": []
   },
   {
-   "id": "orit-strock",
-   "name": "Orit Strock",
-   "role": "Minister of Settlements and National Projects",
-   "class": "government",
-   "tier": "Cabinet",
+   "id": "wes-streeting",
+   "name": "Wes Streeting",
+   "role": "Secretary of State for Defence, United Kingdom",
+   "class": "allied",
+   "tier": "Allied government",
    "statements": [
-    153
+    123
    ],
    "mentions": [
     {
-     "id": "107b-the-commissions-fifth-report-to-the-general-assembly-genocidal-acts-after-t",
-     "title": "10.7B The Commission's Fifth Report to the General Assembly: Genocidal Acts After the Ceasefire and Crimes Against Humanity in the West Bank (A/81/430, 26 October 2026)",
-     "part": "PART X - DETENTION, TORTURE, AND SDE TEIMAN",
+     "id": "133a-what-british-ministers-said-and-what-the-british-state-did-2023-2026",
+     "title": "13.3A What British Ministers Said, and What the British State Did (2023-2026)",
+     "part": "PART XIII - WESTERN COMPLICITY",
      "n": 2
     },
     {
-     "id": "97-jericho-the-end-of-the-hebron-operation-and-the-record-month-2-15-november-20",
-     "title": "9.7 Jericho, the End of the Hebron Operation and the Record Month (2-15 November 2026)",
-     "part": "PART IX - THE WEST BANK GENOCIDE AND OPERATION \"IRON WALL\"",
-     "n": 2
+     "id": "133-the-united-kingdom",
+     "title": "13.3 The United Kingdom",
+     "part": "PART XIII - WESTERN COMPLICITY",
+     "n": 1
+    },
+    {
+     "id": "139a-the-palestine-action-proscription-in-the-courts-r-ammori-v-secretary-of-sta",
+     "title": "13.9A The Palestine Action Proscription in the Courts: *R (Ammori) v Secretary of State for the Home Department* (2026)",
+     "part": "PART XIII - WESTERN COMPLICITY",
+     "n": 1
     }
    ],
    "sections": 4,
@@ -2031,23 +2434,74 @@
    "sanctions": []
   },
   {
-   "id": "ahad-ha-am-asher-ginsberg",
-   "name": "Ahad Ha'am (Asher Ginsberg)",
-   "role": "Founder of Cultural Zionism",
-   "class": "historic",
-   "tier": "Founder",
+   "id": "yuli-novak",
+   "name": "Yuli Novak",
+   "role": "Executive Director, B'Tselem",
+   "class": "dissent",
+   "tier": "Israeli human rights organisation",
    "statements": [
-    0
+    96
    ],
    "mentions": [
     {
-     "id": "10-the-movements-own-self-description-and-jewish-dissent-from-it-before-1917",
-     "title": "1.0 The Movement's Own Self-Description, and Jewish Dissent From It, Before 1917",
-     "part": "PART I - PRE-STATE FOUNDATIONS: THE COLONIAL MANDATE AND ZIONIST PARAMILITARIES (1917–1948)",
-     "n": 3
+     "id": "143a-btselems-executive-director-on-apartheid-and-genocide-in-the-first-person-z",
+     "title": "14.3A B'Tselem's Executive Director on Apartheid and Genocide, in the First Person (Zeteo, 15 January 2026)",
+     "part": "PART XIV - VOICES FROM WITHIN ISRAEL AND THE HOLOCAUST SURVIVOR COMMUNITY",
+     "n": 1
+    },
+    {
+     "id": "242a-the-witnesses-israeli-jewish-and-international",
+     "title": "24.2A The Witnesses: Israeli, Jewish, and International",
+     "part": "PART XXIV - THE \"TERRORIST STATE\" DESIGNATION: THE CASE, THE STANDARD, AND THE OBJECTION",
+     "n": 1
+    },
+    {
+     "id": "618-btselem-on-the-destruction-of-gazas-education-system-1-december-2026",
+     "title": "6.18 B'Tselem on the Destruction of Gaza's Education System (1 December 2026)",
+     "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
+     "n": 1
+    },
+    {
+     "id": "95-the-west-bank-in-the-last-week-of-september-2026-the-security-council-briefin",
+     "title": "9.5 The West Bank in the Last Week of September 2026: The Security Council Briefing, the Sukkot Closure, the E1 Tender and B'Tselem's \"Elimination Project\"",
+     "part": "PART IX - THE WEST BANK GENOCIDE AND OPERATION \"IRON WALL\"",
+     "n": 1
     }
    ],
-   "sections": 3,
+   "sections": 4,
+   "warrant": null,
+   "sanctions": []
+  },
+  {
+   "id": "yuval-abraham",
+   "name": "Yuval Abraham",
+   "role": "Israeli journalist and co-director of NAZA",
+   "class": "dissent",
+   "tier": "Israeli journalist",
+   "statements": [
+    136
+   ],
+   "mentions": [
+    {
+     "id": "141a-the-naza-documentary---twenty-four-soldiers-and-intelligence-officers-on-ca",
+     "title": "14.1A The NAZA Documentary - Twenty-Four Soldiers and Intelligence Officers, on Camera",
+     "part": "PART XIV - VOICES FROM WITHIN ISRAEL AND THE HOLOCAUST SURVIVOR COMMUNITY",
+     "n": 2
+    },
+    {
+     "id": "141e-naza-free-to-watch-the-guardians-post-of-15-december-2026-the-no-innocent-p",
+     "title": "14.1E NAZA Free to Watch: The Guardian's Post of 15 December 2026, the \"No Innocent People in Gaza\" Subtitle, and the Anonymity Question",
+     "part": "PART XIV - VOICES FROM WITHIN ISRAEL AND THE HOLOCAUST SURVIVOR COMMUNITY",
+     "n": 1
+    },
+    {
+     "id": "143-israeli-holocaust-scholars-publicly-declaring-genocide",
+     "title": "14.3 Israeli Holocaust Scholars Publicly Declaring Genocide",
+     "part": "PART XIV - VOICES FROM WITHIN ISRAEL AND THE HOLOCAUST SURVIVOR COMMUNITY",
+     "n": 1
+    }
+   ],
+   "sections": 4,
    "warrant": null,
    "sanctions": []
   },
@@ -2071,6 +2525,33 @@
      "id": "153-sanctions-on-israeli-officials",
      "title": "15.3 Sanctions on Israeli Officials",
      "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 1
+    }
+   ],
+   "sections": 3,
+   "warrant": null,
+   "sanctions": []
+  },
+  {
+   "id": "lt-gen-rafael-eitan",
+   "name": "Lt. Gen. Rafael Eitan",
+   "role": "Chief of the General Staff of the IDF (1978–1983)",
+   "class": "military",
+   "tier": "Military",
+   "statements": [
+    12
+   ],
+   "mentions": [
+    {
+     "id": "53a-the-hebron-court-martial-and-the-chief-of-staffs-harassment-orders-1982-83",
+     "title": "5.3A The Hebron Court-Martial and the Chief of Staff's \"Harassment\" Orders (1982-83)",
+     "part": "PART V - THE PATTERN OF WAR CRIMES: A 75-YEAR RECORD",
+     "n": 2
+    },
+    {
+     "id": "2112-why-zionism-is-racism-the-editors-position-the-evidence-and-the-limits-of-c",
+     "title": "21.12 Why Zionism Is Racism: The Editors' Position, the Evidence, and the Limits of Consensus",
+     "part": "PART XXI - THE WEAPONISATION OF ANTISEMITISM: ETYMOLOGY, THE IHRA DEFINITION, AND THE CONFLATION TRAP",
      "n": 1
     }
    ],
@@ -2220,66 +2701,6 @@
    "sanctions": []
   },
   {
-   "id": "wes-streeting",
-   "name": "Wes Streeting",
-   "role": "Secretary of State for Defence, United Kingdom",
-   "class": "allied",
-   "tier": "Allied government",
-   "statements": [
-    123
-   ],
-   "mentions": [
-    {
-     "id": "133a-what-british-ministers-said-and-what-the-british-state-did-2023-2026",
-     "title": "13.3A What British Ministers Said, and What the British State Did (2023-2026)",
-     "part": "PART XIII - WESTERN COMPLICITY",
-     "n": 2
-    },
-    {
-     "id": "133-the-united-kingdom",
-     "title": "13.3 The United Kingdom",
-     "part": "PART XIII - WESTERN COMPLICITY",
-     "n": 1
-    }
-   ],
-   "sections": 3,
-   "warrant": null,
-   "sanctions": []
-  },
-  {
-   "id": "yair-lapid",
-   "name": "Yair Lapid",
-   "role": "Leader of the Opposition; Prime Minister of Israel, 2022",
-   "class": "government",
-   "tier": "Former head of government",
-   "statements": [
-    93
-   ],
-   "mentions": [
-    {
-     "id": "196-the-flydubai-flight-and-raf-fairford-the-claim-of-a-false-flag-tested-agains",
-     "title": "19.6 The Flydubai Flight and RAF Fairford: The Claim of a \"False Flag\" Tested Against the Record (27 September - 2 October 2026)",
-     "part": "PART XIX - COMPLEXITY, COUNTER-EVIDENCE, AND ANALYTICAL LIMITATIONS",
-     "n": 1
-    },
-    {
-     "id": "45-the-disqualification-of-every-arab-list-from-the-2026-knesset-election-23-24-",
-     "title": "4.5 The Disqualification of Every Arab List from the 2026 Knesset Election (23-24 September 2026)",
-     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
-     "n": 1
-    },
-    {
-     "id": "63a-the-rafah-humanitarian-city-plan-july-2025-and-the-israeli-legal-revolt-agai",
-     "title": "6.3A The Rafah \"Humanitarian City\" Plan (July 2025) and the Israeli Legal Revolt Against It",
-     "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
-     "n": 1
-    }
-   ],
-   "sections": 3,
-   "warrant": null,
-   "sanctions": []
-  },
-  {
    "id": "alex-karp",
    "name": "Alex Karp",
    "role": "Chief Executive Officer, Palantir Technologies",
@@ -2355,6 +2776,33 @@
    "sanctions": []
   },
   {
+   "id": "helen-mcentee",
+   "name": "Helen McEntee",
+   "role": "Minister for Foreign Affairs and Trade of Ireland",
+   "class": "allied",
+   "tier": "Serving foreign minister of an EU member state",
+   "statements": [
+    144
+   ],
+   "mentions": [
+    {
+     "id": "153d-a-member-state-acting-alone-and-its-foreign-minister-on-what-the-union-has-",
+     "title": "15.3D A Member State Acting Alone, and Its Foreign Minister on What the Union Has Not Done: Ireland's Settlement-Goods Act and the \"Erase a Population\" Characterisation (15-22 September 2026)",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 1
+    },
+    {
+     "id": "45b-the-new-foreign-minister-reopens-the-dublin-embassy-and-returns-the-ambassad",
+     "title": "4.5B The New Foreign Minister Reopens the Dublin Embassy and Returns the Ambassador to Madrid (13 December 2026): Reputational Repair, Not a Change of Conduct",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
+     "n": 1
+    }
+   ],
+   "sections": 2,
+   "warrant": null,
+   "sanctions": []
+  },
+  {
    "id": "king-abdullah-ii",
    "name": "King Abdullah II",
    "role": "King of the Hashemite Kingdom of Jordan",
@@ -2368,27 +2816,6 @@
      "id": "153e-the-eighty-first-general-assembly-what-was-said-from-the-podium-22-septembe",
      "title": "15.3E The Eighty-First General Assembly: What Was Said From the Podium (22 September 2026)",
      "part": "PART XV - THE INTERNATIONAL VERDICT",
-     "n": 2
-    }
-   ],
-   "sections": 2,
-   "warrant": null,
-   "sanctions": []
-  },
-  {
-   "id": "lt-gen-rafael-eitan",
-   "name": "Lt. Gen. Rafael Eitan",
-   "role": "Chief of the General Staff of the IDF (1978–1983)",
-   "class": "military",
-   "tier": "Military",
-   "statements": [
-    12
-   ],
-   "mentions": [
-    {
-     "id": "53a-the-hebron-court-martial-and-the-chief-of-staffs-harassment-orders-1982-83",
-     "title": "5.3A The Hebron Court-Martial and the Chief of Staff's \"Harassment\" Orders (1982-83)",
-     "part": "PART V - THE PATTERN OF WAR CRIMES: A 75-YEAR RECORD",
      "n": 2
     }
    ],
@@ -2487,73 +2914,19 @@
    "sanctions": []
   },
   {
-   "id": "yuli-novak",
-   "name": "Yuli Novak",
-   "role": "Executive Director, B'Tselem",
-   "class": "dissent",
-   "tier": "Israeli human rights organisation",
-   "statements": [
-    96
-   ],
-   "mentions": [
-    {
-     "id": "242a-the-witnesses-israeli-jewish-and-international",
-     "title": "24.2A The Witnesses: Israeli, Jewish, and International",
-     "part": "PART XXIV - THE \"TERRORIST STATE\" DESIGNATION: THE CASE, THE STANDARD, AND THE OBJECTION",
-     "n": 1
-    },
-    {
-     "id": "95-the-west-bank-in-the-last-week-of-september-2026-the-security-council-briefin",
-     "title": "9.5 The West Bank in the Last Week of September 2026: The Security Council Briefing, the Sukkot Closure, the E1 Tender and B'Tselem's \"Elimination Project\"",
-     "part": "PART IX - THE WEST BANK GENOCIDE AND OPERATION \"IRON WALL\"",
-     "n": 1
-    }
-   ],
-   "sections": 2,
-   "warrant": null,
-   "sanctions": []
-  },
-  {
-   "id": "yuval-abraham",
-   "name": "Yuval Abraham",
-   "role": "Israeli journalist and co-director of NAZA",
-   "class": "dissent",
-   "tier": "Israeli journalist",
-   "statements": [
-    136
-   ],
-   "mentions": [
-    {
-     "id": "141a-the-naza-documentary---twenty-four-soldiers-and-intelligence-officers-on-ca",
-     "title": "14.1A The NAZA Documentary - Twenty-Four Soldiers and Intelligence Officers, on Camera",
-     "part": "PART XIV - VOICES FROM WITHIN ISRAEL AND THE HOLOCAUST SURVIVOR COMMUNITY",
-     "n": 1
-    },
-    {
-     "id": "143-israeli-holocaust-scholars-publicly-declaring-genocide",
-     "title": "14.3 Israeli Holocaust Scholars Publicly Declaring Genocide",
-     "part": "PART XIV - VOICES FROM WITHIN ISRAEL AND THE HOLOCAUST SURVIVOR COMMUNITY",
-     "n": 1
-    }
-   ],
-   "sections": 2,
-   "warrant": null,
-   "sanctions": []
-  },
-  {
-   "id": "avigdor-lieberman",
-   "name": "Avigdor Lieberman",
-   "role": "Defence Minister of Israel",
+   "id": "amichai-eliyahu",
+   "name": "Amichai Eliyahu",
+   "role": "Heritage Minister",
    "class": "government",
    "tier": "Cabinet",
    "statements": [
-    23
+    53
    ],
    "mentions": [
     {
-     "id": "187-prior-intelligence-knowledge-the-jericho-wall-document-and-the-surveillance-",
-     "title": "18.7 Prior Intelligence Knowledge: The \"Jericho Wall\" Document and the Surveillance Failure",
-     "part": "PART XVIII - HAMAS'S OCTOBER 7, 2023 WAR CRIMES: THE DOCUMENTED RECORD AND LEGAL FRAMEWORK",
+     "id": "45b-the-new-foreign-minister-reopens-the-dublin-embassy-and-returns-the-ambassad",
+     "title": "4.5B The New Foreign Minister Reopens the Dublin Embassy and Returns the Ambassador to Madrid (13 December 2026): Reputational Repair, Not a Change of Conduct",
+     "part": "PART IV - THE CRIME OF APARTHEID: TWO PEOPLES, TWO SYSTEMS",
      "n": 1
     }
    ],
@@ -2625,19 +2998,19 @@
    "sanctions": []
   },
   {
-   "id": "helen-mcentee",
-   "name": "Helen McEntee",
-   "role": "Minister for Foreign Affairs and Trade of Ireland",
-   "class": "allied",
-   "tier": "Serving foreign minister of an EU member state",
+   "id": "meir-dagan",
+   "name": "Meir Dagan",
+   "role": "Former Director of the Mossad (2002–2011)",
+   "class": "dissent",
+   "tier": "Former intelligence chief",
    "statements": [
-    144
+    21
    ],
    "mentions": [
     {
-     "id": "153d-a-member-state-acting-alone-and-its-foreign-minister-on-what-the-union-has-",
-     "title": "15.3D A Member State Acting Alone, and Its Foreign Minister on What the Union Has Not Done: Ireland's Settlement-Goods Act and the \"Erase a Population\" Characterisation (15-22 September 2026)",
-     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "id": "85-the-20242025-escalation-against-iran",
+     "title": "8.5 The 2024–2025 Escalation Against Iran",
+     "part": "PART VIII - REGIONAL AGGRESSION: SYRIA, YEMEN, IRAN",
      "n": 1
     }
    ],
@@ -2695,20 +3068,6 @@
    "tier": "Legislature",
    "statements": [
     46
-   ],
-   "mentions": [],
-   "sections": 0,
-   "warrant": null,
-   "sanctions": []
-  },
-  {
-   "id": "amichai-eliyahu",
-   "name": "Amichai Eliyahu",
-   "role": "Heritage Minister",
-   "class": "government",
-   "tier": "Cabinet",
-   "statements": [
-    53
    ],
    "mentions": [],
    "sections": 0,
@@ -2786,6 +3145,20 @@
    "sanctions": []
   },
   {
+   "id": "lt-col-udi-ben-hamo",
+   "name": "Lt. Col. Udi Ben Hamo",
+   "role": "Founder of Solelim Derech, reported to be a reserve officer; speaking at a private Dor HaNitzachon seminar for pre-army trainees, not for the army",
+   "class": "civilian",
+   "tier": "Reserve officer (private seminar)",
+   "statements": [
+    165
+   ],
+   "mentions": [],
+   "sections": 0,
+   "warrant": null,
+   "sanctions": []
+  },
+  {
    "id": "maj-gen-res-giora-eiland",
    "name": "Maj. Gen. (res.) Giora Eiland",
    "role": "Former head of Israel's National Security Council; adviser to the Defence Minister during the campaign",
@@ -2821,20 +3194,6 @@
    "tier": "Cabinet",
    "statements": [
     43
-   ],
-   "mentions": [],
-   "sections": 0,
-   "warrant": null,
-   "sanctions": []
-  },
-  {
-   "id": "meir-dagan",
-   "name": "Meir Dagan",
-   "role": "Former Director of the Mossad (2002–2011)",
-   "class": "dissent",
-   "tier": "Former intelligence chief",
-   "statements": [
-    21
    ],
    "mentions": [],
    "sections": 0,
@@ -2891,20 +3250,6 @@
    "tier": "Cabinet",
    "statements": [
     9
-   ],
-   "mentions": [],
-   "sections": 0,
-   "warrant": null,
-   "sanctions": []
-  },
-  {
-   "id": "nissim-vaturi",
-   "name": "Nissim Vaturi",
-   "role": "Deputy Speaker of the Knesset (Likud)",
-   "class": "government",
-   "tier": "Legislature",
-   "statements": [
-    33
    ],
    "mentions": [],
    "sections": 0,
@@ -2997,6 +3342,12 @@
      "title": "13.8 Corporate and Platform Complicity",
      "part": "PART XIII - WESTERN COMPLICITY",
      "n": 4
+    },
+    {
+     "id": "1512l-other-items-from-the-sweep-of-10-17-december-2026-headlines-and-summaries-",
+     "title": "15.12L Other Items From the Sweep of 10-17 December 2026 (Headlines and Summaries Unless Stated)",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 2
     },
     {
      "id": "133a-what-british-ministers-said-and-what-the-british-state-did-2023-2026",
@@ -3136,15 +3487,15 @@
      "n": 3
     },
     {
-     "id": "1513-the-architecture-of-non-accountability-press-exclusion-and-sanctions-on-the",
-     "title": "15.13 The Architecture of Non-Accountability: Press Exclusion and Sanctions on the Court",
-     "part": "PART XV - THE INTERNATIONAL VERDICT",
-     "n": 1
-    },
-    {
      "id": "186-the-hannibal-directive-israel-killed-its-own-citizens-on-october-7",
      "title": "18.6 The Hannibal Directive: Israel Killed Its Own Citizens on October 7",
      "part": "PART XVIII - HAMAS'S OCTOBER 7, 2023 WAR CRIMES: THE DOCUMENTED RECORD AND LEGAL FRAMEWORK",
+     "n": 2
+    },
+    {
+     "id": "1513-the-architecture-of-non-accountability-press-exclusion-and-sanctions-on-the",
+     "title": "15.13 The Architecture of Non-Accountability: Press Exclusion and Sanctions on the Court",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
      "n": 1
     }
    ],
@@ -3164,6 +3515,12 @@
      "title": "13.8 Corporate and Platform Complicity",
      "part": "PART XIII - WESTERN COMPLICITY",
      "n": 5
+    },
+    {
+     "id": "1512g-ms-rachel-a-petition-to-cut-her-commercial-ties-and-a-broadcast-accusation",
+     "title": "15.12G Ms. Rachel: A Petition to Cut Her Commercial Ties, and a Broadcast Accusation (October-December 2026)",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 1
     },
     {
      "id": "1513-the-architecture-of-non-accountability-press-exclusion-and-sanctions-on-the",
