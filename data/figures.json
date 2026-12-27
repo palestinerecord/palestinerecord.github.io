@@ -79,6 +79,13 @@
    "note": "81% of UN member states",
    "source": "UN membership records",
    "ref": "§15.1"
+  },
+  {
+   "label": "Children who lost one or both parents",
+   "value": 60000,
+   "note": "UNICEF estimate, October 2026",
+   "source": "UNICEF",
+   "ref": "§6.3"
   }
  ],
  "gaza_toll_estimates": {

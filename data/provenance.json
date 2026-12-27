@@ -44,7 +44,7 @@
     "id": "un",
     "label": "United Nations bodies",
     "sources": 22,
-    "claims": 126
+    "claims": 127
    },
    {
     "id": "international-court",
@@ -91,8 +91,8 @@
   ]
  },
  "summary": {
-  "claims": 602,
-  "attributed": 500,
+  "claims": 603,
+  "attributed": 501,
   "unattributed": 102,
   "sources": 127,
   "origins": 14,
@@ -108,7 +108,7 @@
     "palestinian-ngo"
    ],
    "note": "The commonest objection to this record is that the casualty figures come from the Gaza Ministry of Health. This removes the ministry, the Palestinian Central Bureau of Statistics, WAFA and every Palestinian human rights organisation.",
-   "stands": 470,
+   "stands": 471,
    "falls": 30,
    "share": 94.0
   },
@@ -122,7 +122,7 @@
     "israeli-media"
    ],
    "note": "The mirror objection, that Israeli critics of the state are unrepresentative. This removes B'Tselem, Yesh Din, Breaking the Silence, Haaretz, the Israeli courts and the military’s own statements.",
-   "stands": 420,
+   "stands": 421,
    "falls": 80,
    "share": 84.0
   },
@@ -134,8 +134,8 @@
    ],
    "note": "The objection that UN bodies are institutionally hostile. This removes OCHA, UNRWA, the WHO, the Commission of Inquiry, the Special Rapporteurs and the IPC.",
    "stands": 431,
-   "falls": 69,
-   "share": 86.2
+   "falls": 70,
+   "share": 86.0
   },
   {
    "id": "no-ngo",
@@ -146,7 +146,7 @@
     "israeli-ngo"
    ],
    "note": "The objection that the NGO sector campaigns rather than reports. This removes Amnesty, Human Rights Watch and every organisation of that kind on any side.",
-   "stands": 396,
+   "stands": 397,
    "falls": 104,
    "share": 79.2
   },
@@ -162,8 +162,8 @@
    ],
    "note": "The hardest test the record can be put to: nothing Palestinian, nothing from the UN, nothing from an NGO. What is left is the Israeli state, the Israeli press, Israeli human rights organisations, Western states, Western courts, Western universities and the Western press.",
    "stands": 298,
-   "falls": 202,
-   "share": 59.6
+   "falls": 203,
+   "share": 59.5
   }
  ],
  "sources": [
@@ -376,6 +376,14 @@
    "claims": 8
   },
   {
+   "id": "unicef",
+   "name": "UNICEF",
+   "kind": "un",
+   "origin": "un",
+   "origin_label": "United Nations bodies",
+   "claims": 8
+  },
+  {
    "id": "amnesty",
    "name": "Amnesty International",
    "kind": "ngo",
@@ -442,14 +450,6 @@
   {
    "id": "un-sc",
    "name": "UN Security Council",
-   "kind": "un",
-   "origin": "un",
-   "origin_label": "United Nations bodies",
-   "claims": 7
-  },
-  {
-   "id": "unicef",
-   "name": "UNICEF",
    "kind": "un",
    "origin": "un",
    "origin_label": "United Nations bodies",
@@ -1187,7 +1187,7 @@
  "files": [
   {
    "file": "figures.json",
-   "claims": 71
+   "claims": 72
   },
   {
    "file": "statements.json",
@@ -1367,6 +1367,20 @@
     "un-membership"
    ],
    "id": "figures-states-recognising-palestine"
+  },
+  {
+   "file": "figures.json",
+   "path": "headline[9]",
+   "label": "Children who lost one or both parents",
+   "value": 60000,
+   "numeric": true,
+   "ref": "§6.3",
+   "date": "",
+   "source_text": "UNICEF",
+   "sources": [
+    "unicef"
+   ],
+   "id": "figures-children-who-lost-one-or-both-parents"
   },
   {
    "file": "figures.json",
