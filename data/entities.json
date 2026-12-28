@@ -1761,9 +1761,15 @@
      "title": "24.2 The Four Limbs of the Case",
      "part": "PART XXIV - THE \"TERRORIST STATE\" DESIGNATION: THE CASE, THE STANDARD, AND THE OBJECTION",
      "n": 2
+    },
+    {
+     "id": "915-christmas-2026-bethlehem-the-churches-and-the-official-greetings-15-25-decem",
+     "title": "9.15 Christmas 2026: Bethlehem, the Churches and the Official Greetings (15-25 December 2026)",
+     "part": "PART IX - THE WEST BANK GENOCIDE AND OPERATION \"IRON WALL\"",
+     "n": 2
     }
    ],
-   "sections": 65,
+   "sections": 67,
    "warrant": null,
    "sanctions": []
   },
@@ -1933,69 +1939,6 @@
    "sanctions": []
   },
   {
-   "id": "donald-trump",
-   "name": "Donald Trump",
-   "role": "President of the United States",
-   "class": "allied",
-   "tier": "Allied government",
-   "statements": [
-    148
-   ],
-   "mentions": [
-    {
-     "id": "1513-the-architecture-of-non-accountability-press-exclusion-and-sanctions-on-the",
-     "title": "15.13 The Architecture of Non-Accountability: Press Exclusion and Sanctions on the Court",
-     "part": "PART XV - THE INTERNATIONAL VERDICT",
-     "n": 3
-    },
-    {
-     "id": "155-icc-arrest-warrant---effective-travel-restrictions",
-     "title": "15.5 ICC Arrest Warrant - Effective Travel Restrictions",
-     "part": "PART XV - THE INTERNATIONAL VERDICT",
-     "n": 2
-    },
-    {
-     "id": "196-the-flydubai-flight-and-raf-fairford-the-claim-of-a-false-flag-tested-agains",
-     "title": "19.6 The Flydubai Flight and RAF Fairford: The Claim of a \"False Flag\" Tested Against the Record (27 September - 2 October 2026)",
-     "part": "PART XIX - COMPLEXITY, COUNTER-EVIDENCE, AND ANALYTICAL LIMITATIONS",
-     "n": 2
-    },
-    {
-     "id": "1511-american-public-opinion-the-same-collapse-measured-independently",
-     "title": "15.11 American Public Opinion: The Same Collapse, Measured Independently",
-     "part": "PART XV - THE INTERNATIONAL VERDICT",
-     "n": 1
-    },
-    {
-     "id": "1513b-a-special-rapporteur-held-at-an-airport-costa-rica-and-francesca-albanese-",
-     "title": "15.13B A Special Rapporteur Held at an Airport: Costa Rica and Francesca Albanese (26-28 November 2026)",
-     "part": "PART XV - THE INTERNATIONAL VERDICT",
-     "n": 1
-    },
-    {
-     "id": "152-arms-embargoes",
-     "title": "15.2 Arms Embargoes",
-     "part": "PART XV - THE INTERNATIONAL VERDICT",
-     "n": 1
-    },
-    {
-     "id": "153e-the-eighty-first-general-assembly-what-was-said-from-the-podium-22-septembe",
-     "title": "15.3E The Eighty-First General Assembly: What Was Said From the Podium (22 September 2026)",
-     "part": "PART XV - THE INTERNATIONAL VERDICT",
-     "n": 1
-    },
-    {
-     "id": "199-jeffrey-epstein-and-israel-what-the-documents-establish-what-is-alleged-and-",
-     "title": "19.9 Jeffrey Epstein and Israel: What the Documents Establish, What Is Alleged, and What Is Contested (22 December 2026)",
-     "part": "PART XIX - COMPLEXITY, COUNTER-EVIDENCE, AND ANALYTICAL LIMITATIONS",
-     "n": 1
-    }
-   ],
-   "sections": 12,
-   "warrant": null,
-   "sanctions": []
-  },
-  {
    "id": "yair-lapid",
    "name": "Yair Lapid",
    "role": "Leader of the Opposition; Prime Minister of Israel, 2022",
@@ -2051,6 +1994,75 @@
      "id": "83a-the-israeli-shell-that-killed-four-un-peacekeepers-at-undof-position-12a-mou",
      "title": "8.3A The Israeli Shell That Killed Four UN Peacekeepers at UNDOF Position 12A, Mount Hermon (16 December 2026)",
      "part": "PART VIII - REGIONAL AGGRESSION: SYRIA, YEMEN, IRAN",
+     "n": 1
+    },
+    {
+     "id": "915-christmas-2026-bethlehem-the-churches-and-the-official-greetings-15-25-decem",
+     "title": "9.15 Christmas 2026: Bethlehem, the Churches and the Official Greetings (15-25 December 2026)",
+     "part": "PART IX - THE WEST BANK GENOCIDE AND OPERATION \"IRON WALL\"",
+     "n": 1
+    }
+   ],
+   "sections": 13,
+   "warrant": null,
+   "sanctions": []
+  },
+  {
+   "id": "donald-trump",
+   "name": "Donald Trump",
+   "role": "President of the United States",
+   "class": "allied",
+   "tier": "Allied government",
+   "statements": [
+    148
+   ],
+   "mentions": [
+    {
+     "id": "1513-the-architecture-of-non-accountability-press-exclusion-and-sanctions-on-the",
+     "title": "15.13 The Architecture of Non-Accountability: Press Exclusion and Sanctions on the Court",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 3
+    },
+    {
+     "id": "155-icc-arrest-warrant---effective-travel-restrictions",
+     "title": "15.5 ICC Arrest Warrant - Effective Travel Restrictions",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 2
+    },
+    {
+     "id": "196-the-flydubai-flight-and-raf-fairford-the-claim-of-a-false-flag-tested-agains",
+     "title": "19.6 The Flydubai Flight and RAF Fairford: The Claim of a \"False Flag\" Tested Against the Record (27 September - 2 October 2026)",
+     "part": "PART XIX - COMPLEXITY, COUNTER-EVIDENCE, AND ANALYTICAL LIMITATIONS",
+     "n": 2
+    },
+    {
+     "id": "1511-american-public-opinion-the-same-collapse-measured-independently",
+     "title": "15.11 American Public Opinion: The Same Collapse, Measured Independently",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 1
+    },
+    {
+     "id": "1513b-a-special-rapporteur-held-at-an-airport-costa-rica-and-francesca-albanese-",
+     "title": "15.13B A Special Rapporteur Held at an Airport: Costa Rica and Francesca Albanese (26-28 November 2026)",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 1
+    },
+    {
+     "id": "152-arms-embargoes",
+     "title": "15.2 Arms Embargoes",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 1
+    },
+    {
+     "id": "153e-the-eighty-first-general-assembly-what-was-said-from-the-podium-22-septembe",
+     "title": "15.3E The Eighty-First General Assembly: What Was Said From the Podium (22 September 2026)",
+     "part": "PART XV - THE INTERNATIONAL VERDICT",
+     "n": 1
+    },
+    {
+     "id": "199-jeffrey-epstein-and-israel-what-the-documents-establish-what-is-alleged-and-",
+     "title": "19.9 Jeffrey Epstein and Israel: What the Documents Establish, What Is Alleged, and What Is Contested (22 December 2026)",
+     "part": "PART XIX - COMPLEXITY, COUNTER-EVIDENCE, AND ANALYTICAL LIMITATIONS",
      "n": 1
     }
    ],
