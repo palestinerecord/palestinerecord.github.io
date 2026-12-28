@@ -61,6 +61,7 @@ ORG_SPEAKERS = {
     'american-council-for-judaism',
     'amnesty-international',
     'anonymous-idf-officer',
+    'col-a-cogat',
     'b-tselem',
     'breaking-the-silence',
     'central-conference-of-american-rabbis',

@@ -38,7 +38,7 @@
     "id": "israeli-media",
     "label": "Israeli press",
     "sources": 9,
-    "claims": 93
+    "claims": 94
    },
    {
     "id": "un",
@@ -80,7 +80,7 @@
     "id": "data-project",
     "label": "Open datasets and derived figures",
     "sources": 4,
-    "claims": 66
+    "claims": 67
    },
    {
     "id": "archive",
@@ -91,13 +91,13 @@
   ]
  },
  "summary": {
-  "claims": 603,
-  "attributed": 501,
+  "claims": 604,
+  "attributed": 502,
   "unattributed": 102,
   "sources": 127,
   "origins": 14,
-  "multi_source": 196,
-  "independent": 163
+  "multi_source": 197,
+  "independent": 164
  },
  "switches": [
   {
@@ -108,7 +108,7 @@
     "palestinian-ngo"
    ],
    "note": "The commonest objection to this record is that the casualty figures come from the Gaza Ministry of Health. This removes the ministry, the Palestinian Central Bureau of Statistics, WAFA and every Palestinian human rights organisation.",
-   "stands": 471,
+   "stands": 472,
    "falls": 30,
    "share": 94.0
   },
@@ -122,9 +122,9 @@
     "israeli-media"
    ],
    "note": "The mirror objection, that Israeli critics of the state are unrepresentative. This removes B'Tselem, Yesh Din, Breaking the Silence, Haaretz, the Israeli courts and the military’s own statements.",
-   "stands": 421,
+   "stands": 422,
    "falls": 80,
-   "share": 84.0
+   "share": 84.1
   },
   {
    "id": "no-un",
@@ -133,9 +133,9 @@
     "un"
    ],
    "note": "The objection that UN bodies are institutionally hostile. This removes OCHA, UNRWA, the WHO, the Commission of Inquiry, the Special Rapporteurs and the IPC.",
-   "stands": 431,
+   "stands": 432,
    "falls": 70,
-   "share": 86.0
+   "share": 86.1
   },
   {
    "id": "no-ngo",
@@ -146,9 +146,9 @@
     "israeli-ngo"
    ],
    "note": "The objection that the NGO sector campaigns rather than reports. This removes Amnesty, Human Rights Watch and every organisation of that kind on any side.",
-   "stands": 397,
+   "stands": 398,
    "falls": 104,
-   "share": 79.2
+   "share": 79.3
   },
   {
    "id": "israeli-western-only",
@@ -161,9 +161,9 @@
     "data-project"
    ],
    "note": "The hardest test the record can be put to: nothing Palestinian, nothing from the UN, nothing from an NGO. What is left is the Israeli state, the Israeli press, Israeli human rights organisations, Western states, Western courts, Western universities and the Western press.",
-   "stands": 298,
+   "stands": 299,
    "falls": 203,
-   "share": 59.5
+   "share": 59.6
   }
  ],
  "sources": [
@@ -205,7 +205,7 @@
    "kind": "derived",
    "origin": "data-project",
    "origin_label": "Open datasets and derived figures",
-   "claims": 32
+   "claims": 33
   },
   {
    "id": "aljazeera",
@@ -232,6 +232,14 @@
    "claims": 28
   },
   {
+   "id": "haaretz",
+   "name": "Haaretz",
+   "kind": "press",
+   "origin": "israeli-media",
+   "origin_label": "Israeli press",
+   "claims": 20
+  },
+  {
    "id": "icj",
    "name": "International Court of Justice",
    "kind": "court",
@@ -246,14 +254,6 @@
    "origin": "media",
    "origin_label": "International press",
    "claims": 20
-  },
-  {
-   "id": "haaretz",
-   "name": "Haaretz",
-   "kind": "press",
-   "origin": "israeli-media",
-   "origin_label": "Israeli press",
-   "claims": 19
   },
   {
    "id": "remember-children",
@@ -1191,7 +1191,7 @@
   },
   {
    "file": "statements.json",
-   "claims": 166
+   "claims": 167
   },
   {
    "file": "elements.json",
@@ -4701,6 +4701,21 @@
   {
    "file": "statements.json",
    "path": "items[164]",
+   "label": "\"Col. A.\", COGAT",
+   "value": "There is no hunger in Gaza ... There were stockpiles of food in Gaza. Don't forget that this is an Arab, Gazan population whose DNA is to hoard, certainly when it comes to food.",
+   "numeric": false,
+   "ref": "",
+   "date": "January 2024",
+   "source_text": "Haaretz, January 2024, as quoted by Aaron Maté (15 January 2024) and The Electronic Intifada; shown on screen by Mehdi Hasan (Report §6.2, §19.7(D)).",
+   "sources": [
+    "haaretz",
+    "site-derived"
+   ],
+   "id": "statements-col-a-cogat"
+  },
+  {
+   "file": "statements.json",
+   "path": "items[165]",
    "label": "Bezalel Smotrich",
    "value": "We are standing stable here in Israel. We're going to be here forever. We will never establish a Palestinian state here.",
    "numeric": false,
@@ -4715,7 +4730,7 @@
   },
   {
    "file": "statements.json",
-   "path": "items[165]",
+   "path": "items[166]",
    "label": "Lt. Col. Udi Ben Hamo",
    "value": "And a four-year-old child, do you shoot? Do you understand? The answer has to be yes!",
    "numeric": false,

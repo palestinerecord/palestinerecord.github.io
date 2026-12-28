@@ -304,7 +304,7 @@
     80,
     83,
     100,
-    164,
+    165,
     109,
     115,
     150
@@ -350,7 +350,7 @@
      "id": "197-the-documented-record-of-official-israeli-disinformation-and-state-funded-in",
      "title": "19.7 The Documented Record of Official Israeli Disinformation and State-Funded Influence Operations",
      "part": "PART XIX - COMPLEXITY, COUNTER-EVIDENCE, AND ANALYTICAL LIMITATIONS",
-     "n": 2
+     "n": 3
     },
     {
      "id": "35b-the-jerusalem-day-flag-march-documented-public-incitement-in-occupied-east-j",
@@ -395,7 +395,7 @@
      "n": 1
     }
    ],
-   "sections": 44,
+   "sections": 45,
    "warrant": null,
    "sanctions": [
     {
@@ -3163,7 +3163,7 @@
    "class": "civilian",
    "tier": "Reserve officer (private seminar)",
    "statements": [
-    165
+    166
    ],
    "mentions": [],
    "sections": 0,
