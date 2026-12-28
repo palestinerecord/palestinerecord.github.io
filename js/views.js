@@ -190,11 +190,11 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=291" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=292" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
-          <p class="hero-lede" data-hero-lede>What has been done in Gaza and the Occupied Territories since 1917, with the source for every figure.</p>
+          <p class="hero-lede" data-hero-lede>Genocide. Apartheid. Occupation. What has been done to the Palestinians since 1917, with the source for every figure.</p>
           <div class="hero-figs" data-hero-meta>
             ${D.top.hero.map(f => `<a href="${f.to}"><b>${fmt(f.value)}${esc(f.suffix)}</b><span>${esc(f.label)}</span></a>`).join('')}
           </div>
@@ -312,11 +312,11 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=291" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=292" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
-          <p class="hero-lede" data-hero-lede>What has been done in Gaza and the Occupied Territories since 1917, with the source for every figure.</p>
+          <p class="hero-lede" data-hero-lede>Genocide. Apartheid. Occupation. What has been done to the Palestinians since 1917, with the source for every figure.</p>
           <div class="hero-figs" data-hero-meta>
             ${h.hero.map(f => `<a href="${f.to}"><b>${fmt(f.value)}${esc(f.suffix)}</b><span>${esc(f.label)}</span></a>`).join('')}
           </div>
@@ -3131,7 +3131,7 @@ const Views = (function () {
   }
 
   const SITE_TITLE = `${SITE} — Israel and the Occupied Territories, 1917–2026`;
-  const SITE_DESC = 'Every figure carries its source. A forensic survey of state conduct, alleged '
+  const SITE_DESC = 'Every figure carries its source. A forensic survey of state conduct, '
     + 'violations of international law, and the documented record — 1917 to 2026.';
 
   const META = {

@@ -43,7 +43,7 @@ DESCRIPTIONS = {
         'Every part, section, paragraph, list, table, chronology entry and bibliography '
         'entry of the report, converted losslessly by build.py and checked by '
         'verify.py. This is the whole document as structured data.',
-        'The report — A Forensic Academic Survey of State Conduct, Alleged Violations '
+        'The report — A Forensic Academic Survey of State Conduct, Violations '
         'of International Law, and the Documented Record (1917–2026).',
     ),
     'chronology.json': (

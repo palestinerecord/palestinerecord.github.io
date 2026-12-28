@@ -1,12 +1,12 @@
 # The Documented Record
 
-**Israel and the Occupied Territories, 1917–2026: an interactive forensic survey of state conduct, alleged violations of international law, and the documented record.**
+**Israel and the Occupied Territories, 1917–2026: an interactive forensic survey of state conduct, violations of international law, and the documented record.**
 
 **Live site: https://palestinerecord.github.io/**
 
 The Documented Record is a free, open website that sets out the record of Israel's conduct towards the Palestinian people from the British Mandate to the present. It holds every figure, finding, statement and source in that record, and it shows each one with the body that recorded it. Each figure is plotted, each quotation names its speaker, and each finding names the court, commission or organisation that made it. The data behind every chart is published as plain JSON that anyone can download.
 
-The record rests on a written survey: *The State of Israel and Occupied Territories: A Forensic Academic Survey of State Conduct, Alleged Violations of International Law, and the Documented Record (1917–2026)*. As of October 2026 it runs to about 231,000 words in 36 parts and 205 sections, with 15 tables and a bibliography of 101 works. The site reproduces it in full and builds everything else on it: 108 charts and maps, 29 datasets, a chronology of nearly 470 dated entries and a catalogue of 151 statements and findings.
+The record rests on a written survey: *The State of Israel and Occupied Territories: A Forensic Academic Survey of State Conduct, Violations of International Law, and the Documented Record (1917–2026)*. As of October 2026 it runs to about 231,000 words in 36 parts and 205 sections, with 15 tables and a bibliography of 101 works. The site reproduces it in full and builds everything else on it: 108 charts and maps, 29 datasets, a chronology of nearly 470 dated entries and a catalogue of 151 statements and findings.
 
 The casualty figures refresh automatically every night from the public feeds they come from. Everything else is revised by hand as courts, commissions and monitoring bodies publish.
 
