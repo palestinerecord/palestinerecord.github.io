@@ -4,7 +4,7 @@
   "site": "https://palestinerecord.github.io/",
   "licence": "The compilation is published for re-use with attribution to The Documented Record. The underlying figures are not ours to licence: each record names the body that recorded it, and that body's terms govern the figure itself.",
   "generated": "2026-12-29",
-  "total_bytes": 9002205,
+  "total_bytes": 9002277,
   "datasets": [
     {
       "path": "data/chart-events.json",
@@ -114,7 +114,7 @@
       "title": "The elements of the legal tests",
       "description": "The elements of genocide, apartheid and the grave breaches, each set against the evidence advanced for it and the body that made the finding.",
       "source": "Genocide Convention, Apartheid Convention, Rome Statute, Fourth Geneva Convention.",
-      "bytes": 32133,
+      "bytes": 32184,
       "records": null,
       "fields": [
         "meta",
@@ -122,7 +122,7 @@
         "instruments",
         "scorecard"
       ],
-      "updated": "2026-10-08"
+      "updated": "2026-12-29"
     },
     {
       "path": "data/entities.json",
@@ -215,7 +215,7 @@
       "title": "The pre-October-2023 baseline and the undercount",
       "description": "West Bank annual tolls and settler violence rates before October 2023, together with the undercount layer: the Lancet capture–recapture estimate, the Gaza Mortality Survey, and the bodies under the rubble.",
       "source": "B'Tselem, OCHA, The Lancet, and the Gaza Mortality Survey.",
-      "bytes": 9385,
+      "bytes": 9407,
       "records": null,
       "fields": [
         "meta",
@@ -224,7 +224,7 @@
         "settler_violence",
         "true_toll"
       ],
-      "updated": "2026-09-12"
+      "updated": "2026-12-29"
     },
     {
       "path": "data/legal.json",
@@ -378,13 +378,13 @@
       "title": "The linked source library",
       "description": "The evidentiary base grouped by kind: courts and tribunals, UN bodies, human rights organisations, open datasets, academic work, Israeli sources, journalism and archives.",
       "source": "Each entry links to the publisher.",
-      "bytes": 425443,
+      "bytes": 425442,
       "records": null,
       "fields": [
         "meta",
         "groups"
       ],
-      "updated": "2026-12-28"
+      "updated": "2026-12-29"
     },
     {
       "path": "data/statements.json",

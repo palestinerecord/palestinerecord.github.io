@@ -190,7 +190,7 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=298" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=299" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
@@ -312,7 +312,7 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=298" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=299" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
@@ -527,7 +527,7 @@ const Views = (function () {
           ${[
             { label: 'Undercount, capture–recapture', value: 41, unit: '%', note: 'The Lancet, January 2025 — traumatic-injury deaths only, to 30 June 2024', source: 'The Lancet' },
             { label: 'Undercount, household survey', value: 35, unit: '%', note: 'Gaza Mortality Survey — an independent method reaching the same conclusion', source: 'Lancet Global Health' },
-            { label: 'Estimated total mortality', value: D.history.true_toll.indirect.total, note: '75,200 violent deaths plus 16,300 non-violent excess deaths, to 5 January 2025', source: 'Gaza Mortality Survey' },
+            { label: 'Estimated total mortality', value: D.history.true_toll.indirect.total, note: '75,200 violent deaths plus 8,540 excess non-violent deaths, to 5 January 2025', source: 'Gaza Mortality Survey' },
           ].map((x, i) => statCard(x, ['red', 'red', 'amber'][i])).join('')}
         </div>
         <p class="chart-note" style="margin-top:18px">${esc(D.history.true_toll.indirect.note)}</p>
@@ -2069,7 +2069,7 @@ const Views = (function () {
         ${head('The determination', 'Who has found genocide, and when', 'The answer to <i>but who is actually calling it genocide?</i> is the list itself. Each finding below was reached independently, on the institution\'s own evidence and under its own procedure. Hover any point for the finding and its terms.')}
         ${chartCard('findings-time', 'Every determination on one axis', 'One dot per finding, placed on the date it was published. Institutions that have made a determination without a single dated report are counted in the chart below but not plotted here.', '§15.8', 'tall')}
         ${chartCard('findings-class', 'Determinations by class of institution', 'Counting institutions, not statements. The roster crosses courts, the UN\'s own machinery, the genocide-scholarship field, and Israeli, Palestinian and Jewish organisations.', '§15.8', '')}
-        <p class="note small">The determination is not a fringe position and it is not a single body\'s view. It has been reached by the UN\'s own investigative machinery, the world\'s principal genocide-scholars\' association, the three leading global human-rights organisations, Israeli and Jewish bodies, Palestinian human-rights institutions, and major faith and humanitarian organisations. The open question is not whether serious institutions have made the finding — they have, repeatedly and independently — but whether states will act on the duty to prevent that the finding triggers.</p>
+        <p class="note small">The determination is not a fringe position and it is not a single body\'s view. It has been reached by the UN\'s own investigative machinery, the world\'s principal genocide-scholars\' association, the leading global human-rights organisations, Israeli and Jewish bodies, Palestinian human-rights institutions, and major faith and humanitarian organisations. The open question is not whether serious institutions have made the finding — they have, repeatedly and independently — but whether states will act on the duty to prevent that the finding triggers.</p>
         <p class="note small">These are findings by courts, investigators and scholars. Where each <i>government</i> stands on the word is recorded separately, state by state with the words and the source, on the <a href="#/data/world">world page</a>: ${fmt(D.positions.genocide.un_counts.says || 0)} UN member states have called it genocide in their own words, and ${fmt(D.positions.genocide.un_counts.none || 0)} have said nothing on the record either way.</p>
       </section>
 

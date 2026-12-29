@@ -97,10 +97,10 @@
     },
     "indirect": {
       "label": "Indirect and non-violent deaths",
-      "note": "The Gaza Mortality Survey estimated a further 16,300 non-violent excess deaths over the same period — deaths from the collapse of the health system, water and food supply rather than from weapons. Total estimated mortality on that basis is approximately 83,650. The widely circulated figure of 186,000 comes from a 2024 correspondence letter in The Lancet applying an indirect-to-direct multiplier of 4:1 drawn from other conflicts; it is a projection of eventual total war-attributable mortality, not a body count, and is presented here as such. The Costs of War Project at Brown University has published in the same terms.",
+      "note": "The Gaza Mortality Survey estimated 16,300 non-violent deaths over the same period, 8,540 of them excess deaths — deaths from the collapse of the health system, water and food supply rather than from weapons. Violent deaths plus excess non-violent deaths come to approximately 83,740. The widely circulated figure of 186,000 comes from a 2024 correspondence letter in The Lancet applying an indirect-to-direct multiplier of 4:1 drawn from other conflicts; it is a projection of eventual total war-attributable mortality, not a body count, and is presented here as such. The Costs of War Project at Brown University has published in the same terms.",
       "violent": 75200,
-      "non_violent": 16300,
-      "total": 83650
+      "non_violent": 8540,
+      "total": 83740
     },
     "significance": "Under the Genocide Convention the legal question is the conduct and the intent, not the arithmetic. But the arithmetic matters to the public record: every figure quoted in this dashboard from the Ministry of Health is, on the evidence of three independent studies, a floor and not a ceiling."
   }
