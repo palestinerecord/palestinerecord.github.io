@@ -4,7 +4,7 @@
   "site": "https://palestinerecord.github.io/",
   "licence": "The compilation is published for re-use with attribution to The Documented Record. The underlying figures are not ours to licence: each record names the body that recorded it, and that body's terms govern the figure itself.",
   "generated": "2026-12-29",
-  "total_bytes": 9000855,
+  "total_bytes": 9002205,
   "datasets": [
     {
       "path": "data/chart-events.json",
@@ -43,13 +43,13 @@
       "title": "The chronology of recorded crimes",
       "description": "Appendix B of the report: every dated crime and massacre in the record, split out of report.json so the Timeline can be read without loading the full report.",
       "source": "The report, Appendix B.",
-      "bytes": 32028,
+      "bytes": 32031,
       "records": 191,
       "fields": [
         "meta",
         "entries"
       ],
-      "updated": "2026-12-25"
+      "updated": "2026-12-29"
     },
     {
       "path": "data/conduct-record.json",
@@ -342,7 +342,7 @@
       "title": "The report, described",
       "description": "The title, the counts (words, parts, sections, tables) and the full bibliography of the report, without the text — what a page needs to quote the report accurately when it is not reproducing it.",
       "source": "Derived from the report by build.py.",
-      "bytes": 31099,
+      "bytes": 31115,
       "records": null,
       "fields": [
         "title",
@@ -360,7 +360,7 @@
       "title": "The source report, parsed",
       "description": "Every part, section, paragraph, list, table, chronology entry and bibliography entry of the report, converted losslessly by build.py and checked by verify.py. This is the whole document as structured data.",
       "source": "The report — A Forensic Academic Survey of State Conduct, Violations of International Law, and the Documented Record (1917–2026).",
-      "bytes": 2823417,
+      "bytes": 2824748,
       "records": null,
       "fields": [
         "title",
