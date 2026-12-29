@@ -107,7 +107,7 @@ const App = (function () {
 
   /* A route whose data is large enough that loading it at boot would slow
      every other route down, and narrow enough that most readers never open it.
-     data/constituency.json is a quarter of a megabyte holding all 649 seats,
+     data/constituency.json is a quarter of a megabyte holding all 650 seats,
      and nothing outside its own route reads a byte of it. */
   const LAZY = { mp: ['constituency', 'data/constituency.json'] };
   const lazyPromises = {};

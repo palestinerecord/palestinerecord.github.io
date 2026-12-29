@@ -190,7 +190,7 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=299" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=300" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
@@ -312,7 +312,7 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=299" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=300" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
@@ -3119,12 +3119,12 @@ const Views = (function () {
 
       <section class="section">
         ${head('One level down', 'The member who holds your seat', 'This page names the people a court has named. '
-          + 'There is a second ledger for the people a reader elected: all 649 seats in the House of Commons, '
-          + 'how each member voted the three times the House divided on Gaza, and what the Register of Members\u2019 '
+          + 'There is a second ledger for the people a reader elected: all 650 seats in the House of Commons, '
+          + 'how each member voted in six Commons divisions on Gaza and related measures, and what the Register of Members\u2019 '
           + 'Financial Interests and the Electoral Commission record against their name. It is the only part of '
           + 'this record that a constituent can put to somebody directly.')}
         <div class="led-secs">
-          <a class="led-sec" href="#/mp">The constituency ledger<span>649 seats</span></a>
+          <a class="led-sec" href="#/mp">The constituency ledger<span>650 seats</span></a>
         </div>
       </section>
     </div>`;
@@ -3539,7 +3539,7 @@ const Views = (function () {
     </details>`;
   }
 
-  /* The two blocks of a row that are the same shape for all 649 members — every
+  /* The two blocks of a row that are the same shape for all 650 members — every
      division, and the signatures from the seat — are built when the row is
      opened. Written into every row up front they came to four megabytes of
      markup, most of it repeating petition titles, for rows most readers never
