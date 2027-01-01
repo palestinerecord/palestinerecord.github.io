@@ -62,7 +62,7 @@
     "id": "academic",
     "label": "Academic and peer-reviewed research",
     "sources": 13,
-    "claims": 29
+    "claims": 28
    },
    {
     "id": "western-state",
@@ -96,8 +96,8 @@
   "unattributed": 102,
   "sources": 127,
   "origins": 14,
-  "multi_source": 197,
-  "independent": 164
+  "multi_source": 196,
+  "independent": 163
  },
  "switches": [
   {
@@ -108,9 +108,9 @@
     "palestinian-ngo"
    ],
    "note": "The commonest objection to this record is that the casualty figures come from the Gaza Ministry of Health. This removes the ministry, the Palestinian Central Bureau of Statistics, WAFA and every Palestinian human rights organisation.",
-   "stands": 473,
-   "falls": 30,
-   "share": 94.0
+   "stands": 472,
+   "falls": 31,
+   "share": 93.8
   },
   {
    "id": "no-israeli",
@@ -161,9 +161,9 @@
     "data-project"
    ],
    "note": "The hardest test the record can be put to: nothing Palestinian, nothing from the UN, nothing from an NGO. What is left is the Israeli state, the Israeli press, Israeli human rights organisations, Western states, Western courts, Western universities and the Western press.",
-   "stands": 299,
-   "falls": 204,
-   "share": 59.4
+   "stands": 298,
+   "falls": 205,
+   "share": 59.2
   }
  ],
  "sources": [
@@ -584,14 +584,6 @@
    "claims": 5
   },
   {
-   "id": "morris",
-   "name": "Benny Morris and the Israeli New Historians",
-   "kind": "scholarship",
-   "origin": "academic",
-   "origin_label": "Academic and peer-reviewed research",
-   "claims": 4
-  },
-  {
    "id": "documentary",
    "name": "Documentary film and broadcast interviews",
    "kind": "press",
@@ -685,6 +677,14 @@
    "kind": "ngo",
    "origin": "palestinian-ngo",
    "origin_label": "Palestinian human rights organisations",
+   "claims": 3
+  },
+  {
+   "id": "morris",
+   "name": "Benny Morris and the Israeli New Historians",
+   "kind": "scholarship",
+   "origin": "academic",
+   "origin_label": "Academic and peer-reviewed research",
    "claims": 3
   },
   {
@@ -5895,10 +5895,9 @@
    "numeric": false,
    "ref": "",
    "date": "",
-   "source_text": "Aref al-Aref, al-Nakba (13,000); PCBS (15,000); Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (5,700–5,800); Stanley Sandler (6,373, of whom 2,373 civilians)",
+   "source_text": "Aref al-Aref, al-Nakba (13,000); PCBS (15,000)",
    "sources": [
-    "pcbs",
-    "morris"
+    "pcbs"
    ],
    "id": "long-record-the-nakba-and-the-1948-war"
   },

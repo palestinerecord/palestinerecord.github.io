@@ -23,11 +23,11 @@
     "start": 1947,
     "end": 1949,
     "killed": 13000,
-    "low": 5700,
+    "low": 13000,
     "high": 15000,
     "children": null,
     "counted": true,
-    "source": "Aref al-Aref, al-Nakba (13,000); PCBS (15,000); Benny Morris, The Birth of the Palestinian Refugee Problem Revisited (5,700–5,800); Stanley Sandler (6,373, of whom 2,373 civilians)",
+    "source": "Aref al-Aref, al-Nakba (13,000); PCBS (15,000)",
     "method": "Contemporaneous Palestinian enumeration by Aref al-Aref, later revised by historians working from Israeli military archives. No central register existed on either side.",
     "note": "Over 750,000 Palestinians were expelled or fled; 530 villages were destroyed and 11 towns and cities depopulated. The death toll is the least well established part of the 1948 record, because the population that would have counted it was the population being displaced."
    },

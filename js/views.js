@@ -190,7 +190,7 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=315" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=317" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
@@ -312,7 +312,7 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=315" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=317" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
@@ -3047,7 +3047,7 @@ const Views = (function () {
     const stats = [
       { value: M.persons, label: 'Persons on the ledger', note: 'each named by the report, by a court, or by a documented statement of their own' },
       { value: M.warrants, label: 'ICC arrest warrants', note: 'two against Israeli ministers and one against a Hamas commander, issued on the same day to the same standard' },
-      { value: M.sanctioned, label: 'Persons under sanction', note: 'and the direction runs both ways — two Israeli ministers for incitement, eight court officers and a UN mandate holder for pursuing the case' },
+      { value: M.sanctioned, label: 'Persons under sanction', note: 'and the direction runs both ways — two Israeli ministers for incitement, seven court officers and a UN mandate holder for pursuing the case' },
       { value: M.parties, label: 'States bound to arrest', note: 'every state party to the Rome Statute, under Articles 86 and 89(1)' },
     ];
 
