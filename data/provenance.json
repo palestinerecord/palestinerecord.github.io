@@ -91,9 +91,9 @@
   ]
  },
  "summary": {
-  "claims": 606,
+  "claims": 605,
   "attributed": 503,
-  "unattributed": 103,
+  "unattributed": 102,
   "sources": 127,
   "origins": 14,
   "multi_source": 197,
@@ -1191,7 +1191,7 @@
   },
   {
    "file": "statements.json",
-   "claims": 168
+   "claims": 167
   },
   {
    "file": "elements.json",
@@ -4742,18 +4742,6 @@
     "site-derived"
    ],
    "id": "statements-lt-col-udi-ben-hamo"
-  },
-  {
-   "file": "statements.json",
-   "path": "items[167]",
-   "label": "Benjamin Moser",
-   "value": "It's a foreign settler colonial regime that was implanted there at gunpoint.",
-   "numeric": false,
-   "ref": "",
-   "date": "October 2026",
-   "source_text": "Piers Morgan Uncensored, October 2026, clip circulated by @breezy_politics; full episode not viewed; automatic transcript (Report Part XXIII).",
-   "sources": [],
-   "id": "statements-benjamin-moser"
   },
   {
    "file": "elements.json",
