@@ -32,7 +32,7 @@
     "id": "israeli-ngo",
     "label": "Israeli human rights organisations",
     "sources": 7,
-    "claims": 62
+    "claims": 63
    },
    {
     "id": "israeli-media",
@@ -91,8 +91,8 @@
   ]
  },
  "summary": {
-  "claims": 605,
-  "attributed": 503,
+  "claims": 606,
+  "attributed": 504,
   "unattributed": 102,
   "sources": 127,
   "origins": 14,
@@ -108,7 +108,7 @@
     "palestinian-ngo"
    ],
    "note": "The commonest objection to this record is that the casualty figures come from the Gaza Ministry of Health. This removes the ministry, the Palestinian Central Bureau of Statistics, WAFA and every Palestinian human rights organisation.",
-   "stands": 472,
+   "stands": 473,
    "falls": 31,
    "share": 93.8
   },
@@ -123,8 +123,8 @@
    ],
    "note": "The mirror objection, that Israeli critics of the state are unrepresentative. This removes B'Tselem, Yesh Din, Breaking the Silence, Haaretz, the Israeli courts and the military’s own statements.",
    "stands": 423,
-   "falls": 80,
-   "share": 84.1
+   "falls": 81,
+   "share": 83.9
   },
   {
    "id": "no-un",
@@ -133,7 +133,7 @@
     "un"
    ],
    "note": "The objection that UN bodies are institutionally hostile. This removes OCHA, UNRWA, the WHO, the Commission of Inquiry, the Special Rapporteurs and the IPC.",
-   "stands": 433,
+   "stands": 434,
    "falls": 70,
    "share": 86.1
   },
@@ -147,8 +147,8 @@
    ],
    "note": "The objection that the NGO sector campaigns rather than reports. This removes Amnesty, Human Rights Watch and every organisation of that kind on any side.",
    "stands": 398,
-   "falls": 105,
-   "share": 79.1
+   "falls": 106,
+   "share": 79.0
   },
   {
    "id": "israeli-western-only",
@@ -161,9 +161,9 @@
     "data-project"
    ],
    "note": "The hardest test the record can be put to: nothing Palestinian, nothing from the UN, nothing from an NGO. What is left is the Israeli state, the Israeli press, Israeli human rights organisations, Western states, Western courts, Western universities and the Western press.",
-   "stands": 298,
+   "stands": 299,
    "falls": 205,
-   "share": 59.2
+   "share": 59.3
   }
  ],
  "sources": [
@@ -216,20 +216,20 @@
    "claims": 29
   },
   {
+   "id": "gaza-moh",
+   "name": "Gaza Ministry of Health",
+   "kind": "ministry",
+   "origin": "palestinian-official",
+   "origin_label": "Palestinian official bodies",
+   "claims": 29
+  },
+  {
    "id": "israel-tv",
    "name": "Israeli broadcast media",
    "kind": "press",
    "origin": "israeli-media",
    "origin_label": "Israeli press",
    "claims": 29
-  },
-  {
-   "id": "gaza-moh",
-   "name": "Gaza Ministry of Health",
-   "kind": "ministry",
-   "origin": "palestinian-official",
-   "origin_label": "Palestinian official bodies",
-   "claims": 28
   },
   {
    "id": "haaretz",
@@ -696,14 +696,6 @@
    "claims": 3
   },
   {
-   "id": "pal-civil-defence",
-   "name": "Gaza Civil Defence",
-   "kind": "agency",
-   "origin": "palestinian-official",
-   "origin_label": "Palestinian official bodies",
-   "claims": 3
-  },
-  {
    "id": "israel-cbs",
    "name": "Israeli Central Bureau of Statistics",
    "kind": "agency",
@@ -816,6 +808,14 @@
    "claims": 2
   },
   {
+   "id": "pal-civil-defence",
+   "name": "Gaza Civil Defence",
+   "kind": "agency",
+   "origin": "palestinian-official",
+   "origin_label": "Palestinian official bodies",
+   "claims": 2
+  },
+  {
    "id": "israel-archives",
    "name": "Israel State Archives and cabinet records",
    "kind": "archive",
@@ -877,6 +877,14 @@
    "kind": "archive",
    "origin": "palestinian-ngo",
    "origin_label": "Palestinian human rights organisations",
+   "claims": 2
+  },
+  {
+   "id": "peace-now",
+   "name": "Peace Now",
+   "kind": "ngo",
+   "origin": "israeli-ngo",
+   "origin_label": "Israeli human rights organisations",
    "claims": 2
   },
   {
@@ -1088,14 +1096,6 @@
    "claims": 1
   },
   {
-   "id": "peace-now",
-   "name": "Peace Now",
-   "kind": "ngo",
-   "origin": "israeli-ngo",
-   "origin_label": "Israeli human rights organisations",
-   "claims": 1
-  },
-  {
    "id": "reuters-institute",
    "name": "Reuters Institute for the Study of Journalism",
    "kind": "research",
@@ -1187,7 +1187,7 @@
  "files": [
   {
    "file": "figures.json",
-   "claims": 72
+   "claims": 73
   },
   {
    "file": "statements.json",
@@ -1575,7 +1575,7 @@
    "numeric": true,
    "ref": "",
    "date": "",
-   "source_text": "Gaza MoH / CPJ",
+   "source_text": "Gaza MoH (CPJ counts 245 across all theatres, 2 December 2026)",
    "sources": [
     "gaza-moh",
     "cpj"
@@ -1586,13 +1586,13 @@
    "file": "figures.json",
    "path": "protected_categories.items[6]",
    "label": "Civil defence",
-   "value": 140,
+   "value": 149,
    "numeric": true,
    "ref": "",
    "date": "",
-   "source_text": "Gaza Civil Defence",
+   "source_text": "Gaza MoH series, 31 December 2026",
    "sources": [
-    "pal-civil-defence"
+    "gaza-moh"
    ],
    "id": "figures-civil-defence"
   },
@@ -1610,6 +1610,20 @@
     "adalah"
    ],
    "id": "figures-the-legal-machinery-of-transfer-how-expulsion-became-title"
+  },
+  {
+   "file": "figures.json",
+   "path": "settlements.items[0]",
+   "label": "Official settlements",
+   "value": 163,
+   "numeric": true,
+   "ref": "",
+   "date": "",
+   "source_text": "Peace Now, 2026",
+   "sources": [
+    "peace-now"
+   ],
+   "id": "figures-official-settlements"
   },
   {
    "file": "figures.json",

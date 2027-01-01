@@ -32,8 +32,8 @@
      that has to run before first paint. Neither widens the set of origins
      script may be fetched from, which is the part that matters here. -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://cdn.jsdelivr.net; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' https://cdn.jsdelivr.net https://data.techforpalestine.org https://api.postcodes.io; worker-src 'self' blob:; base-uri 'self'; form-action 'none'; object-src 'none'">
-<link rel="icon" href="../assets/favicon.svg?v=322" type="image/svg+xml">
-<link rel="apple-touch-icon" href="../assets/flag-palestine.svg?v=322">
+<link rel="icon" href="../assets/favicon.svg?v=323" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/flag-palestine.svg?v=323">
 <style>.snapshot-note { max-width: 1280px; margin: 0 auto 28px; padding: 16px 20px;
   border: 1px solid rgba(217,164,65,.35); border-left: 3px solid #d9a441;
   border-radius: 12px; background: rgba(217,164,65,.07); font-size: 14px; line-height: 1.6; }
@@ -66,8 +66,8 @@
 <meta name="twitter:title" content="Provenance — pull the thread · The Documented Record">
 <meta name="twitter:description" content="Every claim joined to the bodies it rests on, with a switch that rejects a whole class of source and recounts what still stands without it.">
 <meta name="twitter:image" content="https://palestinerecord.github.io/assets/og/provenance.png">
-<link rel="preload" href="../css/style.css?v=322" as="style">
-<link rel="stylesheet" href="../css/style.css?v=322">
+<link rel="preload" href="../css/style.css?v=323" as="style">
+<link rel="stylesheet" href="../css/style.css?v=323">
 <!-- Before the stylesheet paints anything: a reader who chose the light theme
      should not be shown the dark one first. Inline and synchronous by
      necessity; a deferred script runs too late to prevent the flash. -->
@@ -82,7 +82,7 @@
 <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
 <!-- The first screen is painted from this one file; the request should be in
      flight while the parser is still in the head. -->
-<link rel="preload" href="../data/headline.json?v=322" as="fetch" type="application/json" crossorigin="" fetchpriority="high">
+<link rel="preload" href="../data/headline.json?v=323" as="fetch" type="application/json" crossorigin="" fetchpriority="high">
 
 
 
@@ -105,7 +105,7 @@
   "url": "https://palestinerecord.github.io/",
   "mainEntityOfPage": "https://palestinerecord.github.io/#/evidence",
   "image": "https://palestinerecord.github.io/assets/share-card.png",
-  "wordCount": 362878,
+  "wordCount": 362998,
   "dateModified": "2027-01-01",
   "temporalCoverage": "1917/2026",
   "keywords": ["Palestine", "Israel", "international humanitarian law", "Genocide Convention", "International Court of Justice", "International Criminal Court", "occupation", "Gaza", "West Bank"],
@@ -261,7 +261,7 @@
 
 <header class="topbar">
   <a class="brand" href="../index.html#/overview">
-    <img class="brand-mark flag-ps" src="../assets/flag-palestine.svg?v=322" alt="Flag of Palestine">
+    <img class="brand-mark flag-ps" src="../assets/flag-palestine.svg?v=323" alt="Flag of Palestine">
     <span class="brand-text">
       <strong>The Documented Record</strong>
       <em>Israel &amp; the Occupied Territories · 1917–2026</em>
@@ -323,7 +323,7 @@
     </div>
         <div class="grid c4">
           <div class="stat blue" data-tone="blue">
-      <div class="val" data-count="605">605</div>
+      <div class="val" data-count="606">606</div>
       <div class="lbl">Curated claims</div>
       <div class="note">every figure, statement, determination and record entry that carries a source, across 13 data files</div>
       
@@ -341,9 +341,9 @@
       
       
     </div><div class="stat amber" data-tone="amber">
-      <div class="val" data-count="59.2">59.2<span class="suffix">%</span></div>
+      <div class="val" data-count="59.3">59.3<span class="suffix">%</span></div>
       <div class="lbl">Still standing at the hardest setting</div>
-      <div class="note">keep only israeli and western sources — 298 of 503 attributed claims</div>
+      <div class="note">keep only israeli and western sources — 299 of 504 attributed claims</div>
       
       
     </div>
@@ -357,8 +357,8 @@
       <p>The commonest objection to a record like this one is not that a figure is wrong. It is that a class of source cannot be trusted. The answer here is not to defend the source but to remove it. Each setting deletes every body of that class and recounts what is left: a claim stands if it still has one source outside the classes removed, and falls if it does not. Nothing else on the page changes.</p>
     </div>
         <div class="chips" id="prov-switch"></div>
-        <div class="card prov-panel" id="prov-panel"><p class="prov-panel-lede">Every source in place. <b>503</b> of
-          605 claims carry at least one; 163 of them rest on
+        <div class="card prov-panel" id="prov-panel"><p class="prov-panel-lede">Every source in place. <b>504</b> of
+          606 claims carry at least one; 163 of them rest on
           two or more classes of source at once.</p></div>
         <div class="card chart-card" id="chart-provenance-switch" data-chart-card="provenance-switch" data-title="What survives each rejection" data-source="data/provenance.json" data-note="The share of attributed claims that still rest on at least one source outside the class removed.">
       <div class="chart-head">
@@ -409,7 +409,7 @@
     </tr><tr data-origin="israeli-ngo">
       <td>Israeli human rights organisations</td>
       <td class="num">7</td>
-      <td class="num">62</td>
+      <td class="num">63</td>
     </tr><tr data-origin="israeli-media">
       <td>Israeli press</td>
       <td class="num">9</td>
@@ -507,14 +507,14 @@
       <td>Al Jazeera</td>
       <td class="muted">International press</td>
       <td class="num">29</td>
+    </tr><tr class="prov-src" data-origin="palestinian-official" data-name="gaza ministry of health palestinian official bodies">
+      <td>Gaza Ministry of Health</td>
+      <td class="muted">Palestinian official bodies</td>
+      <td class="num">29</td>
     </tr><tr class="prov-src" data-origin="israeli-media" data-name="israeli broadcast media israeli press">
       <td>Israeli broadcast media</td>
       <td class="muted">Israeli press</td>
       <td class="num">29</td>
-    </tr><tr class="prov-src" data-origin="palestinian-official" data-name="gaza ministry of health palestinian official bodies">
-      <td>Gaza Ministry of Health</td>
-      <td class="muted">Palestinian official bodies</td>
-      <td class="num">28</td>
     </tr><tr class="prov-src" data-origin="israeli-media" data-name="haaretz israeli press">
       <td>Haaretz</td>
       <td class="muted">Israeli press</td>
@@ -747,10 +747,6 @@
       <td>Breaking the Silence</td>
       <td class="muted">Israeli human rights organisations</td>
       <td class="num">3</td>
-    </tr><tr class="prov-src" data-origin="palestinian-official" data-name="gaza civil defence palestinian official bodies">
-      <td>Gaza Civil Defence</td>
-      <td class="muted">Palestinian official bodies</td>
-      <td class="num">3</td>
     </tr><tr class="prov-src" data-origin="israeli-official" data-name="israeli central bureau of statistics israeli state, military and ministries">
       <td>Israeli Central Bureau of Statistics</td>
       <td class="muted">Israeli state, military and ministries</td>
@@ -807,6 +803,10 @@
       <td>Community Security Trust</td>
       <td class="muted">International human rights organisations</td>
       <td class="num">2</td>
+    </tr><tr class="prov-src" data-origin="palestinian-official" data-name="gaza civil defence palestinian official bodies">
+      <td>Gaza Civil Defence</td>
+      <td class="muted">Palestinian official bodies</td>
+      <td class="num">2</td>
     </tr><tr class="prov-src" data-origin="israeli-official" data-name="israel state archives and cabinet records israeli state, military and ministries">
       <td>Israel State Archives and cabinet records</td>
       <td class="muted">Israeli state, military and ministries</td>
@@ -838,6 +838,10 @@
     </tr><tr class="prov-src" data-origin="palestinian-ngo" data-name="palquest / institute for palestine studies palestinian human rights organisations">
       <td>Palquest / Institute for Palestine Studies</td>
       <td class="muted">Palestinian human rights organisations</td>
+      <td class="num">2</td>
+    </tr><tr class="prov-src" data-origin="israeli-ngo" data-name="peace now israeli human rights organisations">
+      <td>Peace Now</td>
+      <td class="muted">Israeli human rights organisations</td>
       <td class="num">2</td>
     </tr><tr class="prov-src" data-origin="academic" data-name="quincy institute academic and peer-reviewed research">
       <td>Quincy Institute</td>
@@ -943,10 +947,6 @@
       <td>Oxfam</td>
       <td class="muted">International human rights organisations</td>
       <td class="num">1</td>
-    </tr><tr class="prov-src" data-origin="israeli-ngo" data-name="peace now israeli human rights organisations">
-      <td>Peace Now</td>
-      <td class="muted">Israeli human rights organisations</td>
-      <td class="num">1</td>
     </tr><tr class="prov-src" data-origin="academic" data-name="reuters institute for the study of journalism academic and peer-reviewed research">
       <td>Reuters Institute for the Study of Journalism</td>
       <td class="muted">Academic and peer-reviewed research</td>
@@ -999,13 +999,13 @@
       <section class="section">
         <div class="section-head">
       <div class="eyebrow">The claims</div>
-      <h2>605 claims, each with its chain</h2>
+      <h2>606 claims, each with its chain</h2>
       <p>Every curated record that carries a source, with the source text it was written with and the entities that text resolves to. Filter by where the claim lives, search the text, or set the switch above and watch the claims that fall grey out.</p>
     </div>
         <div class="chips" id="prov-files"></div>
         <div class="tl-controls">
           <input type="search" id="prov-search" placeholder="Search claims, values and source text…" autocomplete="off">
-          <span class="small muted" id="prov-count">605 of 605 claims</span>
+          <span class="small muted" id="prov-count">606 of 606 claims</span>
         </div>
         <ul class="prov-claims" id="prov-claims"><li class="prov-claim" data-origins="palestinian-official un" data-file="figures.json" data-text="palestinians killed in gaza 75,009 gaza moh / ocha gaza ministry of health un ocha gaza-moh ocha" id="prov-figures-palestinians-killed-in-gaza">
         <div class="prov-claim-head">
@@ -1214,7 +1214,7 @@
         <div class="prov-value">397</div>
         <div class="prov-chain"><span class="prov-chip" data-origin="un">OHCHR</span></div>
         <div class="prov-src-text">OHCHR — highest in UN history</div>
-      </li><li class="prov-claim" data-origins="palestinian-official international-ngo" data-file="figures.json" data-text="journalists 263 gaza moh / cpj gaza ministry of health committee to protect journalists gaza-moh cpj" id="prov-figures-journalists">
+      </li><li class="prov-claim" data-origins="palestinian-official international-ngo" data-file="figures.json" data-text="journalists 263 gaza moh (cpj counts 245 across all theatres, 2 december 2026) gaza ministry of health committee to protect journalists gaza-moh cpj" id="prov-figures-journalists">
         <div class="prov-claim-head">
           <a href="../index.html#/data" class="prov-label">Journalists</a>
           
@@ -1222,16 +1222,16 @@
         </div>
         <div class="prov-value">263</div>
         <div class="prov-chain"><span class="prov-chip" data-origin="palestinian-official">Gaza Ministry of Health</span><span class="prov-chip" data-origin="international-ngo">Committee to Protect Journalists</span></div>
-        <div class="prov-src-text">Gaza MoH / CPJ</div>
-      </li><li class="prov-claim" data-origins="palestinian-official" data-file="figures.json" data-text="civil defence 140 gaza civil defence gaza civil defence pal-civil-defence" id="prov-figures-civil-defence">
+        <div class="prov-src-text">Gaza MoH (CPJ counts 245 across all theatres, 2 December 2026)</div>
+      </li><li class="prov-claim" data-origins="palestinian-official" data-file="figures.json" data-text="civil defence 149 gaza moh series, 31 december 2026 gaza ministry of health gaza-moh" id="prov-figures-civil-defence">
         <div class="prov-claim-head">
           <a href="../index.html#/data" class="prov-label">Civil defence</a>
           
           
         </div>
-        <div class="prov-value">140</div>
-        <div class="prov-chain"><span class="prov-chip" data-origin="palestinian-official">Gaza Civil Defence</span></div>
-        <div class="prov-src-text">Gaza Civil Defence</div>
+        <div class="prov-value">149</div>
+        <div class="prov-chain"><span class="prov-chip" data-origin="palestinian-official">Gaza Ministry of Health</span></div>
+        <div class="prov-src-text">Gaza MoH series, 31 December 2026</div>
       </li><li class="prov-claim" data-origins="palestinian-ngo israeli-ngo" data-file="figures.json" data-text="the legal machinery of transfer: how expulsion became title  absentees' property law 5710-1950 (adalah discriminatory laws database); development authority (transfer of property) law 5710-1950 (unccp, unispal); land acquisition (validation of acts and compensation) law 5713-1953; badil; norwegian refugee council badil resource center adalah badil adalah" id="prov-figures-the-legal-machinery-of-transfer-how-expulsion-became-title">
         <div class="prov-claim-head">
           <a href="../index.html#/data" class="prov-label">The legal machinery of transfer: how expulsion became title</a>
@@ -1241,6 +1241,15 @@
         
         <div class="prov-chain"><span class="prov-chip" data-origin="palestinian-ngo">BADIL Resource Center</span><span class="prov-chip" data-origin="israeli-ngo">Adalah</span></div>
         <div class="prov-src-text">Absentees' Property Law 5710-1950 (Adalah Discriminatory Laws Database); Development Authority (Transfer of Property) Law 5710-1950 (UNCCP, UNISPAL); Land Acquisition (Validation of Acts and Compensation) Law 5713-1953; BADIL; Norwegian Refugee Council</div>
+      </li><li class="prov-claim" data-origins="israeli-ngo" data-file="figures.json" data-text="official settlements 163 peace now, 2026 peace now peace-now" id="prov-figures-official-settlements">
+        <div class="prov-claim-head">
+          <a href="../index.html#/data" class="prov-label">Official settlements</a>
+          
+          
+        </div>
+        <div class="prov-value">163</div>
+        <div class="prov-chain"><span class="prov-chip" data-origin="israeli-ngo">Peace Now</span></div>
+        <div class="prov-src-text">Peace Now, 2026</div>
       </li><li class="prov-claim" data-origins="palestinian-official un data-project" data-file="figures.json" data-text="starvation deaths recorded 463 gaza ministry of health series via tech for palestine; ipc gaza ministry of health ipc famine review committee tech for palestine open datasets gaza-moh ipc tfp" id="prov-figures-starvation-deaths-recorded">
         <div class="prov-claim-head">
           <a href="../index.html#/data" class="prov-label">Starvation deaths recorded</a>
@@ -6456,18 +6465,18 @@
         <p class="chart-note" style="margin-top:22px">Generated by provenance.py on 2027-01-01 from the curated data files.
           102 claims carry no source: those are the places where the record states that no published source exists.</p>
       </section>
-    </div><nav class="snapshot-links" aria-label="Other sections"><h2>Every other section, without JavaScript</h2><ul><li><a href="overview.html">The Documented Record — Israel and the Occupied Territories, 1917–2026</a></li><li><a href="tour.html">Start here — the case in eight steps</a></li><li><a href="data-gaza.html">Gaza — the toll since 7 October 2023</a></li><li><a href="data-asymmetry.html">The asymmetry — Palestinians and Israelis killed</a></li><li><a href="data-since-1948.html">Since 1948 — seventy-eight years of the toll</a></li><li><a href="data-complicity.html">Complicity — who supplies the war</a></li><li><a href="data-land.html">The land — six per cent to seventy-eight</a></li><li><a href="data-west-bank.html">The West Bank — before and after October 2023</a></li><li><a href="data-wars.html">Wars and 7 October — seventy-five years of operations</a></li><li><a href="data-world.html">The world — recognition, embargoes and vetoes</a></li><li><a href="data-tables.html">Source tables — every table in the report</a></li><li><a href="children.html">The children — every child the record can count</a></li><li><a href="day.html">Said and done — the war, one day at a time</a></li><li><a href="timeline.html">Timeline — a dated chronology, 1917–2026</a></li><li><a href="evidence.html">Evidence — the complete report</a></li><li><a href="rebuttals.html">Rebuttals — every defence, answered</a></li><li><a href="statements.html">Statements — the documented record</a></li><li><a href="legal.html">Legal — the findings and the instruments they rest on</a></li><li><a href="sources.html">Sources — what the record rests on</a></li><li><a href="ledger.html">Ledger — the persons and companies named in the record</a></li><li><a href="mp.html">The Documented Record — Israel and the Occupied Territories, 1917–2026</a></li><li><a href="tests.html">Tests — the record, put to statistical test</a></li><li><a href="method.html">Method — impartial, not neutral</a></li><li><a href="api.html">Open data — the record as files</a></li><li><a href="changelog.html">Changelog — every revision, dated</a></li></ul></nav></main>
+    </div><nav class="snapshot-links" aria-label="Other sections"><h2>Every other section, without JavaScript</h2><ul><li><a href="overview.html">The Documented Record — Israel and the Occupied Territories, 1917–2026</a></li><li><a href="tour.html">Start here — the case in eight steps</a></li><li><a href="data-gaza.html">Gaza — the toll since 7 October 2023</a></li><li><a href="data-asymmetry.html">The asymmetry — Palestinians and Israelis killed</a></li><li><a href="data-since-1948.html">Since 1948 — seventy-eight years of the toll</a></li><li><a href="data-complicity.html">Complicity — who supplies the war</a></li><li><a href="data-land.html">The land — six per cent to seventy-eight</a></li><li><a href="data-west-bank.html">The West Bank — before and after October 2023</a></li><li><a href="data-wars.html">Wars and 7 October — operations since 1948</a></li><li><a href="data-world.html">The world — recognition, embargoes and vetoes</a></li><li><a href="data-tables.html">Source tables — every table in the report</a></li><li><a href="children.html">The children — every child the record can count</a></li><li><a href="day.html">Said and done — the war, one day at a time</a></li><li><a href="timeline.html">Timeline — a dated chronology, 1917–2026</a></li><li><a href="evidence.html">Evidence — the complete report</a></li><li><a href="rebuttals.html">Rebuttals — every defence, answered</a></li><li><a href="statements.html">Statements — the documented record</a></li><li><a href="legal.html">Legal — the findings and the instruments they rest on</a></li><li><a href="sources.html">Sources — what the record rests on</a></li><li><a href="ledger.html">Ledger — the persons and companies named in the record</a></li><li><a href="mp.html">The Documented Record — Israel and the Occupied Territories, 1917–2026</a></li><li><a href="tests.html">Tests — the record, put to statistical test</a></li><li><a href="method.html">Method — impartial, not neutral</a></li><li><a href="api.html">Open data — the record as files</a></li><li><a href="changelog.html">Changelog — every revision, dated</a></li></ul></nav></main>
 
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-flag">
-      <img class="flag-ps" src="../assets/flag-palestine.svg?v=322" alt="Flag of Palestine" loading="lazy" decoding="async">
+      <img class="flag-ps" src="../assets/flag-palestine.svg?v=323" alt="Flag of Palestine" loading="lazy" decoding="async">
       <span class="flag-rule"></span>
     </div>
     <p><strong>Source document:</strong> the report in full — a forensic academic survey applying identical
             evidentiary standards to all actors. Every heading, paragraph, list and table it contains is
             reproduced in the <a href="../index.html#/evidence">Evidence</a> section without omission.</p>
-    <p class="muted" id="footer-stats">362,878 words · 36 parts · 306 sections · 18 tables · 646 chronology entries · 167 documented statements · 935 linked sources · 101 bibliography entries. Casualty time-series: <a href="https://data.techforpalestine.org/" target="_blank" rel="noopener">Tech For Palestine</a> (public domain), 2023-10 – 2026-12.</p>
+    <p class="muted" id="footer-stats">362,998 words · 36 parts · 306 sections · 18 tables · 646 chronology entries · 167 documented statements · 935 linked sources · 101 bibliography entries. Casualty time-series: <a href="https://data.techforpalestine.org/" target="_blank" rel="noopener">Tech For Palestine</a> (public domain), 2023-10 – 2026-12.</p>
     <!-- A record meant to be used in an argument has to be citable in one.
          Filled in by app.js with the route on screen and the date of the data
          it is showing, so a citation copied from here names the version the

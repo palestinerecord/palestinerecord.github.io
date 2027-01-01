@@ -190,7 +190,7 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=322" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=323" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
@@ -273,7 +273,7 @@ const Views = (function () {
       </section>
 
       <section class="section wrap">
-        ${head('Seventy-five years', 'Every Gaza operation on one axis', 'The report applies the same evidentiary standard to each operation. Log scale, because the 2023–2026 figure is two orders of magnitude larger than what preceded it.')}
+        ${head('Since 1948', 'Every Gaza operation on one axis', 'The report applies the same evidentiary standard to each operation. Log scale, because the 2023–2026 figure is two orders of magnitude larger than what preceded it.')}
         <div class="grid wide-left">
           ${chartCard('wars', 'Palestinian deaths by military operation, 2008–2026', 'Hover for the period, the civilian proportion and the legal finding recorded for each.', '§5.5', 'tall')}
           ${chartCard('era-density', 'Documented events per decade', 'Density of the chronology, 1917–2026: crimes and massacres stacked against the legal and political record.', 'Appendix B + context', 'tall')}
@@ -312,7 +312,7 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=322" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=323" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
@@ -1059,7 +1059,7 @@ const Views = (function () {
     const a = D.long.asymmetry;
     const now = a.periods[a.periods.length - 1];
     return `      <section class="section">
-        ${head('Seventy-five years of operations', 'Each Gaza campaign, and what was found', '')}
+        ${head('Operations since 1948', 'Each Gaza campaign, and what was found', '')}
         ${chartCard('wars', 'Palestinian deaths by military operation, 2008–2026', 'Log scale. Hover for the period, civilian proportion, and legal finding.', f.pre2023_wars.ref, 'tall')}
         <div class="card" style="margin-top:18px;padding:0;overflow:hidden">
           <div class="table-wrap"><table>
@@ -3252,7 +3252,7 @@ const Views = (function () {
         + 'military courts.',
     },
     'wars': {
-      title: 'Wars and 7 October — seventy-five years of operations',
+      title: 'Wars and 7 October — operations since 1948',
       desc: 'Each Gaza campaign and what the inquiries into it found, alongside the documented record of '
         + '7 October 2023.',
     },

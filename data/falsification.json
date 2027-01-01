@@ -5,15 +5,15 @@
   "source": "data/provenance.json; data/statements.json",
   "repo": "palestinerecord/palestinerecord.github.io",
   "label": "challenge",
-  "entries": 546,
+  "entries": 547,
   "kinds": {
-   "figure": 144,
+   "figure": 145,
    "statement": 167,
    "record": 235
   },
-  "single_origin": 388,
-  "exposed": 237,
-  "claims": 605
+  "single_origin": 389,
+  "exposed": 238,
+  "claims": 606
  },
  "conditions": [
   {
@@ -140,13 +140,13 @@
    "name": "Al Jazeera",
    "origin": "media"
   },
-  "israel-tv": {
-   "name": "Israeli broadcast media",
-   "origin": "israeli-media"
-  },
   "gaza-moh": {
    "name": "Gaza Ministry of Health",
    "origin": "palestinian-official"
+  },
+  "israel-tv": {
+   "name": "Israeli broadcast media",
+   "origin": "israeli-media"
   },
   "haaretz": {
    "name": "Haaretz",
@@ -380,10 +380,6 @@
    "name": "Breaking the Silence",
    "origin": "israeli-ngo"
   },
-  "pal-civil-defence": {
-   "name": "Gaza Civil Defence",
-   "origin": "palestinian-official"
-  },
   "israel-cbs": {
    "name": "Israeli Central Bureau of Statistics",
    "origin": "israeli-official"
@@ -440,6 +436,10 @@
    "name": "Community Security Trust",
    "origin": "international-ngo"
   },
+  "pal-civil-defence": {
+   "name": "Gaza Civil Defence",
+   "origin": "palestinian-official"
+  },
   "israel-archives": {
    "name": "Israel State Archives and cabinet records",
    "origin": "israeli-official"
@@ -471,6 +471,10 @@
   "palquest": {
    "name": "Palquest / Institute for Palestine Studies",
    "origin": "palestinian-ngo"
+  },
+  "peace-now": {
+   "name": "Peace Now",
+   "origin": "israeli-ngo"
   },
   "quincy": {
    "name": "Quincy Institute",
@@ -576,10 +580,6 @@
    "name": "Oxfam",
    "origin": "international-ngo"
   },
-  "peace-now": {
-   "name": "Peace Now",
-   "origin": "israeli-ngo"
-  },
   "reuters-institute": {
    "name": "Reuters Institute for the Study of Journalism",
    "origin": "academic"
@@ -634,7 +634,7 @@
     "palestinian-ngo"
    ],
    "note": "The commonest objection to this record is that the casualty figures come from the Gaza Ministry of Health. This removes the ministry, the Palestinian Central Bureau of Statistics, WAFA and every Palestinian human rights organisation.",
-   "stands": 472,
+   "stands": 473,
    "falls": 31,
    "share": 93.8
   },
@@ -649,8 +649,8 @@
    ],
    "note": "The mirror objection, that Israeli critics of the state are unrepresentative. This removes B'Tselem, Yesh Din, Breaking the Silence, Haaretz, the Israeli courts and the military’s own statements.",
    "stands": 423,
-   "falls": 80,
-   "share": 84.1
+   "falls": 81,
+   "share": 83.9
   },
   {
    "id": "no-un",
@@ -659,7 +659,7 @@
     "un"
    ],
    "note": "The objection that UN bodies are institutionally hostile. This removes OCHA, UNRWA, the WHO, the Commission of Inquiry, the Special Rapporteurs and the IPC.",
-   "stands": 433,
+   "stands": 434,
    "falls": 70,
    "share": 86.1
   },
@@ -673,8 +673,8 @@
    ],
    "note": "The objection that the NGO sector campaigns rather than reports. This removes Amnesty, Human Rights Watch and every organisation of that kind on any side.",
    "stands": 398,
-   "falls": 105,
-   "share": 79.1
+   "falls": 106,
+   "share": 79.0
   },
   {
    "id": "israeli-western-only",
@@ -687,9 +687,9 @@
     "data-project"
    ],
    "note": "The hardest test the record can be put to: nothing Palestinian, nothing from the UN, nothing from an NGO. What is left is the Israeli state, the Israeli press, Israeli human rights organisations, Western states, Western courts, Western universities and the Western press.",
-   "stands": 298,
+   "stands": 299,
    "falls": 205,
-   "share": 59.2
+   "share": 59.3
   }
  ],
  "entries": [
@@ -1224,7 +1224,7 @@
    "kind": "figure",
    "file": "figures.json",
    "sources": [
-    "pal-civil-defence"
+    "gaza-moh"
    ],
    "origins": [
     "palestinian-official"
@@ -1234,8 +1234,8 @@
     "no-palestinian",
     "israeli-western-only"
    ],
-   "value": 140,
-   "attribution": "Gaza Civil Defence",
+   "value": 149,
+   "attribution": "Gaza MoH series, 31 December 2026",
    "context": "Protected persons killed in Gaza"
   },
   {
@@ -1641,6 +1641,26 @@
    "value": 49090,
    "attribution": "Gaza Ministry of Health",
    "context": "What the recorded toll leaves out"
+  },
+  {
+   "id": "figures-official-settlements",
+   "claim": "Official settlements",
+   "kind": "figure",
+   "file": "figures.json",
+   "sources": [
+    "peace-now"
+   ],
+   "origins": [
+    "israeli-ngo"
+   ],
+   "independence": 1,
+   "falls": [
+    "no-israeli",
+    "no-ngo"
+   ],
+   "value": 163,
+   "attribution": "Peace Now, 2026",
+   "context": "The settlement enterprise"
   },
   {
    "id": "long-record-palestinians-killed-since-1948",
@@ -4717,7 +4737,7 @@
     "israeli-western-only"
    ],
    "value": 263,
-   "attribution": "Gaza MoH / CPJ",
+   "attribution": "Gaza MoH (CPJ counts 245 across all theatres, 2 December 2026)",
    "context": "Protected persons killed in Gaza"
   },
   {
