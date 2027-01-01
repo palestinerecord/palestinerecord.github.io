@@ -190,7 +190,7 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=318" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=319" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
@@ -312,7 +312,7 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=318" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=319" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
@@ -1629,7 +1629,7 @@ const Views = (function () {
       ['protected', 'Children, women, medical staff, journalists and UN personnel are protected persons under Geneva IV, including in a war a state is entitled to fight.'],
     ],
     2: [
-      ['child-ages', 'These are the deaths the human-shields defence is offered to explain. No independent investigation has found that Hamas systematically directed civilians to shield military assets; Israel\'s own Supreme Court found in 2005 that the IDF had been doing exactly that.'],
+      ['child-ages', 'These are the deaths the human-shields defence is offered to explain. No independent investigation has found that Hamas systematically directed civilians to shield military assets; Israel\'s own Supreme Court had to ban the army\'s use of civilians in 2005.'],
       ['harm-heat', 'Every month of the war, by who was killed. The defence has to account for all of it, not for one incident.'],
     ],
     3: [
