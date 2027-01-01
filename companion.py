@@ -42,9 +42,9 @@ DOCUMENTS = [
         'source': 'nazi-germany-comparison.md',
         'page': 'nazi-comparison.html',
         'title': 'The Nazi comparison, examined',
-        'description': ('What Holocaust survivors and Jewish scholars have said when comparing Israeli policy '
-                        'with Nazism, how far each took it, the other side, and why this record rejects '
-                        'the IHRA example that would treat such comparisons as antisemitism.'),
+        'description': ('Why Holocaust survivors and Jewish and Israeli scholars compare Israeli conduct with '
+                        'Nazism, the documented parallels, the limits each witness stated, the objections '
+                        'answered, and the case against the IHRA example.'),
     },
 ]
 
