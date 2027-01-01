@@ -452,14 +452,14 @@ def h4():
            p=p, effect={"name": "Rate ratio, after against before", "value": round(rr, 2), "ci": c}, ref="§11")
     sv = {y["year"]: y["per_day"] for y in h["settler_violence"]["years"]}
     rr, c, p = rate_ratio_exact(sv[2024] * 365, 365, sv[2022] * 365, 365)
-    rrb, cb, pb = rate_ratio_exact(round(6.5 * 365), 365, round(2.5 * 365), 365)
+    rrb, cb, pb = rate_ratio_exact(round((sv[2024] - 0.5) * 365), 365, round((sv[2022] + 0.5) * 365), 365)
     record(id="H4b", group="H4", title="Settler incidents against Palestinians, 2024 against 2022",
            null="The rate of settler incidents against Palestinians was the same in 2024 as in 2022.",
            data=f"OCHA daily averages via the report: {sv[2022]} a day in 2022, {sv[2024]} a day in 2024.",
            test="Exact conditional test of two Poisson rates on annual counts reconstructed from the daily averages",
            statistic={"2022_per_day": sv[2022], "2024_per_day": sv[2024]},
            p=p, effect={"name": "Rate ratio, 2024 against 2022", "value": round(rr, 2), "ci": c},
-           sensitivity=[{"name": "At the rounding bounds least favourable to rejection (2.5 and 6.5 a day)", "value": round(rrb, 2), "ci": cb, "p": pb}],
+           sensitivity=[{"name": "At the rounding bounds least favourable to rejection (half a settler incident a day either way)", "value": round(rrb, 2), "ci": cb, "p": pb}],
            ref="§11")
 
 

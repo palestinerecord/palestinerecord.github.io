@@ -9,10 +9,10 @@
   "divisions": 6,
   "interests": 36,
   "members_with_interest": 34,
-  "donations": 470,
+  "donations": 467,
   "donations_to_members": 43,
   "members_with_donation": 34,
-  "party_total": 128923.0,
+  "party_total": 99923.0,
   "register_terms": "\\bisrael|\\bpalestin|friends of israel|jewish national fund|\\bzionis|elbit|\\bbicom\\b|elnet",
   "donation_terms": "\\bisrael|friends of israel|\\bzionis|elnet|jewish national fund|\\bbicom\\b",
   "subject_terms": "palestin|\\bgaza|israel|west bank|\\bzionis|\\bhamas|netanyahu|occupied territor|golan|\\bunrwa\\b|\\brafah\\b|\\be1\\b",
@@ -65695,8 +65695,8 @@
   },
   {
    "name": "Liberal Democrats",
-   "total": 33573.0,
-   "donations": 5,
+   "total": 30573.0,
+   "donations": 4,
    "donors": [
     {
      "name": "Elnet UK Limited",
@@ -65705,21 +65705,6 @@
     {
      "name": "Liberal Democrat Friends of Israel",
      "total": 14900.0
-    },
-    {
-     "name": " Gideon Israel",
-     "total": 3000.0
-    }
-   ]
-  },
-  {
-   "name": "Advance Together [De-registered 01/10/20]",
-   "total": 26000.0,
-   "donations": 2,
-   "donors": [
-    {
-     "name": "Mr Gideon Israel",
-     "total": 26000.0
     }
    ]
   }

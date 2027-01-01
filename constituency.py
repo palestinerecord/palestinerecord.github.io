@@ -619,6 +619,9 @@ INTEREST_TERMS = re.compile(
 DONATION_TERMS = re.compile(
     r'\bisrael|friends of israel|\bzionis|elnet|jewish national fund|\bbicom\b', re.I)
 
+# A person whose surname is Israel is not a donation about Israel.
+SURNAME_ONLY = re.compile(r'\bGideon Israel\b', re.I)
+
 VOTE_ABSENT = 'absent'
 VOTE_AWAY = 'not-a-member'
 VOTE_FORCED = 'forced-teller'
@@ -867,7 +870,7 @@ def build():
     by_party = defaultdict(lambda: {'total': 0.0, 'count': 0, 'donors': defaultdict(float)})
     all_rows = []
     for row in donations:
-        if not DONATION_TERMS.search(row['DonorName'] or ''):
+        if not DONATION_TERMS.search(row['DonorName'] or '') or SURNAME_ONLY.search(row['DonorName'] or ''):
             continue
         clean = donation_row(row)
         all_rows.append(clean)

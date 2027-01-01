@@ -200,19 +200,23 @@ EXTRA_PERSONS = [
 
 # What a court has done about a person, in the court's own terms. Status is the
 # present legal position, which is the only thing a reader can act on.
+# Offices that ended when the Eisenkot government took over on 10 December 2026.
+FORMER = {'benjamin-netanyahu': 'Former Prime Minister', 'israel-katz': 'Former Defence Minister',
+          'yoav-gallant': 'Former Defence Minister'}
+
 WARRANTS = {
     'benjamin-netanyahu': {
         'court': 'International Criminal Court, Pre-Trial Chamber I',
         'date': '21 November 2024',
         'counts': 'The war crime of starvation of civilians as a method of warfare, and the crimes against humanity of murder, persecution and other inhumane acts, over the period from at least 8 October 2023 to 20 May 2024.',
-        'status': 'In force. The Appeals Chamber rejected the jurisdictional challenge on 15–16 December 2025 by three votes to two, and a separate request to withdraw the warrants outright was refused.',
+        'status': 'In force. The Appeals Chamber rejected Israel\'s appeal over notice of the investigation on 15–16 December 2025 by three votes to two; the jurisdiction challenge is still before the Pre-Trial Chamber, and a separate request to withdraw the warrants outright was refused.',
         'ref': '§15.5',
     },
     'yoav-gallant': {
         'court': 'International Criminal Court, Pre-Trial Chamber I',
         'date': '21 November 2024',
         'counts': 'The same counts as the warrant against the Prime Minister: starvation as a method of warfare, murder, persecution and other inhumane acts.',
-        'status': 'In force, on the same two rulings that upheld the warrant against Netanyahu.',
+        'status': 'In force, on the same two rulings that apply to the warrant against Netanyahu.',
         'ref': '§15.5',
     },
     'mohammed-deif': {
@@ -308,7 +312,7 @@ ALIASES = {
 COMPANIES = [
     {'id': 'elbit-systems', 'name': 'Elbit Systems', 'country': 'Israel', 'sector': 'arms',
      'supplies': 'Israel\'s largest weapons manufacturer, supplying around 80% of Israeli land forces\' weapons and equipment and 85% of air force combat drones, with research and production sites in the United Kingdom that the company markets as "combat proven."',
-     'note': 'On 4 February 2026 a jury acquitted six Palestine Action defendants on every count, including aggravated burglary, arising from the August 2024 action at Elbit\'s Filton site in Bristol. They had been held on remand for seventeen months and argued they acted to prevent the facility\'s output being used in the conduct this report documents.',
+     'note': 'On 4 February 2026 a jury acquitted six Palestine Action defendants of aggravated burglary (four were convicted of criminal damage at a retrial in May 2026) arising from the August 2024 action at Elbit\'s Filton site in Bristol. They had been held on remand for seventeen months and argued they acted to prevent the facility\'s output being used in the conduct this report documents.',
      'ref': '§13.8'},
     {'id': 'lockheed-martin', 'name': 'Lockheed Martin', 'country': 'United States', 'sector': 'arms',
      'supplies': 'Prime contractor for the F-35, the aircraft at the centre of the United Kingdom\'s component exemption and of the deliveries recorded in the SIPRI series.',
@@ -496,7 +500,7 @@ def build():
         persons.append({
             'id': sid,
             'name': latest['speaker'],
-            'role': latest['role'],
+            'role': FORMER.get(sid, latest['role']),
             'class': cls,
             'tier': latest['tier'],
             # Indices into data/statements.json rather than copies of it. The

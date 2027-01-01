@@ -34,7 +34,7 @@
       { "year": 2021, "per_day": 1, "source": "OCHA" },
       { "year": 2022, "per_day": 2, "source": "OCHA" },
       { "year": 2023, "per_day": 3, "source": "OCHA", "note": "Average over the first eight months of 2023 — the highest daily average since the UN began recording this data in 2006, before the war began." },
-      { "year": 2024, "per_day": 7, "source": "OCHA", "note": "The post-7-October rate. Harassment, trespass and intimidation are excluded from OCHA's count, so this understates the pressure." }
+      { "year": 2024, "per_day": 4, "source": "OCHA", "note": "The post-7-October rate. Harassment, trespass and intimidation are excluded from OCHA's count, so this understates the pressure." }
     ],
     "displacement_note": "Settler violence has completely or partially displaced 107 Palestinian communities — some 5,900 people — since January 2023 (OCHA)."
   },

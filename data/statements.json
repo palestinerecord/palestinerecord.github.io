@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "The Record of Statements",
-    "description": "A curated register of statements and findings bearing on the record: genocide, ethnic cleansing, apartheid, annexation, starvation and war crimes. Every entry is verbatim, attributed to a named speaker with role and date, and carries the source and a note on evidentiary significance. The register is wider than the question of intent: it also holds the findings of courts and UN bodies, dissent, historical context and speakers with no authority over the conduct, and each entry is marked by tier. On the question of intent under Article II of the Genocide Convention, the weight is carried by the statements of Israeli officials who directed the conduct (head of state, head of government, cabinet and military command), read with the conduct they directed; statements by legislators and commentators go to the climate and to the failure to punish incitement. Statements by serving officials are admissions, not allegations.",
+    "description": "A curated register of statements and findings bearing on the record: genocide, ethnic cleansing, apartheid, annexation, starvation and war crimes. Entries give the speaker's words, some in close paraphrase. Each is attributed to a named speaker with role and date, and carries the source and a note on evidentiary significance. The register is wider than the question of intent: it also holds the findings of courts and UN bodies, dissent, historical context and speakers with no authority over the conduct, and each entry is marked by tier. On the question of intent under Article II of the Genocide Convention, the weight is carried by the statements of Israeli officials who directed the conduct (head of state, head of government, cabinet and military command), read with the conduct they directed; statements by legislators and commentators go to the climate and to the failure to punish incitement. Statements by serving officials are admissions, not allegations.",
     "compiled": "2026-09-15",
     "primary_databases": [
       {
@@ -166,7 +166,7 @@
         "historic"
       ],
       "tier": "Founder",
-      "quote": "[Zionist settlement is] a colonising adventure [that will be resisted] as any indigenous people [would resist]… colonisation can have only one goal [and must proceed] regardless of the native population.",
+      "quote": "Colonization can have only one goal. For the Palestinian Arabs this goal is inadmissible.",
       "context": "The essay “The Iron Wall (We and the Arabs)”, 1923.",
       "source": "Vladimir Jabotinsky, “The Iron Wall”, 1923; cited in Rashid Khalidi, The Hundred Years' War on Palestine (2020).",
       "significance": "The movement's own vocabulary for itself, from the founder of the tradition from which Likud descends. The colonial framing is not a later critical imposition; it is the self-description of the project by one of its architects."
@@ -768,7 +768,7 @@
         "warcrimes"
       ],
       "tier": "Cabinet",
-      "quote": "I don't care about Gaza. I literally don't care at all. They can go out and swim in the sea. I want to see dead bodies of terrorists around Gaza. […] I am personally proud of the ruins of Gaza.",
+      "quote": "I don't care about Gaza. I literally don't care at all. They can go out and swim in the sea. I want to see dead bodies of terrorists around Gaza. (In February 2024 she told the Knesset: I am personally proud of the ruins of Gaza.)",
       "context": "Public remarks and subsequent statement.",
       "source": "Euro-Med Human Rights Monitor; Israeli media, October 2023.",
       "significance": "Explicit indifference to the destruction of a civilian population, including its women and children, from the minister with statutory responsibility for protecting women from violence — and stated pride in the physical ruin of the territory."
@@ -1899,7 +1899,7 @@
     },
     {
       "speaker": "UN Independent International Commission of Inquiry on the OPT",
-      "role": "S. Muralidhar (chair), Chris Sidoti and Navi Pillay — report A/HRC/62/CRP.2, “The essence of childhood has been destroyed”",
+      "role": "S. Muralidhar (chair), Florence Mumba and Chris Sidoti — report A/HRC/62/CRP.2, “The essence of childhood has been destroyed”",
       "date": "23 June 2026",
       "sort": "2026-06-23",
       "cat": [

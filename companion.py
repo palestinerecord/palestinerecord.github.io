@@ -42,10 +42,9 @@ DOCUMENTS = [
         'source': 'nazi-germany-comparison.md',
         'page': 'nazi-comparison.html',
         'title': 'The Nazi comparison, examined',
-        'description': ('Why Holocaust survivors, Israeli Holocaust scholars and the institute named for '
-                        'the man who coined the word genocide make the comparison, what the documented '
-                        'parallels are, the strongest objection answered in full, and the arguments made '
-                        'for the comparison that this record rejects.'),
+        'description': ('What Holocaust survivors and Jewish scholars have said when comparing Israeli policy '
+                        'with Nazism, how far each took it, the other side, and why this record rejects '
+                        'the IHRA example that would treat such comparisons as antisemitism.'),
     },
 ]
 

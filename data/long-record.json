@@ -537,7 +537,7 @@
      "country": "Netherlands",
      "status": "partial",
      "date": "February 2024",
-     "detail": "The Hague Court of Appeal ordered the state to stop exporting F-35 parts to Israel, finding a clear risk of serious violations of international humanitarian law. The government appealed."
+     "detail": "The Hague Court of Appeal ordered the state to stop exporting F-35 parts to Israel, finding a clear risk of serious violations of international humanitarian law. The government appealed. The Supreme Court set the order aside in October 2025; the government kept the halt."
     },
     {
      "country": "Belgium",
@@ -573,7 +573,7 @@
      "country": "United States",
      "status": "continuing",
      "date": "—",
-     "detail": "No restriction. Two thirds of supply, and the veto that has blocked every binding Security Council measure."
+     "detail": "No restriction. Two thirds of supply, and a veto that has repeatedly blocked binding Security Council measures."
     }
    ],
    "notes": [
@@ -584,7 +584,7 @@
  },
  "divestment": {
   "title": "Divestment and the settlement-business database",
-  "lede": "In 2016 the Human Rights Council instructed its own office to compile a database of businesses operating in the Israeli settlements. It is the only official list of its kind, and it has grown at every revision.",
+  "lede": "In 2016 the Human Rights Council instructed its own office to compile a database of businesses operating in the Israeli settlements. It is the only official list of its kind, and it has been revised up and down since 2020.",
   "database": {
    "source": "Office of the United Nations High Commissioner for Human Rights, database pursuant to Human Rights Council resolution 31/36",
    "series": [
