@@ -835,9 +835,9 @@ def h11():
         ("H11a", "The total blockade of March to May 2025 and food prices in Gaza",
          ["2024-12", "2025-01", "2025-02"], ["2025-03", "2025-04", "2025-05"],
          "the total blockade (March-May 2025)", "the three months before (December 2024-February 2025)"),
-        ("H11b", "The closure of the crossings in June 2026 and food prices in Gaza",
+        ("H11b", "The two-day closure of June 2026 and food prices in Gaza",
          ["2026-03", "2026-04", "2026-05"], ["2026-06", "2026-07", "2026-08"],
-         "the three months after the crossings were closed (June-August 2026)", "the three months before (March-May 2026)"),
+         "June-August 2026, from the two-day closure of 7-9 June", "the three months before (March-May 2026)"),
     ]
     for tid, title, before, after, la, lb in windows:
         r, c, p = price_window_test(months, items, set(before), set(after))
@@ -1143,7 +1143,7 @@ def readings():
     e = T["H18"]["effect"]; s = T["H18"]["statistic"]
     out["H18"] = (f"Women and children are {pct(s['share_now'])} of the identified dead in this war, against {pct(s['share_2014'])} of those killed in 2014: {e['value']} times the share (95% CI {iv(e)}).")
     eh, d = T["H11b"]["effect"], T["H11b"]["descriptive"]
-    out["H11b"] = (f"In the three months after the crossings were closed in June 2026, the typical food price was {eh['value']:.2f} times that of the three months before "
+    out["H11b"] = (f"In June-August 2026, the three months that began with the two-day closure of 7-9 June, the typical food price was {eh['value']:.2f} times that of the three months before "
                    f"(95% CI {iv(eh, 3)}). No rise can be detected. Prices were about {d['index_before']:.1f} times their pre-war level before the closure and {d['index_after']:.1f} times after it.")
     eh, st, lag = T["H12"]["effect"], T["H12"]["statistic"], T["H12"]["sensitivity"][0]
     out["H12"] = (f"Across {st['months']} months, more aid trucks went with lower food prices in the same month, but not clearly enough to rule out chance "

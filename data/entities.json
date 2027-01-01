@@ -62,7 +62,7 @@
    "name": "Benjamin Netanyahu",
    "role": "Prime Minister",
    "class": "government",
-   "tier": "Head government",
+   "tier": "Head of government",
    "statements": [
     49,
     52,
@@ -78,7 +78,7 @@
      "id": "187-prior-intelligence-knowledge-the-jericho-wall-document-and-the-surveillance-",
      "title": "18.7 Prior Intelligence Knowledge: The \"Jericho Wall\" Document and the Surveillance Failure",
      "part": "PART XVIII - HAMAS'S OCTOBER 7, 2023 WAR CRIMES: THE DOCUMENTED RECORD AND LEGAL FRAMEWORK",
-     "n": 37
+     "n": 39
     },
     {
      "id": "45-the-disqualification-of-every-arab-list-from-the-2026-knesset-election-23-24-",
@@ -159,7 +159,7 @@
      "n": 6
     }
    ],
-   "sections": 199,
+   "sections": 201,
    "warrant": {
     "court": "International Criminal Court, Pre-Trial Chamber I",
     "date": "21 November 2024",
@@ -1133,7 +1133,7 @@
    "name": "Andy Burnham",
    "role": "Prime Minister of the United Kingdom",
    "class": "allied",
-   "tier": "Head government",
+   "tier": "Head of government",
    "statements": [
     117,
     143,
@@ -1508,7 +1508,7 @@
      "id": "614c-slaughtering-six-year-old-girls-owen-jones-on-the-first-week-of-the-eisenko",
      "title": "6.14C \"Slaughtering Six-Year-Old Girls\": Owen Jones on the First Week of the Eisenkot Government (*The Guardian*, 17 December 2026), Checked Against the Reports of the Two Killings",
      "part": "PART VI - GENOCIDE IN GAZA: THE LEGAL CASE (2023–2026)",
-     "n": 15
+     "n": 14
     },
     {
      "id": "614-the-ceasefire-in-name-only-gaza-5-12-december-2026",
@@ -1520,7 +1520,7 @@
      "id": "187-prior-intelligence-knowledge-the-jericho-wall-document-and-the-surveillance-",
      "title": "18.7 Prior Intelligence Knowledge: The \"Jericho Wall\" Document and the Surveillance Failure",
      "part": "PART XVIII - HAMAS'S OCTOBER 7, 2023 WAR CRIMES: THE DOCUMENTED RECORD AND LEGAL FRAMEWORK",
-     "n": 8
+     "n": 9
     },
     {
      "id": "45d-the-jerusalem-protest-at-the-chords-bridge-15-december-2026-and-the-prime-mi",
@@ -1628,6 +1628,12 @@
      "n": 6
     },
     {
+     "id": "86c-israels-case-for-war-the-iran-pitch-february-2026-and-the-cuba-drone-claim-d",
+     "title": "8.6C Israel's Case for War: The Iran Pitch (February 2026) and the Cuba Drone Claim (December 2026)",
+     "part": "PART VIII - REGIONAL AGGRESSION: SYRIA, YEMEN, IRAN",
+     "n": 6
+    },
+    {
      "id": "153e-the-eighty-first-general-assembly-what-was-said-from-the-podium-22-septembe",
      "title": "15.3E The Eighty-First General Assembly: What Was Said From the Podium (22 September 2026)",
      "part": "PART XV - THE INTERNATIONAL VERDICT",
@@ -1674,15 +1680,9 @@
      "title": "15.13B A Special Rapporteur Held at an Airport: Costa Rica and Francesca Albanese (26-28 November 2026)",
      "part": "PART XV - THE INTERNATIONAL VERDICT",
      "n": 2
-    },
-    {
-     "id": "152-arms-embargoes",
-     "title": "15.2 Arms Embargoes",
-     "part": "PART XV - THE INTERNATIONAL VERDICT",
-     "n": 2
     }
    ],
-   "sections": 68,
+   "sections": 72,
    "warrant": null,
    "sanctions": []
   },
@@ -3353,7 +3353,7 @@
      "id": "138-corporate-and-platform-complicity",
      "title": "13.8 Corporate and Platform Complicity",
      "part": "PART XIII - WESTERN COMPLICITY",
-     "n": 4
+     "n": 3
     },
     {
      "id": "1512l-other-items-from-the-sweep-of-10-17-december-2026-headlines-and-summaries-",

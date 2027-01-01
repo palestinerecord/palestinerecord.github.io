@@ -5,7 +5,6 @@
     "note": "The series the report carries in prose and tables that the dashboard had not yet plotted: how the siege was administered, how the targets were chosen, what the documenting bodies found about human shields, what Israeli fire did on 7 October, the policy of funding Hamas, what is left of Gaza's infrastructure, children in the military courts, deaths in custody, the nuclear double standard, the coverage and its cost, and the two monitored hate-incident series on one axis.",
     "method": "Every value traces to a numbered section of the report, named in each block's 'ref'. Where a figure is derived rather than published — the Tell MAMA 2022 total, the May 2025 under-five caseload, the cumulative Qatari transfers — it carries 'estimate': true and the derivation is stated in its own note."
   },
-
   "aid": {
     "title": "Aid entering Gaza against the requirement",
     "lede": "The requirement is not contested. Israel and the United Nations agree on what 2.1 million people need each day, and the record of what was allowed to cross is a record of a decision, not of a shortage.",
@@ -17,7 +16,6 @@
       "label": "Required each day",
       "note": "The figure the UN uses as the minimum daily requirement for Gaza's population, and the throughput before October 2023."
     },
-
     "phases_note": "The same aid record, laid out against the dates it was decided on, so that any single day of the war can be asked what was crossing into Gaza while it happened. A phase states a daily figure only where the report publishes one for that span; elsewhere 'value' is null, which records that this dashboard has no dated daily count for the period, not that the crossings were open. Every phase names the section of the report it comes from.",
     "phases": [
       {
@@ -58,7 +56,7 @@
       },
       {
         "from": "2026-04-01",
-        "to": "2026-06-05",
+        "to": "2026-06-06",
         "label": "80 to 120 trucks a day, against 500 required",
         "value": 100,
         "display": "80–120",
@@ -67,16 +65,24 @@
         "source": "WHO; Palestinian Ministry of Health in Gaza, May 2026; Human Rights Watch, 19 May 2026"
       },
       {
-        "from": "2026-06-06",
-        "to": null,
+        "from": "2026-06-07",
+        "to": "2026-06-08",
         "label": "All crossings closed",
         "value": 0,
-        "detail": "On 6 June 2026 Israel closed every entry point into Gaza, Rafah and Kerem Shalom included, 'until further notice', in stated retaliation for Iranian missile strikes on Israel. As of July 2026 all crossings remained closed for cargo. The report characterises this as collective punishment under Article 33 of the Fourth Geneva Convention.",
+        "detail": "On 7 June 2026 Israel closed every entry point into Gaza, Rafah and Kerem Shalom included, in stated retaliation for Iranian missile strikes on Israel the same day. Kerem Shalom reopened on 9 June. The report characterises the closure as collective punishment under Article 33 of the Fourth Geneva Convention.",
         "ref": "§6.8",
-        "source": "The report, §6.8 (Times of Israel; Siasat; The New Arab, 6–8 June 2026; UN News, July 2026)"
+        "source": "The report, §6.8 (Times of Israel; The New Arab, 7-9 June 2026; UN OCHA, 9 June 2026)"
+      },
+      {
+        "from": "2026-06-09",
+        "to": null,
+        "label": "Siege continues",
+        "value": null,
+        "detail": "Kerem Shalom reopened; the siege did not end. In 18-24 December 2026 only 178 of 1,052 trucks carried aid, and Zikim and Kissufim were shut all seven days.",
+        "ref": "§6.8",
+        "source": "Gaza Crossings Authority bulletin via Next Century Foundation, 29 December 2026"
       }
     ],
-
     "items": [
       {
         "label": "Required each day",
@@ -128,7 +134,6 @@
       "Human Rights Watch's World Report 2026 records that between 17 August and 5 September 2025, 49 per cent of Gaza's population had access to less than the emergency minimum of six litres of drinking water a day, and characterises the denial of water as 'the crime against humanity of extermination and a genocidal act'."
     ]
   },
-
   "hunger": {
     "title": "Who is projected to die of hunger",
     "lede": "Between the May 2025 assessment and the June 2026 projection, every malnutrition caseload the IPC and UNICEF track at least doubled.",
@@ -163,11 +168,38 @@
       }
     ],
     "shares": [
-      { "label": "Gaza's population still facing acute food insecurity", "value": 77, "as_of": "April 2026", "source": "J Street / UN data" },
-      { "label": "Children projected to face catastrophic hunger in 2026", "value": 80, "as_of": "2026", "source": "Save the Children International", "note": "Four out of five." },
-      { "label": "Projected to face high acute food insecurity by end 2026", "value": 90, "as_of": "end 2026", "source": "World Food Programme", "note": "Absent continued humanitarian food aid." },
-      { "label": "Below the emergency minimum of six litres of drinking water a day", "value": 49, "as_of": "17 August – 5 September 2025", "source": "Human Rights Watch World Report 2026" },
-      { "label": "Reporting days at a time without eating", "value": 39, "as_of": "July 2025", "source": "Survey data cited at §6.3" }
+      {
+        "label": "Gaza's population still facing acute food insecurity",
+        "value": 77,
+        "as_of": "April 2026",
+        "source": "J Street / UN data"
+      },
+      {
+        "label": "Children projected to face catastrophic hunger in 2026",
+        "value": 80,
+        "as_of": "2026",
+        "source": "Save the Children International",
+        "note": "Four out of five."
+      },
+      {
+        "label": "Projected to face high acute food insecurity by end 2026",
+        "value": 90,
+        "as_of": "end 2026",
+        "source": "World Food Programme",
+        "note": "Absent continued humanitarian food aid."
+      },
+      {
+        "label": "Below the emergency minimum of six litres of drinking water a day",
+        "value": 49,
+        "as_of": "17 August – 5 September 2025",
+        "source": "Human Rights Watch World Report 2026"
+      },
+      {
+        "label": "Reporting days at a time without eating",
+        "value": 39,
+        "as_of": "July 2025",
+        "source": "Survey data cited at §6.3"
+      }
     ],
     "deaths": {
       "total": 440,
@@ -185,10 +217,9 @@
       "The UN Commission of Inquiry's 23 June 2026 report recorded a rise in miscarriages of up to 300 per cent and 70 per cent of newborns classified as premature or underweight by March 2026, characterising both as measures imposed to prevent births within the protected group under Article II(d) of the Genocide Convention."
     ]
   },
-
   "ceasefire": {
     "title": "Since the ceasefire",
-    "lede": "A ceasefire announced on 29 September 2025 entered into force on 10 October 2025. It ended the phase of the war that was killing tens of thousands a year. It did not end the killing, and it did not end the siege: on 6 June 2026 every crossing was closed again.",
+    "lede": "A ceasefire announced on 29 September 2025 entered into force on 10 October 2025. It ended the phase of the war that was killing tens of thousands a year. It did not end the killing, and it did not end the siege: on 7 June 2026 Israel shut every crossing again, and it still throttles what enters.",
     "ref": "§6.7",
     "source": "Gaza Ministry of Health / WAFA, reported by Middle East Eye, 12 December 2026; UNICEF, June 2026; Genocide Watch / Al Jazeera; OCHA",
     "start": "2025-10-11",
@@ -229,7 +260,6 @@
       "Israel expanded its territorial control inside Gaza from the 53 per cent envisaged under the agreement to about 70 per cent of the Strip by July 2026, by moving the Yellow Line westward. OCHA records about 200 Palestinians killed near those shifting lines."
     ]
   },
-
   "targeting": {
     "title": "The AI targeting systems",
     "lede": "Three systems, disclosed by the Israeli intelligence officers who operated them: one that lists people, one that lists buildings, and one that waits until the person is inside his own house.",
@@ -266,28 +296,54 @@
       "note": "The system's known error rate is about 10 per cent. Applied to the 37,000 names, that is roughly 3,700 people knowingly placed on kill lists in error — the multiplication is this dashboard's, the two figures are the investigation's."
     },
     "thresholds": [
-      { "label": "Junior operative", "low": 15, "high": 20, "display": "15–20", "detail": "The collateral-damage threshold officers described as expected for a junior Hamas operative bombed in his home." },
-      { "label": "Senior commander", "low": 100, "high": 100, "display": "up to 100", "detail": "In some cases up to 100 civilians killed to take out a single mid-level commander." }
+      {
+        "label": "Junior operative",
+        "low": 15,
+        "high": 20,
+        "display": "15–20",
+        "detail": "The collateral-damage threshold officers described as expected for a junior Hamas operative bombed in his home."
+      },
+      {
+        "label": "Senior commander",
+        "low": 100,
+        "high": 100,
+        "display": "up to 100",
+        "detail": "In some cases up to 100 civilians killed to take out a single mid-level commander."
+      }
     ],
     "notes": [
       "The systems were documented by Israeli intelligence officers speaking to +972 Magazine, not by the targets or their families.",
       "The Lieber Institute at West Point and multiple international law scholars have raised whether AI targeting used in this manner inherently violates the principles of distinction and proportionality."
     ]
   },
-
   "shields": {
     "title": "Human shields: who found what",
     "lede": "The accusation is made in one direction and established in the other. These are the bodies that investigated, and what each of them concluded.",
     "ref": "§5.8, §19.5",
     "source": "HCJ 3799/02 (6 October 2005); UN Secretary-General, Children and Armed Conflict, A/79/878-S/2025/247 (June 2025); UN Goldstone Report (2009); Amnesty International; Human Rights Watch; B'Tselem; Breaking the Silence; Al-Haq, Al Mezan and PCHR (27 June 2025); Haaretz, CNN, AP, CBS News, The Washington Post; Reuters, November 2025",
     "columns": [
-      { "key": "israel", "label": "Israeli use of Palestinian civilians" },
-      { "key": "hamas", "label": "Hamas systematic direction of civilians" }
+      {
+        "key": "israel",
+        "label": "Israeli use of Palestinian civilians"
+      },
+      {
+        "key": "hamas",
+        "label": "Hamas systematic direction of civilians"
+      }
     ],
     "states": {
-      "found": { "label": "Documented or found", "value": 2 },
-      "none": { "label": "Investigated, no evidence of a systematic policy", "value": 1 },
-      "na": { "label": "Not assessed in this record", "value": 0 }
+      "found": {
+        "label": "Documented or found",
+        "value": 2
+      },
+      "none": {
+        "label": "Investigated, no evidence of a systematic policy",
+        "value": 1
+      },
+      "na": {
+        "label": "Not assessed in this record",
+        "value": 0
+      }
     },
     "rows": [
       {
@@ -358,10 +414,28 @@
       }
     ],
     "counts": [
-      { "label": "Palestinian boys formally verified by the UN as used as human shields", "value": 27, "note": "22 in Gaza, 5 in the West Bank (UN Secretary-General, June 2025)." },
-      { "label": "Israeli army squads documented using human shields", "value": 11, "atleast": true, "note": "Across five Gaza cities (CNN, 24 October 2024)." },
-      { "label": "Cases the IDF Military Police opened investigations into", "value": 6, "atleast": true, "note": "March 2025." },
-      { "label": "Charges announced", "value": 0, "note": "As of May 2026." }
+      {
+        "label": "Palestinian boys formally verified by the UN as used as human shields",
+        "value": 27,
+        "note": "22 in Gaza, 5 in the West Bank (UN Secretary-General, June 2025)."
+      },
+      {
+        "label": "Israeli army squads documented using human shields",
+        "value": 11,
+        "atleast": true,
+        "note": "Across five Gaza cities (CNN, 24 October 2024)."
+      },
+      {
+        "label": "Cases the IDF Military Police opened investigations into",
+        "value": 6,
+        "atleast": true,
+        "note": "March 2025."
+      },
+      {
+        "label": "Charges announced",
+        "value": 0,
+        "note": "As of May 2026."
+      }
     ],
     "notes": [
       "Rows marked 'not assessed' mean the body did not address that column in the material this record carries, not that it cleared the conduct.",
@@ -369,7 +443,6 @@
       "The state making the human-shields argument has been found by its own Supreme Court to have practised human shielding for two decades."
     ]
   },
-
   "hannibal": {
     "title": "What Israeli fire did on 7 October",
     "lede": "The Hannibal Directive authorises lethal force to stop Israelis being taken captive, including force against the captives. It was formulated in 1986, rescinded in 2016, and reactivated on the morning of 7 October 2023.",
@@ -425,7 +498,6 @@
       "This section does not diminish what Hamas did on 7 October, which the report treats as war crimes in its own Part XVIII. It establishes that the casualty figure used to justify what followed has never been disaggregated by who fired."
     ]
   },
-
   "funding": {
     "title": "The policy of keeping Hamas funded",
     "lede": "Successive Israeli governments treated a strong Hamas in Gaza as the guarantee against a Palestinian state. The record is Israeli: the Wall Street Journal, Haaretz, the Shin Bet's own investigation, and Netanyahu in his own words.",
@@ -439,12 +511,32 @@
       "estimate": true,
       "note": "The record states monthly Qatari cash payments of $15 million and more, hand-delivered through the Rafah crossing with explicit Israeli government approval, continuing for years from 2018. The yearly bars are that monthly rate annualised — the rate is documented, the totals are this dashboard's arithmetic, and the true figure is higher because the record says '$15 million+'.",
       "years": [
-        { "year": 2018, "value": 180 },
-        { "year": 2019, "value": 180 },
-        { "year": 2020, "value": 180 },
-        { "year": 2021, "value": 180 },
-        { "year": 2022, "value": 180 },
-        { "year": 2023, "value": 135, "partial": true, "note": "To September 2023, the month Israel asked Qatar to increase the funding." }
+        {
+          "year": 2018,
+          "value": 180
+        },
+        {
+          "year": 2019,
+          "value": 180
+        },
+        {
+          "year": 2020,
+          "value": 180
+        },
+        {
+          "year": 2021,
+          "value": 180
+        },
+        {
+          "year": 2022,
+          "value": 180
+        },
+        {
+          "year": 2023,
+          "value": 135,
+          "partial": true,
+          "note": "To September 2023, the month Israel asked Qatar to increase the funding."
+        }
       ]
     },
     "events": [
@@ -489,35 +581,113 @@
       "The bars are a rate annualised, not a published total. They are drawn because the rate and the duration are both documented; they are marked as constructed for the same reason."
     ]
   },
-
   "remains": {
     "title": "What is left",
     "lede": "Appendix E of the report is a table of categories and percentages. Drawn as proportions of what existed, it is a picture of a place that has been taken apart.",
     "ref": "Appendix E, §6.3",
     "source": "UN OCHA Humanitarian Situation Reports, 15 and 25 May 2026; WHO; UNESCO; PCHR; Al Jazeera 1,000-day assessment, 2 July 2026",
     "items": [
-      { "label": "Universities", "destroyed": 100, "detail": "All 12 destroyed." },
-      { "label": "Housing units", "destroyed": 92, "detail": "Destroyed or damaged (OCHA)." },
-      { "label": "University buildings", "destroyed": 90, "approx": true, "detail": "Damaged or destroyed." },
-      { "label": "Schools", "destroyed": 90, "approx": true, "detail": "Damaged or destroyed. OCHA separately records 88 per cent of school buildings damaged." },
-      { "label": "Health centres and clinics", "destroyed": 84, "detail": "Destroyed or damaged." },
-      { "label": "Mosques", "destroyed": 83, "detail": "About 1,000 of 1,200 destroyed." },
-      { "label": "Electricity infrastructure", "destroyed": 80, "approx": true },
-      { "label": "Bakeries", "destroyed": 70, "approx": true },
-      { "label": "Water and sanitation infrastructure", "destroyed": 70, "approx": true },
-      { "label": "All structures", "destroyed": 69, "detail": "Destroyed or damaged (OCHA)." },
-      { "label": "Solid waste management", "destroyed": 60, "approx": true },
-      { "label": "Major hospitals completely destroyed", "destroyed": 50, "approx": true, "detail": "All 36 were attacked; about half were completely destroyed." }
+      {
+        "label": "Universities",
+        "destroyed": 100,
+        "detail": "All 12 destroyed."
+      },
+      {
+        "label": "Housing units",
+        "destroyed": 92,
+        "detail": "Destroyed or damaged (OCHA)."
+      },
+      {
+        "label": "University buildings",
+        "destroyed": 90,
+        "approx": true,
+        "detail": "Damaged or destroyed."
+      },
+      {
+        "label": "Schools",
+        "destroyed": 90,
+        "approx": true,
+        "detail": "Damaged or destroyed. OCHA separately records 88 per cent of school buildings damaged."
+      },
+      {
+        "label": "Health centres and clinics",
+        "destroyed": 84,
+        "detail": "Destroyed or damaged."
+      },
+      {
+        "label": "Mosques",
+        "destroyed": 83,
+        "detail": "About 1,000 of 1,200 destroyed."
+      },
+      {
+        "label": "Electricity infrastructure",
+        "destroyed": 80,
+        "approx": true
+      },
+      {
+        "label": "Bakeries",
+        "destroyed": 70,
+        "approx": true
+      },
+      {
+        "label": "Water and sanitation infrastructure",
+        "destroyed": 70,
+        "approx": true
+      },
+      {
+        "label": "All structures",
+        "destroyed": 69,
+        "detail": "Destroyed or damaged (OCHA)."
+      },
+      {
+        "label": "Solid waste management",
+        "destroyed": 60,
+        "approx": true
+      },
+      {
+        "label": "Major hospitals completely destroyed",
+        "destroyed": 50,
+        "approx": true,
+        "detail": "All 36 were attacked; about half were completely destroyed."
+      }
     ],
     "functioning": [
-      { "label": "Hospitals partially functional", "value": 19, "of": 36, "as_of": "March 2026", "source": "WHO" },
-      { "label": "Primary health care facilities partially functional", "value": 114, "of": 212, "as_of": "March 2026", "source": "WHO" },
-      { "label": "Health service points operational", "value": 296, "of": 683, "as_of": "25 April 2026", "note": "Mostly partially; just 23 fully functional." }
+      {
+        "label": "Hospitals partially functional",
+        "value": 19,
+        "of": 36,
+        "as_of": "March 2026",
+        "source": "WHO"
+      },
+      {
+        "label": "Primary health care facilities partially functional",
+        "value": 114,
+        "of": 212,
+        "as_of": "March 2026",
+        "source": "WHO"
+      },
+      {
+        "label": "Health service points operational",
+        "value": 296,
+        "of": 683,
+        "as_of": "25 April 2026",
+        "note": "Mostly partially; just 23 fully functional."
+      }
     ],
     "heritage": [
-      { "label": "UNESCO-verified cultural heritage sites damaged", "value": 164 },
-      { "label": "Historical monuments destroyed in Gaza's Old City", "value": 144 },
-      { "label": "Churches damaged or destroyed", "value": 3, "note": "Including St Porphyrius, among the oldest churches in the world, bombed in October 2023 while displaced families sheltered there." }
+      {
+        "label": "UNESCO-verified cultural heritage sites damaged",
+        "value": 164
+      },
+      {
+        "label": "Historical monuments destroyed in Gaza's Old City",
+        "value": 144
+      },
+      {
+        "label": "Churches damaged or destroyed",
+        "value": 3,
+        "note": "Including St Porphyrius, among the oldest churches in the world, bombed in October 2023 while displaced families sheltered there."
+      }
     ],
     "notes": [
       "Individual category figures reflect the most recent assessment available for that category and may derive from different survey dates than the OCHA topline figures.",
@@ -525,7 +695,6 @@
       "The UN Commission of Inquiry found in June 2025 that Israeli attacks on educational, religious and cultural sites constitute war crimes and the crime against humanity of extermination."
     ]
   },
-
   "children": {
     "title": "Children in the military courts",
     "lede": "Israel is the only state in the world that systematically prosecutes children in military courts. The figures below are what its own record and the monitoring organisations produce.",
@@ -563,7 +732,6 @@
       "The UN Commission of Inquiry found in June 2026 that the targeting of children in Gaza was itself a genocidal act (§10.7)."
     ]
   },
-
   "custody": {
     "title": "Deaths in Israeli custody",
     "lede": "Each figure is the floor established by a different body on a different date. None of them is an official Israeli count, because no official Israeli count is published.",
@@ -614,15 +782,20 @@
       "B'Tselem, August 2024: 'Sde Teiman is only the tip of the iceberg: Israeli detention centres turned into a network of torture camps for Palestinians.'"
     ]
   },
-
   "nuclear": {
     "title": "The nuclear exception",
     "lede": "One state in the region holds an undeclared arsenal, refuses inspection and is outside the treaty. The other is inside the treaty, inspected, sanctioned, and was bombed. Set side by side, the double standard is not an argument but a table.",
     "ref": "§12.1–12.3, §8.5–8.6",
     "source": "SIPRI; Federation of American Scientists; NPT and IAEA status; report §12 and §8",
     "columns": [
-      { "key": "israel", "label": "Israel" },
-      { "key": "iran", "label": "Iran" }
+      {
+        "key": "israel",
+        "label": "Israel"
+      },
+      {
+        "key": "iran",
+        "label": "Iran"
+      }
     ],
     "rows": [
       {
@@ -683,30 +856,73 @@
       "The row marked 'not stated in this record' is left blank rather than filled from outside the report."
     ]
   },
-
   "media": {
     "title": "The coverage, and what it cost",
     "lede": "The institutions that would not print the word while the events were happening have lost the audiences who watched the same events on their phones.",
     "ref": "§15.9",
     "source": "Reuters Institute Digital News Report 2026, 16 June 2026, surveying nearly 100,000 people across 48 markets; Novara Media, April 2026; Centre for Media Monitoring; Media Bias Meter, 'Framing Gaza', November 2025; BBC staff open letters, 2024–2025",
     "trust": [
-      { "label": "Trust in news worldwide", "value": 37, "note": "The lowest since the series began in 2015." },
-      { "label": "Trust in news, United Kingdom", "value": 30, "note": "Down five points in a single year, and roughly twenty over the decade." },
-      { "label": "UK respondents avoiding the news at least some of the time", "value": 50 }
+      {
+        "label": "Trust in news worldwide",
+        "value": 37,
+        "note": "The lowest since the series began in 2015."
+      },
+      {
+        "label": "Trust in news, United Kingdom",
+        "value": 30,
+        "note": "Down five points in a single year, and roughly twenty over the decade."
+      },
+      {
+        "label": "UK respondents avoiding the news at least some of the time",
+        "value": 50
+      }
     ],
     "attribution": [
-      { "outlet": "BBC", "value": 50, "approx": true, "label": "Reports of Palestinian civilian casualties that do not name Israel as the perpetrator" },
-      { "outlet": "Al Jazeera", "value": 11, "label": "The same measure" }
+      {
+        "outlet": "BBC",
+        "value": 50,
+        "approx": true,
+        "label": "Reports of Palestinian civilian casualties that do not name Israel as the perpetrator"
+      },
+      {
+        "outlet": "Al Jazeera",
+        "value": 11,
+        "label": "The same measure"
+      }
     ],
     "words": [
-      { "label": "BBC uses of \"murder\" for Israeli deaths", "value": 220, "tone": "israeli" },
-      { "label": "BBC uses of \"murder\" for Palestinian deaths", "value": 1, "tone": "palestinian" },
-      { "label": "Times UK presenters shut down a genocide claim", "value": 100, "atleast": true, "tone": "israeli" },
-      { "label": "Times an Israeli official was challenged on their own ministers' statements", "value": 0, "tone": "palestinian" }
+      {
+        "label": "BBC uses of \"murder\" for Israeli deaths",
+        "value": 220,
+        "tone": "israeli"
+      },
+      {
+        "label": "BBC uses of \"murder\" for Palestinian deaths",
+        "value": 1,
+        "tone": "palestinian"
+      },
+      {
+        "label": "Times UK presenters shut down a genocide claim",
+        "value": 100,
+        "atleast": true,
+        "tone": "israeli"
+      },
+      {
+        "label": "Times an Israeli official was challenged on their own ministers' statements",
+        "value": 0,
+        "tone": "palestinian"
+      }
     ],
     "dissent": [
-      { "label": "BBC staff signing an open letter on the corporation's Gaza coverage, 2024", "value": 230, "atleast": true },
-      { "label": "And again in 2025", "value": 111 }
+      {
+        "label": "BBC staff signing an open letter on the corporation's Gaza coverage, 2024",
+        "value": 230,
+        "atleast": true
+      },
+      {
+        "label": "And again in 2025",
+        "value": 111
+      }
     ],
     "notes": [
       "The word counts are the Centre for Media Monitoring's, across a full year of coverage; 'massacre' was applied to Israeli casualties 18 times more often than to Palestinian ones.",
@@ -714,29 +930,75 @@
       "The failure is not only framing: in 2024 The Jewish Chronicle published fabricated stories by a freelancer using the byline 'Elon Perry', retracted the material, and lost four columnists — Jonathan Freedland, David Aaronovitch, Hadley Freeman and David Baddiel — who resigned over its handling."
     ]
   },
-
   "hate": {
     "title": "Two monitored series, one axis",
     "lede": "The report's own comparison: the antisemitic incident count Britain discusses, and the anti-Muslim incident count it does not.",
     "ref": "§21.6, §22.1",
     "source": "CST, Antisemitic Incidents Report 2025, 11 February 2026; Tell MAMA 2024 annual report; Home Office hate crime statistics, England and Wales, 2025",
     "series": [
-      { "year": 2021, "cst": 2261, "tellmama": null },
-      { "year": 2022, "cst": 1662, "tellmama": 2382, "tellmama_estimate": true },
-      { "year": 2023, "cst": 4298, "tellmama": null },
-      { "year": 2024, "cst": 3556, "tellmama": 6313 },
-      { "year": 2025, "cst": 3700, "tellmama": null }
+      {
+        "year": 2021,
+        "cst": 2261,
+        "tellmama": null
+      },
+      {
+        "year": 2022,
+        "cst": 1662,
+        "tellmama": 2382,
+        "tellmama_estimate": true
+      },
+      {
+        "year": 2023,
+        "cst": 4298,
+        "tellmama": null
+      },
+      {
+        "year": 2024,
+        "cst": 3556,
+        "tellmama": 6313
+      },
+      {
+        "year": 2025,
+        "cst": 3700,
+        "tellmama": null
+      }
     ],
     "estimate_note": "Tell MAMA publishes an annual report rather than a continuous series, and the record carries only the 2024 total of 6,313 — the highest since the organisation was founded — together with its statement that this was a 165 per cent rise over two years. The 2022 bar is that statement solved backwards, and is drawn dashed for that reason.",
     "shares": [
-      { "label": "Muslims as a share of religious-hate-crime victims", "value": 44, "period": "year ending March 2025", "source": "Home Office" },
-      { "label": "Muslim share of the population of England and Wales", "value": 7, "approx": true, "note": "Under 7 per cent." }
+      {
+        "label": "Muslims as a share of religious-hate-crime victims",
+        "value": 44,
+        "period": "year ending March 2025",
+        "source": "Home Office"
+      },
+      {
+        "label": "Muslim share of the population of England and Wales",
+        "value": 7,
+        "approx": true,
+        "note": "Under 7 per cent."
+      }
     ],
     "counts": [
-      { "label": "Rise in street-based threatening behaviour recorded by Tell MAMA", "value": 715, "unit": "%" },
-      { "label": "Rise in attacks on visibly Muslim individuals", "value": 103, "unit": "%" },
-      { "label": "Racially or religiously aggravated offences in August 2024", "value": 10097, "note": "The highest monthly figure ever recorded in England and Wales, after the far-right disorder that followed the Southport killings." },
-      { "label": "Anti-Muslim incidents reported to police", "value": 12.5, "unit": "%" }
+      {
+        "label": "Rise in street-based threatening behaviour recorded by Tell MAMA",
+        "value": 715,
+        "unit": "%"
+      },
+      {
+        "label": "Rise in attacks on visibly Muslim individuals",
+        "value": 103,
+        "unit": "%"
+      },
+      {
+        "label": "Racially or religiously aggravated offences in August 2024",
+        "value": 10097,
+        "note": "The highest monthly figure ever recorded in England and Wales, after the far-right disorder that followed the Southport killings."
+      },
+      {
+        "label": "Anti-Muslim incidents reported to police",
+        "value": 12.5,
+        "unit": "%"
+      }
     ],
     "notes": [
       "CST's own analysis attributes the incident pattern to Israeli military action rather than to British policy: before October 2023 monthly totals above 200 had occurred only five times, 'each coinciding with past periods when Israel was at war', and the record annual total of 4,298 in 2023 preceded British recognition of Palestine by two years.",
@@ -744,14 +1006,23 @@
       "45.3 per cent of Muslim women report feeling unsafe on public transport, against an 8 per cent national average."
     ]
   },
-
   "measures": {
     "title": "States that have taken a restrictive measure",
     "lede": "Arms restrictions and sanctions, counted by the date each was announced. The step is the count of states that have done at least one of the two.",
     "ref": "§15.2–15.5",
     "source": "Derived from the embargo tracker in long-record.json and the sanctions measures in world-positions.json, both of which carry the announcement date of each measure",
     "ruptures": {
-      "states": ["South Africa", "Bolivia", "Colombia", "Honduras", "Belize", "Türkiye", "Jordan", "Bahrain", "Chad"],
+      "states": [
+        "South Africa",
+        "Bolivia",
+        "Colombia",
+        "Honduras",
+        "Belize",
+        "Türkiye",
+        "Jordan",
+        "Bahrain",
+        "Chad"
+      ],
       "count": 9,
       "note": "Severed or downgraded diplomatic relations since October 2023. The record names the states but does not date each rupture individually, so they are not plotted on the step; they are counted here instead."
     },

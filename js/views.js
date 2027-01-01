@@ -174,7 +174,7 @@ const Views = (function () {
         'Tech For Palestine (Gaza Ministry of Health daily series)', 'tall')}
       <p class="chart-note">${esc(r.notes[0])}</p>
       <p class="chart-note" style="margin-top:10px">${esc(r.notes[1])} Sections 6.7 to 6.10 of the report set out the
-        conduct of this period in full: the strikes that continued, the closure of every crossing on 6 June 2026, and
+        conduct of this period in full: the strikes that continued, the closure of every crossing on 7 June 2026, and
         the talks that ran alongside both.</p>
     </section>`;
   }
@@ -190,7 +190,7 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=307" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=310" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
@@ -312,7 +312,7 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=307" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=310" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>

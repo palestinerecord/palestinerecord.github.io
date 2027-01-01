@@ -5,15 +5,15 @@
   "source": "data/provenance.json; data/statements.json",
   "repo": "palestinerecord/palestinerecord.github.io",
   "label": "challenge",
-  "entries": 545,
+  "entries": 546,
   "kinds": {
    "figure": 144,
    "statement": 167,
-   "record": 234
+   "record": 235
   },
-  "single_origin": 386,
-  "exposed": 235,
-  "claims": 604
+  "single_origin": 387,
+  "exposed": 236,
+  "claims": 605
  },
  "conditions": [
   {
@@ -428,10 +428,6 @@
    "name": "UN Goldstone Report (2009)",
    "origin": "un"
   },
-  "un-news": {
-   "name": "UN News",
-   "origin": "un"
-  },
   "wikipedia": {
    "name": "Wikipedia (with its own cited sources)",
    "origin": "data-project"
@@ -484,6 +480,10 @@
    "name": "Rashid Khalidi, The Hundred Years War on Palestine",
    "origin": "academic"
   },
+  "rossing": {
+   "name": "Rossing Center for Education and Dialogue",
+   "origin": "international-ngo"
+  },
   "nyt": {
    "name": "The New York Times",
    "origin": "media"
@@ -491,6 +491,10 @@
   "wsj": {
    "name": "The Wall Street Journal",
    "origin": "media"
+  },
+  "un-news": {
+   "name": "UN News",
+   "origin": "un"
   },
   "un-special-cttee": {
    "name": "UN Special Committee on Israeli Practices",
@@ -580,10 +584,6 @@
    "name": "Reuters Institute for the Study of Journalism",
    "origin": "academic"
   },
-  "rossing": {
-   "name": "Rossing Center for Education and Dialogue",
-   "origin": "international-ngo"
-  },
   "abu-sitta": {
    "name": "Salman Abu Sitta, Atlas of Palestine",
    "origin": "palestinian-ngo"
@@ -634,7 +634,7 @@
     "palestinian-ngo"
    ],
    "note": "The commonest objection to this record is that the casualty figures come from the Gaza Ministry of Health. This removes the ministry, the Palestinian Central Bureau of Statistics, WAFA and every Palestinian human rights organisation.",
-   "stands": 472,
+   "stands": 473,
    "falls": 30,
    "share": 94.0
   },
@@ -648,7 +648,7 @@
     "israeli-media"
    ],
    "note": "The mirror objection, that Israeli critics of the state are unrepresentative. This removes B'Tselem, Yesh Din, Breaking the Silence, Haaretz, the Israeli courts and the military’s own statements.",
-   "stands": 422,
+   "stands": 423,
    "falls": 80,
    "share": 84.1
   },
@@ -659,7 +659,7 @@
     "un"
    ],
    "note": "The objection that UN bodies are institutionally hostile. This removes OCHA, UNRWA, the WHO, the Commission of Inquiry, the Special Rapporteurs and the IPC.",
-   "stands": 432,
+   "stands": 433,
    "falls": 70,
    "share": 86.1
   },
@@ -673,8 +673,8 @@
    ],
    "note": "The objection that the NGO sector campaigns rather than reports. This removes Amnesty, Human Rights Watch and every organisation of that kind on any side.",
    "stands": 398,
-   "falls": 104,
-   "share": 79.3
+   "falls": 105,
+   "share": 79.1
   },
   {
    "id": "israeli-western-only",
@@ -688,8 +688,8 @@
    ],
    "note": "The hardest test the record can be put to: nothing Palestinian, nothing from the UN, nothing from an NGO. What is left is the Israeli state, the Israeli press, Israeli human rights organisations, Western states, Western courts, Western universities and the Western press.",
    "stands": 299,
-   "falls": 203,
-   "share": 59.6
+   "falls": 204,
+   "share": 59.4
   }
  ],
  "entries": [
@@ -3301,6 +3301,26 @@
    ],
    "ref": "§15.4",
    "attribution": "Palestinian Ministry of Foreign Affairs list of recognitions and the UN documents underlying each entry, compiled as at 12 September 2026. The same list drives the recognition map in data/world-positions.json, so the counts here and there are one figure, not two."
+  },
+  {
+   "id": "conduct-record-siege-continues",
+   "claim": "Siege continues",
+   "kind": "record",
+   "file": "conduct-record.json",
+   "sources": [
+    "rossing"
+   ],
+   "origins": [
+    "international-ngo"
+   ],
+   "independence": 1,
+   "falls": [
+    "no-ngo",
+    "israeli-western-only"
+   ],
+   "ref": "§6.8",
+   "attribution": "Gaza Crossings Authority bulletin via Next Century Foundation, 29 December 2026",
+   "context": "Aid entering Gaza against the requirement"
   },
   {
    "id": "elements-special-committee",
@@ -10394,7 +10414,7 @@
    "kind": "figure",
    "file": "conduct-record.json",
    "sources": [
-    "un-news",
+    "ocha",
     "times-of-israel",
     "new-arab",
     "site-derived"
@@ -10409,7 +10429,7 @@
    "falls": [],
    "ref": "§6.8",
    "value": 0,
-   "attribution": "The report, §6.8 (Times of Israel; Siasat; The New Arab, 6–8 June 2026; UN News, July 2026)",
+   "attribution": "The report, §6.8 (Times of Israel; The New Arab, 7-9 June 2026; UN OCHA, 9 June 2026)",
    "context": "Aid entering Gaza against the requirement"
   },
   {
