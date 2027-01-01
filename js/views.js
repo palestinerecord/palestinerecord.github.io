@@ -190,7 +190,7 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=320" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=321" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
@@ -312,7 +312,7 @@ const Views = (function () {
       <section class="hero wrap">
         <div class="hero-inner">
           <div class="hero-flag">
-            <img class="flag-ps" src="assets/flag-palestine.svg?v=320" alt="Flag of Palestine" fetchpriority="high">
+            <img class="flag-ps" src="assets/flag-palestine.svg?v=321" alt="Flag of Palestine" fetchpriority="high">
             <span>Palestine</span>
           </div>
           <h1 data-hero-title>The Documented<span>Record</span></h1>
@@ -1671,7 +1671,7 @@ const Views = (function () {
     ],
     12: [
       ['aid-seekers', 'The distribution model the diversion claim was used to justify, measured by what happened to the people who walked to it.'],
-      ['aid-trucks', 'And the volume that crossed. The argument is about who receives the aid; the series is about whether it enters at all.'],
+      ['aid-trucks', 'The volume that crossed matters too. The argument is about who receives the aid; the series is about whether it enters at all.'],
     ],
     13: [
       ['hunger-risk', 'The IPC classifies against fixed thresholds on household surveys, child screening and mortality data. This is the population it placed in each phase.'],
@@ -1699,7 +1699,7 @@ const Views = (function () {
     ],
     19: [
       ['ceasefire-daily', 'The register since the ceasefire took effect on 10 October 2025. A ceasefire is a claim about what stopped; this is the series.'],
-      ['aid-trucks', 'And the other instrument. The zero bar is the total blockade imposed on 2 March 2025, sixteen days before the bombing resumed.'],
+      ['aid-trucks', 'The blockade is the other instrument. The zero bar is the total blockade imposed on 2 March 2025, sixteen days before the bombing resumed.'],
     ],
     20: [
       ['nakba-months', 'The pace of the depopulation, month by month. The peak precedes 15 May 1948, which is the date the Arab armies crossed.'],
