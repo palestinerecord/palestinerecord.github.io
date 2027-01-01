@@ -5,15 +5,15 @@
   "source": "data/provenance.json; data/statements.json",
   "repo": "palestinerecord/palestinerecord.github.io",
   "label": "challenge",
-  "entries": 546,
+  "entries": 547,
   "kinds": {
    "figure": 144,
-   "statement": 167,
+   "statement": 168,
    "record": 235
   },
-  "single_origin": 387,
+  "single_origin": 388,
   "exposed": 236,
-  "claims": 605
+  "claims": 606
  },
  "conditions": [
   {
@@ -5494,6 +5494,19 @@
    "date": "Late December 2023",
    "attribution": "Middle East Monitor, 30 December 2023; BattleLines with Owen Jones, 15 December 2026 (§6.2, §22.6).",
    "statement": 162
+  },
+  {
+   "id": "statements-benjamin-moser",
+   "claim": "Benjamin Moser",
+   "kind": "statement",
+   "file": "statements.json",
+   "sources": [],
+   "origins": [],
+   "independence": 0,
+   "falls": [],
+   "date": "October 2026",
+   "attribution": "Piers Morgan Uncensored, October 2026, clip circulated by @breezy_politics; full episode not viewed; automatic transcript (Report Part XXIII).",
+   "statement": 167
   },
   {
    "id": "statements-bezalel-smotrich-11",

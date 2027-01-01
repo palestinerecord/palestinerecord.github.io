@@ -3,7 +3,7 @@
   "title": "The accountability ledger",
   "note": "Persons and companies named in the record, with what a court, a government or a shareholder has actually done about them. Statements are joined from the statements file, the sections are found in the report itself, and the sanctions are the measures on the world-positions file. Nothing on this page is asserted that is not already somewhere else on this site.",
   "source": "report-final.md; data/statements.json; data/world-positions.json; Rome Statute of the International Criminal Court, Articles 86, 89(1) and 127(1)",
-  "persons": 90,
+  "persons": 91,
   "companies": 15,
   "warrants": 3,
   "sanctioned": 10,
@@ -2184,6 +2184,33 @@
     }
    ],
    "sections": 7,
+   "warrant": null,
+   "sanctions": []
+  },
+  {
+   "id": "benjamin-moser",
+   "name": "Benjamin Moser",
+   "role": "Jewish-American author and Pulitzer Prize-winning biographer; author of Anti-Zionism: A Jewish History",
+   "class": "dissent",
+   "tier": "Jewish scholar",
+   "statements": [
+    167
+   ],
+   "mentions": [
+    {
+     "id": "233-jewish-and-israeli-scholars",
+     "title": "23.3 Jewish and Israeli Scholars",
+     "part": "PART XXIII - JEWISH OPPOSITION TO ZIONISM AND TO THE CONDUCT OF THE STATE: THE RELIGIOUS, INTELLECTUAL AND ORGANISATIONAL RECORD",
+     "n": 5
+    },
+    {
+     "id": "10-the-movements-own-self-description-and-jewish-dissent-from-it-before-1917",
+     "title": "1.0 The Movement's Own Self-Description, and Jewish Dissent From It, Before 1917",
+     "part": "PART I - PRE-STATE FOUNDATIONS: THE COLONIAL MANDATE AND ZIONIST PARAMILITARIES (1917–1948)",
+     "n": 1
+    }
+   ],
+   "sections": 6,
    "warrant": null,
    "sanctions": []
   },

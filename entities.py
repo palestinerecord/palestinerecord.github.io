@@ -158,6 +158,7 @@ PERSON_CLASS = {
     'yuli-novak': 'dissent',
     'hana-bendcowsky': 'dissent',
     'yuval-abraham': 'dissent',
+    'benjamin-moser': 'dissent',
     'naomi-klein': 'dissent',
     'seth-rogen': 'dissent',
     'peter-beinart': 'dissent',
