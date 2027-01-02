@@ -5,15 +5,15 @@
   "source": "data/provenance.json; data/statements.json",
   "repo": "palestinerecord/palestinerecord.github.io",
   "label": "challenge",
-  "entries": 547,
+  "entries": 548,
   "kinds": {
    "figure": 145,
-   "statement": 167,
+   "statement": 168,
    "record": 235
   },
-  "single_origin": 389,
-  "exposed": 238,
-  "claims": 606
+  "single_origin": 390,
+  "exposed": 239,
+  "claims": 607
  },
  "conditions": [
   {
@@ -220,6 +220,10 @@
    "name": "Law for Palestine",
    "origin": "palestinian-ngo"
   },
+  "un-ga": {
+   "name": "UN General Assembly",
+   "origin": "un"
+  },
   "unicef": {
    "name": "UNICEF",
    "origin": "un"
@@ -251,10 +255,6 @@
   "save-children": {
    "name": "Save the Children",
    "origin": "international-ngo"
-  },
-  "un-ga": {
-   "name": "UN General Assembly",
-   "origin": "un"
   },
   "un-sc": {
    "name": "UN Security Council",
@@ -634,9 +634,9 @@
     "palestinian-ngo"
    ],
    "note": "The commonest objection to this record is that the casualty figures come from the Gaza Ministry of Health. This removes the ministry, the Palestinian Central Bureau of Statistics, WAFA and every Palestinian human rights organisation.",
-   "stands": 473,
+   "stands": 474,
    "falls": 31,
-   "share": 93.8
+   "share": 93.9
   },
   {
    "id": "no-israeli",
@@ -648,9 +648,9 @@
     "israeli-media"
    ],
    "note": "The mirror objection, that Israeli critics of the state are unrepresentative. This removes B'Tselem, Yesh Din, Breaking the Silence, Haaretz, the Israeli courts and the military’s own statements.",
-   "stands": 423,
+   "stands": 424,
    "falls": 81,
-   "share": 83.9
+   "share": 84.0
   },
   {
    "id": "no-un",
@@ -660,8 +660,8 @@
    ],
    "note": "The objection that UN bodies are institutionally hostile. This removes OCHA, UNRWA, the WHO, the Commission of Inquiry, the Special Rapporteurs and the IPC.",
    "stands": 434,
-   "falls": 70,
-   "share": 86.1
+   "falls": 71,
+   "share": 85.9
   },
   {
    "id": "no-ngo",
@@ -672,7 +672,7 @@
     "israeli-ngo"
    ],
    "note": "The objection that the NGO sector campaigns rather than reports. This removes Amnesty, Human Rights Watch and every organisation of that kind on any side.",
-   "stands": 398,
+   "stands": 399,
    "falls": 106,
    "share": 79.0
   },
@@ -688,8 +688,8 @@
    ],
    "note": "The hardest test the record can be put to: nothing Palestinian, nothing from the UN, nothing from an NGO. What is left is the Israeli state, the Israeli press, Israeli human rights organisations, Western states, Western courts, Western universities and the Western press.",
    "stands": 299,
-   "falls": 205,
-   "share": 59.3
+   "falls": 206,
+   "share": 59.2
   }
  ],
  "entries": [
@@ -2145,6 +2145,26 @@
    "date": "November 2023",
    "attribution": "UN Independent International Commission of Inquiry on the OPT, A/HRC/60/CRP.3, 16 September 2025.",
    "statement": 56
+  },
+  {
+   "id": "statements-benjamin-netanyahu-9",
+   "claim": "Benjamin Netanyahu",
+   "kind": "statement",
+   "file": "statements.json",
+   "sources": [
+    "un-ga"
+   ],
+   "origins": [
+    "un"
+   ],
+   "independence": 1,
+   "falls": [
+    "no-un",
+    "israeli-western-only"
+   ],
+   "date": "September 2026",
+   "attribution": "UN General Assembly speech, September 2026; Mondoweiss; Southeast European and Black Sea Studies, 2026, doi:10.1080/14683857.2026.2761609.",
+   "statement": 167
   },
   {
    "id": "statements-breaking-the-silence",
