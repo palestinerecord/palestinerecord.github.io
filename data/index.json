@@ -4,7 +4,7 @@
   "site": "https://palestinerecord.github.io/",
   "licence": "The compilation is published for re-use with attribution to The Documented Record. The underlying figures are not ours to licence: each record names the body that recorded it, and that body's terms govern the figure itself.",
   "generated": "2027-01-02",
-  "total_bytes": 9048198,
+  "total_bytes": 9050210,
   "datasets": [
     {
       "path": "data/chart-events.json",
@@ -168,7 +168,7 @@
         "switches",
         "entries"
       ],
-      "updated": "2027-01-01"
+      "updated": "2027-01-02"
     },
     {
       "path": "data/figures.json",
@@ -191,7 +191,7 @@
         "recognition",
         "opinion"
       ],
-      "updated": "2027-01-01"
+      "updated": "2027-01-02"
     },
     {
       "path": "data/headline.json",
@@ -208,7 +208,7 @@
         "ratio",
         "counts"
       ],
-      "updated": "2027-01-01"
+      "updated": "2027-01-02"
     },
     {
       "path": "data/history.json",
@@ -261,7 +261,7 @@
         "recognition",
         "land"
       ],
-      "updated": "2027-01-01"
+      "updated": "2027-01-02"
     },
     {
       "path": "data/maps.json",
@@ -353,14 +353,14 @@
         "timeline_count",
         "parts"
       ],
-      "updated": "2027-01-01"
+      "updated": "2027-01-02"
     },
     {
       "path": "data/report.json",
       "title": "The source report, parsed",
       "description": "Every part, section, paragraph, list, table, chronology entry and bibliography entry of the report, converted losslessly by build.py and checked by verify.py. This is the whole document as structured data.",
       "source": "The report — A Forensic Academic Survey of State Conduct, Violations of International Law, and the Documented Record (1917–2026).",
-      "bytes": 2863607,
+      "bytes": 2865026,
       "records": null,
       "fields": [
         "title",
@@ -371,7 +371,7 @@
         "bibliography",
         "tables"
       ],
-      "updated": "2027-01-01"
+      "updated": "2027-01-02"
     },
     {
       "path": "data/sources.json",
@@ -405,7 +405,7 @@
       "title": "Statistical tests on the record",
       "description": "Hypothesis tests on the published data and on public datasets: who is killed, the ceasefires and the ICJ orders against the daily death rate, the West Bank, the integrity of the named list, settler prosecutions, Area C permits and demolitions, food prices under blockade, administrative detention, journalists killed, the destruction of buildings and earlier Gaza wars. Each with its null, test, effect size, interval, raw and adjusted p-value, sources and the plotted series.",
       "source": "Written by analysis/run_tests.py in the source repository from data/, data/raw/ and the external datasets it names (PCBS, UNOSAT, B’Tselem, Yesh Din, CPJ, Peace Now).",
-      "bytes": 113411,
+      "bytes": 113406,
       "records": null,
       "fields": [
         "meta",
@@ -413,7 +413,7 @@
         "groups",
         "tests"
       ],
-      "updated": "2027-01-01"
+      "updated": "2027-01-02"
     },
     {
       "path": "data/timeline-extra.json",
@@ -433,7 +433,7 @@
       "title": "Daily and monthly casualty series",
       "description": "Killed and injured in Gaza and the West Bank, day by day and aggregated by month, with the reporting gaps left as gaps rather than interpolated.",
       "source": "Tech For Palestine, from Gaza Ministry of Health and OCHA reporting (public domain).",
-      "bytes": 104723,
+      "bytes": 105321,
       "records": null,
       "fields": [
         "meta",
